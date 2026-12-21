@@ -1,3 +1,5 @@
 # Contessa V2 - version de test
 Copie de test du nouveau site. Aucune commande, aucun formulaire et aucun message n'est envoye.
 Ne pas utiliser comme site officiel. Site officiel : https://contessa.ma
+
+Lien de test : https://aywsalex.github.io/contessa-vitrine-test-v2/
