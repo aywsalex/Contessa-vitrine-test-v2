@@ -1,0 +1,1874 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head><meta name="robots" content="noindex, nofollow"><script src="js/guard.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guide interactif des serrures — Contessa</title>
+<meta name="description" content="Guide interactif Contessa : apprenez à utiliser votre serrure connectée, ajouter un proche, changer de code, piles. Tous nos modèles, en 3 langues.">
+<link rel="canonical" href="https://contessa.ma/guide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contessa — contessa.ma">
+<meta property="og:title" content="Guide interactif des serrures — Contessa">
+<meta property="og:description" content="Une serrure virtuelle à toucher, et des missions pour apprendre à gérer votre serrure Contessa.">
+<meta property="og:url" content="https://contessa.ma/guide/">
+<meta property="og:image" content="https://contessa.ma/og-cover.jpg">
+<meta property="og:locale" content="fr_MA">
+<link rel="icon" href="favicon.png" type="image/png">
+
+<meta name="theme-color" content="#0F1B33">
+<style>@font-face{font-family:'Sora';font-weight:500 700;font-display:swap;src:url(fonts/sora-600.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(fonts/inter-500.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:600 700;font-display:swap;src:url(fonts/inter-600.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+:root{
+  --paper:#FFFFFF;--paper-soft:#F5F3EE;--paper-warm:#EDE9E1;--ink:#0F1B33;--ink-soft:#1B2A4A;--ink-mid:#5B667A;
+  --prune:#0F1B33;--prune-deep:#1B2A4A;--gold-ink:#6E6455;--gold:#CFC6B8;--champagne:#CFC6B8;--lilas:#F2EFEA;--line:#D9DCE3;
+  --ok:#2E7A4C;--ok-soft:#E3F1E7;--err:#A3402A;--err-soft:#F8E8E1;--warn:#8A5A12;--warn-soft:#F7EEDC;
+  --serif:'Sora',Georgia,serif;--sans:'Inter','IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:16px;--pill:999px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;overflow-x:hidden}
+html[lang="ar"] body{font-family:'IBM Plex Sans Arabic','Inter',system-ui,sans-serif}
+[hidden]{display:none!important}
+a{color:var(--prune)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--prune);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.12;margin:0;color:var(--ink)}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:'IBM Plex Sans Arabic',var(--sans);letter-spacing:0;line-height:1.35;font-weight:600}
+h1{font-size:clamp(30px,7vw,46px)}
+h2{font-size:clamp(23px,5.4vw,30px)}
+h3{font-size:18px}
+h1 em,h2 em{font-style:italic;color:var(--gold-ink)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 8px}
+html[lang="ar"] .eyebrow{letter-spacing:0;font-size:13px}
+.lead{color:var(--ink-mid);font-size:16.5px;margin:10px 0 0;max-width:38em}
+.small{font-size:13.5px;color:var(--ink-mid);margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+
+/* haut de page */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);min-width:0}
+.logo b{white-space:nowrap;font-family:var(--serif);font-weight:500;font-size:21px;letter-spacing:.01em}
+.logo b::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-inline-start:3px;vertical-align:middle}
+.logo span{font-size:12.5px;color:var(--ink-mid);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tools{display:flex;align-items:center;gap:6px;flex:none}
+.langs{display:flex;background:var(--paper-soft);border:1px solid var(--line);border-radius:var(--pill);padding:3px}
+.langs button{border:0;background:none;border-radius:var(--pill);padding:5px 9px;font-size:12.5px;font-weight:500;color:var(--ink-mid);min-width:36px}
+.langs button[aria-pressed="true"]{background:var(--prune);color:#fff}
+.iconbtn{border:1px solid var(--line);background:var(--paper-soft);border-radius:var(--pill);width:36px;height:36px;display:grid;place-items:center;padding:0}
+.iconbtn svg{width:18px;height:18px}
+
+main{padding:22px 0 40px}
+.screen{animation:rise .3s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* choix du modèle */
+.fams{display:grid;gap:22px;margin-top:22px}
+.fam h3{font-size:15px;font-family:var(--sans);font-weight:600;letter-spacing:.04em;color:var(--ink-mid);margin-bottom:10px}
+.models{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.model{display:grid;gap:4px;justify-items:start;text-align:start;border:1px solid var(--line);background:var(--paper-soft);border-radius:var(--r);padding:14px;transition:border-color .2s,transform .15s}
+.model:hover{border-color:var(--champagne);transform:translateY(-1px)}
+.model b{font-family:var(--serif);font-size:21px;font-weight:500}
+.model small{font-size:12.5px;color:var(--ink-mid);line-height:1.4}
+.model .mini{width:34px;height:auto;margin-bottom:4px}
+.model .done-n{font-size:12px;color:var(--ok);font-weight:500}
+.intro-card{display:grid;gap:12px;background:var(--ink);color:#FFFFFF;border-radius:22px;padding:22px;margin-top:22px;position:relative;overflow:hidden}
+.intro-card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.intro-card::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(27,42,74,.85),transparent 70%);inset-inline-end:-80px;top:-110px}
+.intro-card>*{position:relative;z-index:1}
+.intro-card p{margin:0;color:#C7CCD8;font-size:15px}
+.intro-card b{color:var(--gold)}
+
+/* tableau des missions */
+.hub-head{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.ring{--p:0;width:74px;height:74px;border-radius:50%;background:conic-gradient(var(--prune) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
+.ring b{width:60px;height:60px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:14px;font-weight:600}
+.linkbtn svg{width:18px;height:18px;flex:none}
+.linkbtn{white-space:nowrap;background:none;border:0;padding:4px 0;color:var(--prune);font-weight:500;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.missions{display:grid;gap:10px;margin-top:20px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.mis{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;text-align:start;border:1px solid var(--line);background:var(--paper-soft);border-radius:var(--r);padding:12px 14px;transition:border-color .2s}
+.mis:hover{border-color:var(--champagne)}
+.mis .ic{width:44px;height:44px;border-radius:12px;background:var(--lilas);color:var(--prune);display:grid;place-items:center}
+.mis .ic svg{width:22px;height:22px}
+.mis b{display:block;font-weight:500;font-size:15px;line-height:1.3}
+.mis small{color:var(--ink-mid);font-size:12.5px;line-height:1.35;display:block}
+.mis .st{font-size:12px;color:var(--ink-mid);white-space:nowrap}
+.mis.ok{background:var(--ok-soft);border-color:#BFDCC8}
+.mis.ok .ic{background:#fff;color:var(--ok)}
+.mis.ok .st{color:var(--ok);font-weight:600}
+.free{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:var(--pill);border:1px solid transparent;font-weight:500;font-size:14.5px;text-decoration:none;transition:background .2s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.dark{background:var(--ink);color:#FFFFFF}
+.btn.dark:hover{background:var(--prune-deep)}
+.btn.prune{background:var(--prune);color:#fff}
+.btn.ghost{background:var(--paper-soft);border-color:var(--line);color:var(--ink)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.sm{min-height:38px;padding:0 14px;font-size:13.5px}
+.btn svg{width:17px;height:17px}
+.badge-card{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:20px;padding:18px;border-radius:22px;background:linear-gradient(135deg,#2A1D35,#0F1B33);color:#FFFFFF}
+.badge-card h3{color:var(--gold)}
+.badge-card p{margin:4px 0 0;font-size:14px;color:#C7CCD8}
+.medal{width:86px;height:86px}
+
+/* mission */
+.play-head{display:grid;gap:6px;margin-bottom:16px}
+.play-head .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.play{display:grid;gap:16px;grid-template-areas:"steps" "lock" "side"}
+@media (min-width:880px){.play{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"lock steps" "lock side";align-items:start}}
+.a-steps{grid-area:steps}.a-lock{grid-area:lock}.a-side{grid-area:side;display:grid;gap:16px}
+.card{background:var(--paper-soft);border:1px solid var(--line);border-radius:20px;padding:16px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:14.5px;color:var(--ink-mid)}
+.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink-mid)}
+.steps li.now{color:var(--ink);font-weight:500}
+.steps li.now::before{background:var(--prune);border-color:var(--prune);color:#fff;box-shadow:0 0 0 4px var(--lilas)}
+.steps li.done{color:var(--ok)}
+.steps li.done::before{content:"✓";background:var(--ok);border-color:var(--ok);color:#fff}
+.steps li.later{opacity:.55}
+.steps li .cf{display:inline-block;margin-inline-start:6px}
+.cf{font-size:11px;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:var(--pill);padding:1px 8px;white-space:nowrap;vertical-align:1px}
+.steps-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink-mid);cursor:pointer}
+.toggle input{width:18px;height:18px;accent-color:var(--prune)}
+.flash{margin-top:10px;padding:9px 12px;border-radius:12px;background:var(--warn-soft);color:var(--warn);font-size:13.5px}
+.note{display:grid;grid-template-columns:20px 1fr;gap:10px;padding:11px 13px;border-radius:14px;font-size:13.5px;line-height:1.5;margin:0}
+.note svg{width:18px;height:18px;margin-top:2px}
+.note.tip{background:var(--lilas);color:var(--ink-soft)}.note.tip svg{color:var(--prune)}
+.note.warn{background:var(--err-soft);color:#6E2A1B}.note.warn svg{color:var(--err)}
+.note.conf{background:var(--warn-soft);color:#5C3E0D}.note.conf svg{color:var(--warn)}
+.notes{display:grid;gap:8px;margin-top:12px}
+
+/* la serrure */
+.stage{display:grid;grid-template-columns:auto auto;gap:18px;justify-content:center;align-items:center;background:radial-gradient(120% 90% at 50% 0%,#FFFFFF,var(--paper-warm));border:1px solid var(--line);border-radius:24px;padding:22px 14px 16px;position:relative}
+.lock{width:200px;border-radius:40px;padding:16px 15px 18px;background:linear-gradient(160deg,#30243A,#150E1B 60%,#0E0912);box-shadow:inset 0 0 0 2px #8E7A55,inset 0 0 0 4px #1A1220,0 24px 40px -22px rgba(15,27,51,.7);display:grid;gap:12px;justify-items:center;position:relative;user-select:none;-webkit-user-select:none}
+.lock::before{content:"";position:absolute;inset:7px;border-radius:34px;border:1px solid rgba(207,198,184,.22);pointer-events:none}
+.lk-top{display:grid;justify-items:center;gap:8px;width:100%}
+.lk-led{width:46px;height:6px;border-radius:6px;background:#3A2E2A;box-shadow:0 0 0 1px rgba(255,255,255,.06);transition:background .2s,box-shadow .2s}
+.led-idle .lk-led{background:#8E7A55;box-shadow:0 0 10px rgba(207,198,184,.45)}
+.led-green .lk-led{background:#57D18A;box-shadow:0 0 16px #57D18A}
+.led-red .lk-led{background:#F06B4F;box-shadow:0 0 16px #F06B4F}
+.led-amber .lk-led{background:#F2C14E;box-shadow:0 0 14px #F2C14E}
+.led-blue .lk-led{background:#5AB6F5;box-shadow:0 0 16px #5AB6F5;animation:blink 1s infinite}
+.led-off .lk-led{background:#2A2226;box-shadow:none}
+@keyframes blink{50%{opacity:.35}}
+.lk-cam{width:30px;height:30px;border-radius:50%;border:1px solid rgba(207,198,184,.5);background:#0A070C;display:grid;place-items:center;padding:0}
+.lk-cam i{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle,#4D6E9C,#101826);box-shadow:0 0 0 3px #1C1520}
+.lk-cam.deco{pointer-events:none;width:22px;height:22px}
+.led-green .lk-cam{box-shadow:0 0 12px #57D18A}.led-red .lk-cam{box-shadow:0 0 12px #F06B4F}.led-amber .lk-cam{box-shadow:0 0 12px #F2C14E}.led-blue .lk-cam{box-shadow:0 0 12px #5AB6F5}
+.lk-screen{width:136px;min-height:74px;border-radius:12px;background:linear-gradient(180deg,#0B1420,#060A10);border:1px solid rgba(90,182,245,.25);color:#CFE6FA;font-size:11.5px;line-height:1.35;padding:7px 8px;text-align:center;display:grid;align-content:center;gap:2px;cursor:pointer}
+.lk-screen b{font-size:20px;font-weight:500;letter-spacing:.04em;color:#EAF4FD}
+.lk-screen.off{background:#08080A;border-color:#1A1A1E;color:transparent}
+.lk-pad{display:grid;grid-template-columns:repeat(3,42px);gap:8px;padding:10px;border-radius:20px;background:rgba(0,0,0,.35);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05);direction:ltr}
+.lk-k{height:42px;border-radius:12px;border:0;background:transparent;color:rgba(237,227,208,.28);font-size:19px;font-weight:500;font-family:'Inter',system-ui,sans-serif;transition:color .2s,background .15s,box-shadow .2s;position:relative;padding:0}
+.lit .lk-k{color:#F1E6CF;text-shadow:0 0 10px rgba(241,230,207,.55)}
+.lk-k:active,.lk-k.press{background:rgba(207,198,184,.35);color:#fff}
+.lk-k.hint{box-shadow:0 0 0 2px var(--gold),0 0 16px rgba(207,198,184,.85);color:#fff}
+.dark-lock .lk-k{color:rgba(237,227,208,.12)!important;text-shadow:none}
+.lk-card{display:flex;align-items:center;gap:6px;border:1px dashed rgba(207,198,184,.45);background:transparent;color:rgba(241,230,207,.75);border-radius:12px;padding:5px 10px;font-size:11.5px}
+.lk-card svg{width:18px;height:18px}
+.lk-fp{width:52px;height:52px;border-radius:50%;border:2px solid rgba(207,198,184,.6);background:radial-gradient(circle,#2B2130,#120C16);display:grid;place-items:center;padding:0;color:#CFC6B8}
+.lk-fp svg{width:30px;height:30px}
+.lk-row{display:flex;align-items:center;gap:12px}
+.lk-usb{border:1px solid rgba(207,198,184,.45);background:#0B080D;color:rgba(241,230,207,.7);border-radius:6px;font-size:10px;padding:2px 8px;letter-spacing:.08em}
+.lk-usb.on{background:#2E7A4C;color:#fff;border-color:#57D18A}
+.lk-keyhole{width:14px;height:20px;border-radius:7px 7px 3px 3px;background:#050306;box-shadow:inset 0 0 0 2px #8E7A55;border:0;padding:0}
+.hintc{box-shadow:0 0 0 2px var(--gold),0 0 18px rgba(207,198,184,.85)!important}
+.side-info{display:grid;gap:10px;justify-items:center;min-width:92px}
+.door{display:grid;justify-items:center;gap:6px;font-size:12.5px;color:var(--ink-mid);text-align:center}
+.door svg{width:70px;height:96px}
+.door .leaf{transition:transform .5s ease;transform-origin:14px 50px}
+.door.open .leaf{transform:perspective(200px) rotateY(-55deg)}
+.door b{font-weight:500;color:var(--ink)}
+.door.open b{color:var(--ok)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.chip{font-size:11.5px;border-radius:var(--pill);padding:3px 9px;background:#fff;border:1px solid var(--line);color:var(--ink-mid);white-space:nowrap}
+.chip.ok{background:var(--ok-soft);border-color:#BFDCC8;color:var(--ok)}
+.chip.err{background:var(--err-soft);border-color:#EBC6B8;color:var(--err)}
+.chip.warn{background:var(--warn-soft);border-color:#E8D3A8;color:var(--warn)}
+.chip.blue{background:#E4F1FB;border-color:#B9D9F1;color:#1E5D8A}
+.typed{grid-column:1/-1;text-align:center;font-size:12.5px;color:var(--ink-mid);min-height:20px;letter-spacing:.2em}
+.voice{grid-column:1/-1;display:grid;gap:6px}
+.vb{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px;font-size:14.5px;line-height:1.45;animation:rise .25s ease both}
+.vb .vt{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--ink-mid);margin-bottom:2px}
+.vb .vt svg{width:14px;height:14px}
+.vb.ok{border-color:#BFDCC8;background:var(--ok-soft)}
+.vb.err{border-color:#EBC6B8;background:var(--err-soft)}
+.vb.warn{border-color:#E8D3A8;background:var(--warn-soft)}
+.vb.menu{border-color:#D9CBE3;background:#F7F2FA}
+.vb.old{opacity:.55;font-size:13px}
+.ctl{display:grid;gap:12px;margin-top:14px}
+.actors{display:flex;flex-wrap:wrap;gap:6px}
+.actors button{border:1px solid var(--line);background:#fff;border-radius:var(--pill);padding:6px 12px;font-size:13px;color:var(--ink-mid)}
+.actors button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.acts .btn{min-height:40px;padding:0 14px;font-size:13.5px}
+.hold{position:relative;overflow:hidden}
+.hold i{position:absolute;inset:0;width:var(--p,0%);background:rgba(27,42,74,.18);pointer-events:none;transition:width .1s linear}
+.lbl{font-size:12px;color:var(--ink-mid);font-weight:500;letter-spacing:.04em}
+.gate{display:grid;gap:12px;background:var(--err-soft);border:1px solid #EBC6B8;border-radius:18px;padding:14px}
+.gate label{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:14px;color:#6E2A1B;cursor:pointer}
+.gate input{width:20px;height:20px;accent-color:var(--err);margin:2px 0 0}
+.locked-ui{opacity:.35;pointer-events:none;filter:grayscale(.4)}
+
+/* carnet des utilisateurs */
+.users{display:grid;gap:6px}
+.urow{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;font-size:13.5px;padding:7px 10px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.urow .n{font-weight:600;color:var(--prune);font-variant-numeric:tabular-nums}
+.urow .r{font-size:11.5px;color:var(--ink-mid)}
+.urow.new{border-color:var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+.empty{font-size:13.5px;color:var(--ink-mid);padding:10px;border:1px dashed var(--line);border-radius:12px;text-align:center}
+
+/* téléphone */
+.phone{width:min(300px,100%);margin:0 auto;border-radius:34px;background:#111;padding:10px;box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
+.ph{background:#F4F5F7;border-radius:26px;min-height:420px;overflow:hidden;display:flex;flex-direction:column;color:#16181C;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.ph-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 6px;font-size:11.5px;color:#555;direction:ltr}
+.ph-h{padding:6px 16px 10px;font-weight:700;font-size:17px;display:flex;align-items:center;gap:8px;direction:ltr}
+.ph-h small{font-weight:400;color:#777;font-size:12px}
+.ph-b{flex:1;padding:4px 14px 16px;display:grid;gap:10px;align-content:start;direction:ltr;text-align:left}
+.ph-help{font-size:12px;color:#5B667A;background:#F2EFEA;border-radius:10px;padding:7px 9px;line-height:1.4}
+html[dir="rtl"] .ph-help{direction:rtl;text-align:right}
+.ph-card{background:#fff;border-radius:14px;padding:12px;display:grid;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.ph-btn{border:0;border-radius:12px;background:#FF5A28;color:#fff;font-weight:600;padding:11px 12px;font-size:14px;width:100%}
+.ph-btn.alt{background:#fff;color:#16181C;border:1px solid #D9DBE0}
+.ph-btn.ok{background:#22A060}
+.ph-opt{border:1px solid #D9DBE0;background:#fff;border-radius:12px;padding:11px 12px;text-align:left;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.ph-opt.hintc{border-color:var(--gold)}
+.ph-opt.bad{animation:shake .3s;border-color:#E05A3A}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.ph-crumb{font-size:11.5px;color:#777}
+.ph-err{font-size:12.5px;color:#B23A1F;background:#FDECE7;border-radius:10px;padding:8px}
+.ph-ok{font-size:12.5px;color:#1C6B43;background:#E3F5EA;border-radius:10px;padding:8px}
+.ph-dev{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px;border:0;width:100%;text-align:left}
+.ph-dev i{width:36px;height:36px;border-radius:10px;background:#0F1B33;display:grid;place-items:center;color:#CFC6B8;font-style:normal}
+.ph-check{display:flex;gap:8px;align-items:flex-start;font-size:13px}
+.ph-check input{width:18px;height:18px;margin-top:1px}
+.ph-net{display:flex;align-items:center;gap:8px;font-size:14px;background:#fff;border:1px solid #D9DBE0;border-radius:12px;padding:10px}
+.ph-net input{width:18px;height:18px}
+.ph-in{border:1px solid #D9DBE0;border-radius:10px;padding:9px 10px;font-size:14px;width:100%;background:#fff}
+.ph-time{font-size:34px;font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
+.ph-prog{height:6px;border-radius:6px;background:#E3E5EA;overflow:hidden}.ph-prog i{display:block;height:100%;background:#FF5A28}
+.ph-user{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:12px;padding:9px 10px;font-size:13.5px}
+.ph-user button{border:0;background:#FDECE7;color:#B23A1F;border-radius:8px;padding:5px 9px;font-size:12px}
+.ph-notif{background:#fff;border-radius:14px;padding:12px;border-left:4px solid #FF5A28;display:grid;gap:8px;font-size:13.5px}
+
+/* quiz */
+.quiz{display:grid;gap:10px}
+.qopt{border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;text-align:start;font-size:14.5px}
+.qopt.good{background:var(--ok-soft);border-color:var(--ok)}
+.qopt.bad{background:var(--err-soft);border-color:var(--err)}
+.qexp{font-size:13.5px;padding:10px 12px;border-radius:12px}
+.qexp.good{background:var(--ok-soft);color:var(--ok)}
+.qexp.bad{background:var(--err-soft);color:#6E2A1B}
+
+/* fin de mission */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(15,27,51,.55);display:grid;place-items:center;padding:16px}
+.modal .box{background:var(--paper);border-radius:24px;padding:24px;max-width:420px;width:100%;display:grid;gap:12px;text-align:center;animation:rise .3s ease both}
+.modal .box .medal{margin:0 auto}
+.modal .acts{justify-content:center}
+.foot{border-top:1px solid var(--line);padding:22px 0 30px;font-size:13px;color:var(--ink-mid)}
+.foot .wrap{display:grid;gap:10px}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px 14px}
+.foot a{color:var(--ink-soft);text-decoration:none}
+.help-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding:14px 16px;border-radius:18px;background:var(--paper-warm)}
+.help-strip p{margin:0;font-size:14px}
+@media (max-width:420px){.stage{grid-template-columns:1fr;gap:12px}.side-info{grid-template-columns:auto 1fr;justify-items:start;align-items:center;width:100%}.door{grid-template-columns:auto 1fr;justify-items:start;text-align:start}.door svg{width:44px;height:60px}}
+@media (max-width:879px){.steps:not(.all) li.done:not(.prev),.steps:not(.all) li.later:not(.next){display:none}}
+@media (min-width:880px){.allsteps{display:none}}
+@media (max-width:400px){.logo span{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ═════════ habillage contessa.ma : aubergine, or, ivoire ═════════ */
+body{background:var(--paper)}
+main{padding:0 0 46px}
+.screen{padding-top:22px}
+.lead{font-size:16px}
+/* barre du haut, comme sur le site */
+.top{background:#0F1B33;border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:inset 0 -1px 0 rgba(207,198,184,.28)}
+.top .wrap{min-height:60px}
+.logo{color:#FFFFFF}.logo b{font-size:22px}
+.logo span{color:#CFC6B8;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+html[lang="ar"] .logo span{letter-spacing:0;text-transform:none;font-size:13px}
+.langs{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+.langs button{color:#C7CCD8}
+.langs button[aria-pressed="true"]{background:var(--gold);color:#0F1B33}
+.iconbtn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#FFFFFF}
+.top :focus-visible{outline-color:var(--gold)}
+/* bandeau d'accueil */
+.pick{padding-top:0}
+.hero{position:relative;overflow:hidden;margin:0 -16px;padding:34px 16px 30px;background:#0F1B33;color:#FFFFFF}
+.hero::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(27,42,74,.9),transparent 68%);inset-inline-end:-150px;top:-190px;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{color:#FFFFFF;font-size:clamp(34px,8.4vw,54px)}
+.hero h1 em,.hub h1 em{color:var(--gold)}
+.hub h1 em,.sec-h h2 em{color:var(--gold-ink)}
+.hero .lead{color:#C7CCD8;max-width:34em}
+@media (min-width:1152px){.hero{margin:22px 0 0;border-radius:22px;padding:46px 44px 40px}}
+.me{margin-top:22px;border:1px solid rgba(207,198,184,.45);background:rgba(255,255,255,.06);border-radius:22px;padding:18px;max-width:640px}
+.me h2{font-size:22px;margin:0 0 4px;color:#FFFFFF}
+.me>p{margin:0 0 12px;font-size:14.5px;color:#C7CCD8}
+.me .eyebrow{color:var(--gold)}
+.me form{display:flex;gap:8px;flex-wrap:wrap}
+.me input{flex:1 1 200px;min-width:0;height:50px;border-radius:var(--pill);border:1px solid transparent;background:#fff;padding:0 18px;font:inherit;color:var(--ink)}
+.me input:focus{outline:2px solid var(--gold);outline-offset:2px}
+.me form .btn{background:var(--gold);color:#0F1B33;min-height:50px;font-weight:600}
+.me form .btn:hover{background:#CFC6B8}
+.me .res{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.me .msg{margin:12px 0 0;font-size:14px;color:#C7CCD8}
+.me .msg.err{color:#F3B9A6}
+.me .linkbtn{color:var(--gold);white-space:normal;text-align:start}
+.sec-h{margin-top:34px}.sec-h h2{font-size:clamp(26px,6vw,36px)}.sec-h .small{margin-top:6px}
+.fams{gap:26px;margin-top:20px}
+.fam h3{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+html[lang="ar"] .fam h3{letter-spacing:0;font-size:14px}
+.models{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.model{background:#fff;border-radius:22px;padding:0 0 14px;overflow:hidden;gap:2px;transition:border-color .2s,transform .25s cubic-bezier(.22,1,.36,1)}
+.model:hover{transform:translateY(-3px);border-color:var(--champagne)}
+.model .mph{display:block;width:100%;background:var(--paper-warm);margin-bottom:10px}
+.model .mphoto{display:block;width:100%;height:150px;object-fit:contain;mix-blend-mode:multiply;margin:0;border-radius:0;background:none}
+.model b,.model small,.model .done-n,.model .go{padding:0 14px}
+.model b{font-size:22px;color:var(--ink)}
+.model{color:var(--ink)}
+.model.big{grid-template-columns:96px 1fr;align-items:center;gap:2px 0;padding:0;background:#fff;border-color:transparent}
+.model.big .mphoto{grid-row:span 3;width:96px;height:128px;object-fit:contain;background:var(--paper-warm)}
+.model.big b{padding-top:12px}.model.big .go{padding-bottom:12px;font-size:13.5px;color:var(--gold-ink);font-weight:600}
+.reassure{margin-top:22px;text-align:center}
+.help-strip{border-radius:22px;background:var(--paper-warm);padding:16px 18px}
+/* accueil du modèle */
+.hub-top{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.plinth{width:112px;height:168px;box-sizing:border-box;border-radius:22px;background:radial-gradient(120% 90% at 50% 0%,#fff,var(--paper-warm));display:grid;place-items:center;padding:10px}
+.plinth{overflow:hidden}
+.plinth img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;display:block;min-height:0}
+.hub h1{font-size:clamp(28px,7vw,44px)}
+.hub .lead{margin-top:6px}
+.hub .linkbtn{margin-top:8px}
+@media (min-width:880px){.plinth{width:150px;height:220px}}
+.bigs{display:grid;gap:12px;margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.big{position:relative;display:grid;grid-template-columns:48px 1fr;gap:4px 14px;align-items:center;text-align:start;border:1px solid var(--line);background:#fff;border-radius:22px;padding:18px 18px 16px;transition:border-color .2s,transform .25s cubic-bezier(.22,1,.36,1)}
+.big:hover{border-color:var(--champagne);transform:translateY(-3px)}
+.big .no{position:absolute;top:14px;inset-inline-end:16px;font-family:var(--serif);font-size:15px;color:var(--gold-ink)}
+.big .ic{grid-row:span 2;width:48px;height:48px;border-radius:14px;background:var(--lilas);color:var(--prune);display:grid;place-items:center}
+.big .ic svg{width:24px;height:24px}
+.big b{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.2;padding-inline-end:26px}
+html[lang="ar"] .big b{font-family:'IBM Plex Sans Arabic',var(--sans);font-weight:600;font-size:18px}
+.big small{font-size:13.5px;color:var(--ink-mid);line-height:1.4}
+.big .st{grid-column:1/-1;margin-top:10px;display:inline-flex;align-items:center;gap:6px;justify-self:start;font-size:13.5px;font-weight:600;color:#fff;background:var(--ink);border-radius:var(--pill);padding:8px 16px}
+.big .st svg{width:16px;height:16px}
+.big.ok{background:var(--ok-soft);border-color:#BFDCC8}
+.big.ok .st{background:#fff;color:var(--ok)}
+.big.ok .ic{background:#fff;color:var(--ok)}
+.more{margin-top:14px;border:1px solid var(--line);border-radius:22px;background:var(--paper-soft);overflow:hidden}
+.more summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px}
+.more summary::-webkit-details-marker{display:none}
+.more summary b{display:block;font-weight:600;font-size:15.5px}
+.more summary small{display:block;font-size:13px;color:var(--ink-mid);margin-top:2px}
+.more summary i{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s}
+.more summary i svg{width:16px;height:16px;transform:rotate(90deg)}
+.more[open] summary i{transform:rotate(180deg)}
+.more .missions{margin:0;padding:0 14px 14px}
+.mis{background:#fff;border-radius:16px}
+.admin-card{display:grid;grid-template-columns:44px 1fr;gap:14px;margin-top:14px;padding:20px;border-radius:22px;background:#0F1B33;color:#FFFFFF;position:relative;overflow:hidden}
+.admin-card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.admin-card .ic{width:44px;height:44px;border-radius:12px;background:rgba(207,198,184,.16);color:var(--gold);display:grid;place-items:center}
+.admin-card .ic svg{width:22px;height:22px}
+.admin-card h3{color:#FFFFFF;font-size:19px}
+.admin-card p{margin:6px 0 0;font-size:14.5px;line-height:1.6;color:#C7CCD8}
+/* une action */
+.play-head h2{font-size:clamp(26px,6.4vw,36px)}
+.play{gap:14px;grid-template-columns:minmax(0,1fr)}
+.play>*{min-width:0}
+@media (min-width:880px){.play{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.stepsc{background:#fff;border-radius:22px;padding:18px}
+.steps{gap:10px}
+.steps li{font-size:15px;grid-template-columns:32px 1fr;gap:12px;align-items:center}
+.steps li::before{width:32px;height:32px;font-size:13px}
+.steps li.now{font-size:17px;line-height:1.45;font-weight:500;color:var(--ink);background:var(--lilas);border-radius:16px;padding:12px 12px;margin:0 -6px}
+.steps li.now::before{background:var(--ink);border-color:var(--ink);color:var(--gold);box-shadow:none}
+.steps-tools{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;padding:10px 12px;border-radius:18px;background:#0F1B33;color:#FFFFFF;direction:ltr}
+html[dir="rtl"] .seq{flex-direction:row-reverse}
+.seq[hidden]{display:none}
+.seq-t{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-inline-end:4px}
+.seq .tk{min-width:34px;height:34px;padding:0 10px;border-radius:17px;display:inline-grid;place-items:center;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.08);color:#B9AEC4;border:1px solid rgba(255,255,255,.1);white-space:nowrap}
+.seq .tk.key{padding:0;width:34px;font-size:16px}
+.seq .tk.now{background:var(--gold);color:#0F1B33;border-color:var(--gold);box-shadow:0 0 0 4px rgba(207,198,184,.28)}
+.seq .tk.done{background:transparent;color:#7FCB9C;border-color:rgba(127,203,156,.4)}
+.seq .sep{font-style:normal;color:rgba(255,255,255,.3);font-size:13px}
+.stage{display:block;background:radial-gradient(120% 80% at 50% 0%,#fff,var(--paper-warm));border:1px solid var(--line);border-radius:22px;padding:18px 12px}
+.stage.wide{display:block}
+.lock[data-m]{width:auto;max-width:100%;padding:0;border-radius:0;background:none;box-shadow:none;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:center}
+.lock[data-m]::before{display:none}
+.lock.wide{flex-direction:column}
+.lk-ph{position:relative;flex:none;max-width:100%}
+.lk-ph img{display:block;width:100%;height:100%;mix-blend-mode:multiply;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;pointer-events:none}
+.lock.tall .lk-ph::after,.lock.wide .lk-ph::after{content:"";position:absolute;left:8%;right:8%;bottom:-10px;height:16px;border-radius:50%;background:radial-gradient(closest-side,rgba(15,27,51,.22),transparent);z-index:-1}
+/* zones à toucher sur la photo */
+.hs{position:absolute;width:calc(var(--r)*2);aspect-ratio:1;min-width:34px;transform:translate(-50%,-50%);border-radius:50%;border:0;background:transparent;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hs i{position:absolute;inset:0;border-radius:50%;border:2px solid transparent;transition:border-color .2s,box-shadow .2s,background .2s}
+.hs:hover i{border-color:rgba(207,198,184,.55)}
+.hs:active i,.hs.tap i{background:rgba(207,198,184,.35);border-color:var(--gold)}
+.hs.hintc{box-shadow:none!important}
+.hs-card,.hs-usb,.hs-key{min-width:26px}
+.hs.hintc i{border-color:var(--gold);box-shadow:0 0 0 4px rgba(207,198,184,.35),0 0 18px rgba(207,198,184,.9);animation:hsp 1.1s ease 3}
+@keyframes hsp{50%{box-shadow:0 0 0 9px rgba(207,198,184,.12),0 0 26px rgba(207,198,184,.95)}}
+.hs.ring i{border-color:#F2C14E;background:rgba(242,193,78,.35)}
+.hs-usb.on i{border-color:#57D18A;background:rgba(87,209,138,.35)}
+.kd{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px solid transparent;pointer-events:none;transition:border-color .2s,box-shadow .2s}
+.kd.on{border-color:var(--gold);box-shadow:0 0 10px rgba(207,198,184,.9)}
+.lk-ph .lk-led{position:absolute;width:9px;height:9px;transform:translate(-50%,-50%);border-radius:50%;background:transparent;pointer-events:none;transition:background .2s,box-shadow .2s}
+.led-green .lk-ph .lk-led{background:#57D18A;box-shadow:0 0 0 3px rgba(87,209,138,.3),0 0 14px #57D18A}
+.led-red .lk-ph .lk-led{background:#F06B4F;box-shadow:0 0 0 3px rgba(240,107,79,.3),0 0 14px #F06B4F}
+.led-amber .lk-ph .lk-led{background:#F2C14E;box-shadow:0 0 12px #F2C14E}
+.led-blue .lk-ph .lk-led{background:#5AB6F5;box-shadow:0 0 12px #5AB6F5}
+.led-green .lk-ph{filter:drop-shadow(0 0 10px rgba(87,209,138,.55))}
+.led-red .lk-ph{filter:drop-shadow(0 0 10px rgba(240,107,79,.5))}
+/* le clavier, agrandi */
+.lk-kp{flex:none;background:linear-gradient(160deg,#2A2030,#15101A 60%,#0E0A12);border-radius:22px;padding:12px 12px 14px;box-shadow:inset 0 0 0 1px rgba(207,198,184,.28)}
+.lk-kp p{margin:0 0 8px;font-size:11px;letter-spacing:.06em;color:#B9AEC4;text-align:center;max-width:190px;margin-inline:auto;line-height:1.35}
+.lk-kp>div{display:grid;grid-template-columns:repeat(3,56px);gap:8px;justify-content:center}
+.lk-kp.c2>div{grid-template-columns:repeat(2,60px)}
+.lk-kp.c6{width:100%;max-width:372px}
+.lk-kp.c6>div{grid-template-columns:repeat(6,minmax(0,1fr))}
+.lk-kp{max-width:100%;box-sizing:border-box}
+.stage{overflow:hidden}
+.lock.wide .lk-ph{max-width:calc(100% - 4px)}
+.lk-kp .lk-k{height:52px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:#F1E6CF;font-size:21px;font-weight:500;font-family:'Inter',system-ui,sans-serif;position:relative;padding:0;text-shadow:none;transition:background .15s,box-shadow .2s,border-color .2s}
+.lk-kp.c6 .lk-k{height:48px;font-size:18px}
+.lk-kp .lk-k:active,.lk-kp .lk-k.press{background:rgba(207,198,184,.4);color:#fff}
+.lk-kp .lk-k.hint{background:var(--gold);color:#0F1B33;border-color:var(--gold);box-shadow:0 0 0 4px rgba(207,198,184,.3),0 0 18px rgba(207,198,184,.8)}
+.lk-kp.any .lk-k:not(.hint):not([data-k="*"]):not([data-k="#"]){border-color:rgba(207,198,184,.75);box-shadow:0 0 0 2px rgba(207,198,184,.18)}
+.lk-kp .kbell small{position:absolute;right:5px;bottom:3px;line-height:0;color:#CFC6B8}
+.lk-kp .kbell small svg{width:13px;height:13px}
+.dark-lock .lk-kp .lk-k{color:rgba(241,230,207,.25)}
+.under{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.door{grid-template-columns:auto 1fr;display:grid;align-items:center;justify-items:start;gap:10px;text-align:start;font-size:14px}
+.door svg{width:38px;height:52px}
+.typed{min-height:0}
+.typed:empty{display:none}
+.voice{margin-top:10px}
+.vb{border-radius:18px;font-size:15px}
+.ctl{margin-top:12px}
+.ctl:empty{display:none}
+.acts:empty{display:none}
+/* l'empreinte en images */
+.fpc{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.fpg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:560px){.fpg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fpg figure{margin:0;position:relative;background:var(--paper-soft);border:1px solid var(--line);border-radius:16px;padding:8px 8px 10px;text-align:center}
+.fpg figure>span{position:absolute;top:8px;inset-inline-start:8px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--gold);font-size:12px;font-weight:600;display:grid;place-items:center}
+.fpg svg{width:100%;height:auto;max-height:96px;display:block}
+.fpg figcaption{font-size:12.5px;line-height:1.4;color:var(--ink-soft);margin-top:4px}
+.fpp{display:flex;align-items:center;gap:12px;margin:12px 0 10px;padding:10px 12px;border-radius:14px;background:var(--lilas)}
+.fpp .dots{display:flex;gap:6px}
+.fpp .dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--prune);background:#fff;transition:background .2s}
+.fpp .dots i.on{background:var(--prune)}
+.fpp b{font-size:14px;font-weight:600;color:var(--prune-deep)}
+.card{border-radius:22px}
+.note{border-radius:16px}
+/* pied de page, comme sur le site */
+.foot{background:#0F1B33;border-top:0;color:#B9AEC4;padding:26px 0 34px;box-shadow:inset 0 1px 0 rgba(207,198,184,.28)}
+.foot a{color:var(--gold)}
+.foot .small{color:#9F93AB}
+@media (max-width:480px){
+ .lk-kp>div{grid-template-columns:repeat(3,52px);gap:7px}
+ .lk-kp .lk-k{height:48px}
+ .stage{padding:16px 8px}
+ .lock[data-m]{gap:10px}
+ .bigs{grid-template-columns:1fr}
+}
+@media (max-width:360px){.lk-kp>div{grid-template-columns:repeat(3,46px);gap:6px}.lk-kp .lk-k{height:44px;font-size:19px}}
+
+h1,h2,h3{font-weight:600!important}h1 em,h2 em{font-style:normal}.logo b::after{display:none!important}.logo b{letter-spacing:-.035em!important;font-weight:600!important}.top{background:#fff!important;box-shadow:inset 0 -1px 0 #E3E5EA!important}.top .logo,.top .logo *,.top a{color:#0F1B33!important}.top .langs{background:#F5F3EE;border-color:#E3E5EA}.top .langs button{color:#1B2A4A;min-height:36px;min-width:40px}.top .langs button[aria-pressed=true]{background:#0F1B33;color:#fff}.foot,.foot .small{color:#C7CCD8!important}.model,.mis{background:#fff}.intro-card::before,.intro-card::after{display:none}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="home.html"><b>Contessa</b><span id="topSub">Guide interactif</span></a>
+    <div class="tools">
+      <div class="langs" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">دارجة</button>
+      </div>
+      <button type="button" class="iconbtn" id="sound" aria-pressed="true"></button>
+    </div>
+  </div>
+</header>
+<main><div class="wrap" id="app"><noscript><p>Ce guide interactif a besoin de JavaScript. Vous pouvez aussi nous écrire sur WhatsApp au 06 60 11 29 15.</p></noscript></div></main>
+<footer class="foot">
+  <div class="wrap">
+    <nav id="footNav"></nav>
+    <p class="small" id="footNote"></p>
+  </div>
+</footer>
+<div id="modal"></div>
+<script>
+(function(){
+"use strict";
+/* ═════════ langue ═════════ */
+var L=function(fr,en,ar){return {fr:fr,en:en,ar:ar};};
+var lang="fr";
+try{var q=new URLSearchParams(location.search).get("lang"),sl=localStorage.getItem("ct-guide-lang");
+  if(q&&/^(fr|en|ar)$/.test(q))lang=q;else if(sl&&/^(fr|en|ar)$/.test(sl))lang=sl;}catch(e){}
+function t(o){if(o==null)return "";if(typeof o==="string")return o;return o[lang]||o.fr||"";}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function $(s){return document.querySelector(s);}
+function pad3(n){return String(n).padStart(3,"0");}
+var CONF=L("à confirmer avec Contessa","to confirm with Contessa","خاص التأكيد مع كونتيسا");
+var WA="212660112915";
+
+/* ═════════ icônes ═════════ */
+function sv(d,w){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(w||1.8)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';}
+var I={
+ key:sv('<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/>'),
+ users:sv('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/>'),
+ minus:sv('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 11h6"/>'),
+ shield:sv('<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="M9.5 12l2 2 3.5-4"/>'),
+ voice:sv('<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>'),
+ phone:sv('<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>'),
+ batt:sv('<rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10v4"/>'),
+ bell:sv('<path d="M6 16h12c-1.5-1.6-2-3.2-2-6a4 4 0 0 0-8 0c0 2.8-.5 4.4-2 6z"/><path d="M10.3 19a1.8 1.8 0 0 0 3.4 0"/>'),
+ mkey:sv('<circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/>'),
+ alert:sv('<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/>'),
+ reset:sv('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>'),
+ tip:sv('<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>'),
+ back:'<svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+ arrow:'<svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+ sound:sv('<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/>'),
+ mute:sv('<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="m17 9 5 5M22 9l-5 5"/>'),
+ finger:sv('<path d="M12 4a7 7 0 0 0-7 7v3M19 13v-2a7 7 0 0 0-3.5-6"/><path d="M8.5 20a10 10 0 0 0 1-5v-4a2.5 2.5 0 0 1 5 0v1"/><path d="M12 11v4a14 14 0 0 1-1.5 6M15 15a17 17 0 0 1-1 5M17.5 16.5v.5"/>',1.5),
+ card:sv('<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 15h4M15 10a3 3 0 0 1 0 4M17.5 8.5a6 6 0 0 1 0 7"/>'),
+ face:sv('<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/>'),
+ usb:sv('<path d="M12 3v14M9 6l3-3 3 3M8 11v2l4 3 4-3v-3"/><circle cx="12" cy="19" r="2"/>'),
+ clock:sv('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+ play:sv('<path d="M8 5v14l11-7z"/>'),
+ wa:sv('<path d="M21 12a9 9 0 1 1-3.5-7.1L21 4l-1 4a9 9 0 0 1 1 4z"/><path d="M9 10c0 3 2 5 5 5l1.5-1.5-2-1-1 1a3 3 0 0 1-2-2l1-1-1-2z"/>',1.5)
+};
+document.head.insertAdjacentHTML("beforeend",'<style>html[dir="rtl"] .flip{transform:scaleX(-1)}</style>');
+function medal(){return '<svg class="medal" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#E9D4A2"/><stop offset=".5" stop-color="#CFC6B8"/><stop offset="1" stop-color="#8E7A55"/></linearGradient></defs><path d="M30 4h14l6 22H36zM70 4H56l-6 22h14z" fill="#0F1B33"/><circle cx="50" cy="60" r="34" fill="url(#mg)"/><circle cx="50" cy="60" r="27" fill="none" stroke="#0F1B33" stroke-opacity=".25" stroke-width="2"/><rect x="40" y="52" width="20" height="18" rx="3" fill="#0F1B33"/><path d="M44 52v-5a6 6 0 0 1 12 0v5" fill="none" stroke="#0F1B33" stroke-width="3.5"/><circle cx="50" cy="61" r="2.5" fill="#CFC6B8"/></svg>';}
+
+/* ═════════ modèles ═════════ */
+var MODELS={
+ x5:{name:"X5",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",sub:L("Clavier, empreinte, badge","Keypad, fingerprint, card","لوحة الأرقام، البصمة، الكارط")},
+ x5cam:{name:"X5 Cam",fam:"x5",menu:"802",wifi:"yes",dev:"SmartLock-CAP",sub:L("Clavier, empreinte, badge, caméra sonnette","Keypad, fingerprint, card, doorbell camera","لوحة الأرقام، البصمة، الكارط، كاميرا الجرس")},
+ x5plus:{name:"X5 Plus",fam:"x5",menu:"x5",wifi:"maybe",check:true,dev:"Home Door Lock PRO",sub:L("Clavier, empreinte, badge","Keypad, fingerprint, card","لوحة الأرقام، البصمة، الكارط")},
+ m1pro:{name:"M1 Pro",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",sub:L("Clavier, empreinte, badge","Keypad, fingerprint, card","لوحة الأرقام، البصمة، الكارط")},
+ i30:{name:"i30",fam:"vc",wifi:"yes",dev:"Smart Lock",sub:L("Visage 3D, appel vidéo, écran tactile","3D face, video call, touch screen","الوجه 3D، مكالمة فيديو، شاشة لمس")},
+ i40:{name:"i40",fam:"vc",wifi:"yes",dev:"Smart Lock",sub:L("Visage 3D, appel vidéo, écran tactile","3D face, video call, touch screen","الوجه 3D، مكالمة فيديو، شاشة لمس")},
+ m1profc:{name:"M1 Pro FC",fam:"m1",wifi:"yes",dev:"Smart Lock",sub:L("Clavier, empreinte, badge, codes directs","Keypad, fingerprint, card, direct codes","لوحة الأرقام، البصمة، الكارط، كودات مباشرة")},
+ i50:{name:"i50",fam:"vc",wifi:"yes",dev:"Smart Lock",basic:true,sub:L("Visage 3D, appel vidéo, sonnette","3D face, video call, doorbell","الوجه 3D، مكالمة فيديو، الجرس")},
+ k10:{name:"K10",fam:"vc",wifi:"yes",dev:"Smart Lock",basic:true,sub:L("Visage, caméra, empreinte, sonnette","Face, camera, fingerprint, doorbell","الوجه، الكاميرا، البصمة، الجرس")},
+ urus:{name:"Urus",fam:"vc",wifi:"yes",dev:"Smart Lock",basic:true,sub:L("Visage, caméra, empreinte, sonnette","Face, camera, fingerprint, doorbell","الوجه، الكاميرا، البصمة، الجرس")},
+ a30:{name:"A30",fam:"vc",wifi:"yes",dev:"Smart Lock",basic:true,sub:L("Visage, caméra, empreinte, sonnette","Face, camera, fingerprint, doorbell","الوجه، الكاميرا، البصمة، الجرس")},
+ d5slim:{name:"D5 Slim",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",basic:true,sub:L("Porte aluminium : clavier, empreinte, badge","Aluminium door: keypad, fingerprint, card","باب الألومنيوم: لوحة الأرقام، البصمة، الكارط")},
+ d5prime:{name:"D5 Prime",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",basic:true,sub:L("Porte aluminium : clavier, empreinte, badge","Aluminium door: keypad, fingerprint, card","باب الألومنيوم: لوحة الأرقام، البصمة، الكارط")},
+ x5mini:{name:"X5 Mini",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",basic:true,sub:L("Clavier, empreinte, badge","Keypad, fingerprint, card","لوحة الأرقام، البصمة، الكارط")},
+ x1:{name:"X1",fam:"x5",menu:"x5",wifi:"maybe",dev:"Home Door Lock PRO",basic:true,sub:L("Poignée : empreinte et clavier","Handle: fingerprint and keypad","المقبض: البصمة ولوحة الأرقام")}
+};
+["x5cam","i30","i40","i50","k10","urus","a30"].forEach(function(k){MODELS[k].cam=true;});
+["x5cam","i30","i40","i50","k10","urus","a30","m1pro"].forEach(function(k){MODELS[k].bell=true;});
+MODELS.m1pro.bellKey=true;
+var PHOTO={x5:"x5",x5cam:"x5-cam",x5plus:"x5-plus",x5mini:"x5-mini",x1:"x1",m1pro:"m1-pro",m1profc:"m1-pro-fc",i30:"i30",i40:"i40",i50:"i50",k10:"k10",urus:"urus",a30:"a30",d5slim:"d5-slim",d5prime:"d5-prime"};
+function photo(k){return '<img class="mphoto" src="img/produits/'+PHOTO[k]+'.webp" alt="" width="60" height="80" loading="lazy" decoding="async">';}
+var BASIC_OK=["open","bell","battery","keys"];
+var FAMS=[["x5",L("Série X5 et M1 Pro","X5 series and M1 Pro","السلسلة X5 و M1 Pro"),["x5","x5cam","x5plus","x5mini","x1","m1pro"]],["vc",L("Série i (visage 3D)","i series (3D face)","السلسلة i (الوجه 3D)"),["i30","i40","i50"]],["vc",L("K10, Urus et A30","K10, Urus and A30","K10، Urus و A30"),["k10","urus","a30"]],["m1",L("M1 Pro FC (codes directs)","M1 Pro FC (direct codes)","M1 Pro FC (كودات مباشرة)"),["m1profc"]],["x5",L("Série D5 (portes aluminium)","D5 series (aluminium doors)","السلسلة D5 (بيبان الألومنيوم)"),["d5slim","d5prime"]]];
+var ACTORS=[["vous",L("Vous","You","نتا")],["sara",L("Sara · famille","Sara · family","سارة · العائلة")],["karim",L("Karim · locataire","Karim · tenant","كريم · الكاري")],["inconnu",L("Un inconnu","A stranger","واحد براني")]];
+function actorName(id){var a=ACTORS.filter(function(x){return x[0]===id;})[0];return a?t(a[1]).split(" · ")[0]:id;}
+
+/* ═════════ voix de la serrure ═════════ */
+var V={
+ adminCheck:L("Vérification administrateur.","Administrator verification.","التحقق ديال المسؤول."),
+ x5root:L("1 : administrateur. 2 : utilisateurs. 3 : système. 4 : réinitialisation.","1: administrator. 2: users. 3: system. 4: factory reset.","1: المسؤول. 2: المستخدمين. 3: النظام. 4: الرجوع لإعدادات المعمل."),
+ x5admin:L("1 : ajouter un administrateur. 2 : supprimer un administrateur. 3 : réseau.","1: add an administrator. 2: delete an administrator. 3: network.","1: زيد مسؤول. 2: مسح مسؤول. 3: الشبكة."),
+ x5users:L("1 : ajouter un utilisateur. 2 : supprimer un utilisateur.","1: add a user. 2: delete a user.","1: زيد مستخدم. 2: مسح مستخدم."),
+ x5udel:L("1 : supprimer par numéro. 2 : supprimer tous les utilisateurs.","1: delete by number. 2: delete all users.","1: مسح بالنمرة. 2: مسح كاع المستخدمين."),
+ x5sys:L("1 : voix. 2 : mode d'ouverture. 3 : re-verrouillage différé.","1: voice. 2: unlock mode. 3: delayed re-lock.","1: الصوت. 2: طريقة الحلان. 3: السدّان المؤجل."),
+ p802sys:L("1 : voix. 2 : mode d'ouverture. 3 : langue. 4 : heure. 5 : numéro de chambre.","1: voice. 2: unlock mode. 3: language. 4: time. 5: room number.","1: الصوت. 2: طريقة الحلان. 3: اللغة. 4: الساعة. 5: نمرة البيت."),
+ net:L("1 : mode hotspot. 2 : connexion rapide.","1: hotspot mode. 2: quick connection.","1: وضع الهوتسبوت. 2: الربط السريع."),
+ voiceOpt:L("1 : voix activée. 2 : voix coupée.","1: voice on. 2: voice off.","1: الصوت شاعل. 2: الصوت طافي."),
+ modeOpt:L("1 : ouverture simple. 2 : ouverture combinée.","1: single unlock. 2: combination unlock.","1: حلان بوسيلة وحدة. 2: حلان بجوج وسائل."),
+ lang802:L("1 : chinois. 2 : anglais.","1: Chinese. 2: English.","1: الشينوية. 2: الإنجليزية."),
+ vcroot:L("1 : ajouter. 2 : supprimer. 3 : système. 4 : consultation.","1: add. 2: delete. 3: system. 4: query.","1: زيد. 2: مسح. 3: النظام. 4: الاستعلام."),
+ vcadd:L("1 : ajouter un administrateur. 2 : ajouter un utilisateur.","1: add an administrator. 2: add a user.","1: زيد مسؤول. 2: زيد مستخدم."),
+ vcdel:L("1 : supprimer en présentant l'identifiant. 2 : supprimer par numéro.","1: delete by presenting it. 2: delete by user ID.","1: مسح بتقديم الوسيلة. 2: مسح بالنمرة."),
+ vcsys:L("1 : date et heure. 2 : réglages d'installation. 3 : fonctions. 4 : réinitialisation.","1: date and time. 2: install settings. 3: functions. 4: factory reset.","1: التاريخ والساعة. 2: إعدادات التركيب. 3: الوظائف. 4: الرجوع لإعدادات المعمل."),
+ vcfunc:L("1 : réseau. 2 : volume. 3 : double authentification.","1: network. 2: volume. 3: double authentication.","1: الشبكة. 2: الصوت. 3: التحقق الدوبل."),
+ vcq:L("1 : nombre d'utilisateurs. 2 : historique.","1: user count. 2: records.","1: عدد المستخدمين. 2: السجل."),
+ enrolAny:L("Entrez un code puis #, posez le doigt ou passez le badge.","Enter a code then #, place a finger or tap a card.","دخّل كود ومن بعد #، حط الصبع ولا دوّز الكارط."),
+ enrolVC:L("Présentez le visage, l'empreinte, le code ou le badge.","Present the face, fingerprint, code or card.","قدّم الوجه، البصمة، الكود ولا الكارط."),
+ repeat:L("Entrez le code à nouveau.","Enter the code again.","عاود دخّل الكود."),
+ mismatch:L("Les codes ne correspondent pas.","The codes don't match.","الكودات ماشي بحال بحال."),
+ already:L("Déjà enregistré.","Already registered.","مسجّل من قبل."),
+ confirmHash:L("Appuyez sur # pour confirmer.","Press # to confirm.","ورّك # باش تأكد."),
+ notFound:L("Numéro introuvable.","Number not found.","النمرة ما كايناش."),
+ keepAdmin:L("Il faut garder au moins un administrateur.","At least one administrator must remain.","خاص يبقى على الأقل مسؤول واحد."),
+ opened:L("Porte ouverte.","Door open.","الباب تحل."),
+ openedFactory:L("Porte ouverte (code d'usine).","Door open (factory code).","الباب تحل (كود المعمل)."),
+ refused:L("Échec de vérification.","Verification failed.","التحقق ما نجحش."),
+ lowBatt:L("Tension basse, remplacez les piles.","Low voltage, please replace the batteries.","الضو ضعيف، بدّل البطاريات."),
+ lowBattVC:L("Batterie faible, rechargez la batterie.","Low battery, please charge the battery.","البطارية ضعيفة، شارجيها."),
+ netMode:L("Configuration réseau.","Network configuration.","إعداد الشبكة."),
+ nopenOn:L("Mode toujours ouvert.","Normally open mode.","وضع الحلان الدايم."),
+ nopenOff:L("Mode toujours ouvert désactivé.","Normally open mode off.","وضع الحلان الدايم طفا."),
+ presentValid:L("Présentez un identifiant valide.","Present a valid credential.","قدّم وسيلة صالحة."),
+ second:L("Présentez le deuxième identifiant.","Present the second credential.","قدّم الوسيلة الثانية."),
+ exit:L("Sortie du menu.","Exiting the menu.","خرجتي من القائمة."),
+ timeout:L("Délai dépassé, sortie du menu.","Time out, exiting the menu.","فات الوقت، خرجتي من القائمة."),
+ resetDone:L("Réinitialisation terminée.","Factory reset complete.","رجع لإعدادات المعمل."),
+ resetConfirm:L("Appuyez sur # pour confirmer la réinitialisation.","Press # to confirm the factory reset.","ورّك # باش تأكد الرجوع لإعدادات المعمل."),
+ resetVerify:L("Réinitialisation : vérification administrateur.","Factory reset: administrator verification.","الرجوع لإعدادات المعمل: التحقق ديال المسؤول."),
+ langNoUsers:L("La langue ne change que s'il n'y a aucun utilisateur.","The language only changes when there are no users.","اللغة ما كتبدّل غير ملي ما كاين حتى مستخدم."),
+ langUnknown:L("Code de langue non disponible sur ce modèle.","Language code not available on this model.","هاد الكود ديال اللغة ماكاينش فهاد الموديل."),
+ techOnly:L("Réglage réservé au technicien.","Technician setting.","إعداد خاص بالتقني."),
+ factoryMenu:L("Menu usine : entrez le code puis #.","Factory menu: enter the code then #.","قائمة المعمل: دخّل الكود ومن بعد #."),
+ unknownCode:L("Code inconnu.","Unknown code.","كود ما معروفش."),
+ enterNum:L("Entrez le numéro, puis #.","Enter the number, then #.","دخّل النمرة، ومن بعد #."),
+ enterTime:L("Entrez la date et l'heure, puis #.","Enter the date and time, then #.","دخّل التاريخ والساعة، ومن بعد #."),
+ enterRoom:L("Entrez le numéro de chambre, 4 chiffres, puis #.","Enter the room number, 4 digits, then #.","دخّل نمرة البيت، 4 أرقام، ومن بعد #."),
+ enterLevel:L("Choisissez le niveau.","Choose the level.","ختار المستوى."),
+ timeSet:L("Heure enregistrée.","Time saved.","الساعة تسجّلات."),
+ saved:L("Réglage enregistré.","Setting saved.","الإعداد تسجّل."),
+ badInput:L("Saisie incorrecte.","Invalid entry.","الإدخال غالط."),
+ volSet:L("Volume réglé.","Volume set.","الصوت تضبط."),
+ dblOn:L("Double authentification activée.","Double authentication on.","التحقق الدوبل شاعل."),
+ dblOff:L("Double authentification désactivée.","Double authentication off.","التحقق الدوبل طافي."),
+ remoteReq:L("Demande d'ouverture envoyée au téléphone.","Unlock request sent to the phone.","طلب الحلان تصيفط للتيليفون."),
+ antiSkid:L("Fonction anti-skid.","Anti-skid function.","وظيفة anti-skid."),
+ full:L("Mémoire pleine.","Memory full.","الذاكرة عامرة."),
+ presentDel:L("Présentez l'identifiant à supprimer.","Present the credential to delete.","قدّم الوسيلة اللي بغيتي تمسح."),
+ bell:L("Ding-dong ! La sonnette retentit à l'intérieur.","Ding-dong! The chime rings inside.","دينغ دونغ! الجرس كيصوني لداخل."),
+ bellApp:L("Ding-dong ! L'appel arrive aussi sur le téléphone : vous voyez le visiteur et vous pouvez lui ouvrir.","Ding-dong! The call also reaches the phone: you see the visitor and can let them in.","دينغ دونغ! المكالمة كتوصل حتى للتيليفون: كتشوف الزائر وتقدر تحل ليه."),
+ mech:L("Porte ouverte avec la clé mécanique.","Door opened with the mechanical key.","الباب تحل بالساروت الميكانيكي."),
+ kpBack:L("Clavier de nouveau disponible.","Keypad available again.","لوحة الأرقام رجعات خدامة."),
+ keys5:L("Touches 5 et # allumées.","Keys 5 and # light up.","5 و # شعلو."),
+ relockSet:L("Re-verrouillage différé réglé.","Delayed re-lock set.","السدّان المؤجل تضبط."),
+ battIn:L("Batterie en place.","Battery in place.","البطارية فبلاصتها."),
+ deletedAll:L("Tous les utilisateurs supprimés. Les administrateurs restent.","All users deleted. Administrators are kept.","تمسحو كاع المستخدمين. المسؤولين بقاو."),
+ remoteOpen:L("Ouverture à distance acceptée.","Remote unlock approved.","الحلان من بعيد تقبل.")
+};
+V.codeLen=function(a,b){return L("Le code doit faire de "+a+" à "+b+" chiffres.","The code must have "+a+" to "+b+" digits.","الكود خاصو يكون من "+a+" حتى "+b+" أرقام.");};
+V.again=function(n,m){return L("Posez encore le même doigt ("+n+"/"+m+").","Place the same finger again ("+n+"/"+m+").","حط نفس الصبع عاوتاني ("+n+"/"+m+").");};
+V.enrolled=function(n){return L("Enregistré. Utilisateur numéro "+n+".","Saved. User number "+n+".","تسجّل. المستخدم نمرة "+n+".");};
+V.deleted=function(n){return L("Utilisateur "+n+" supprimé.","User "+n+" deleted.","المستخدم "+n+" تمسح.");};
+V.locked=function(s){return L("Clavier bloqué. Réessayez dans "+s+" s.","Keypad locked. Try again in "+s+" s.","لوحة الأرقام مسدودة. عاود من بعد "+s+" ثانية.");};
+V.count=function(n){return L(n+" utilisateurs enregistrés.",n+" users registered.",n+" مستخدمين مسجّلين.");};
+V.rec=function(r){return r?L("Dernière ouverture : utilisateur "+r.num+".","Last opening: user "+r.num+".","آخر حلان: المستخدم "+r.num+"."):L("Aucun historique.","No records.","ما كاين حتى سجل.");};
+var LANGNAME={zh:L("chinois","Chinese","الشينوية"),en:L("anglais","English","الإنجليزية"),fr:L("français","French","الفرنسية"),ar:L("arabe","Arabic","العربية")};
+V.langSet=function(l){return L("Langue : "+LANGNAME[l].fr+".","Language: "+LANGNAME[l].en+".","اللغة: "+LANGNAME[l].ar+".");};
+
+/* ═════════ son ═════════ */
+var SOUND=true;try{SOUND=localStorage.getItem("ct-guide-son")!=="0";}catch(e){}
+var AC=null;
+function beep(kind){
+ if(!SOUND)return;
+ try{
+  AC=AC||new (window.AudioContext||window.webkitAudioContext)();
+  var seq={key:[[1320,.045]],ok:[[880,.09],[1320,.14]],err:[[280,.28]],menu:[[990,.06],[990,.06]],warn:[[620,.12],[520,.12],[620,.12]],bell:[[784,.32],[622,.5]]}[kind]||[[1000,.05]];
+  var tt=AC.currentTime;
+  seq.forEach(function(p){var o=AC.createOscillator(),g=AC.createGain();o.type="sine";o.frequency.value=p[0];
+   g.gain.setValueAtTime(.0001,tt);g.gain.exponentialRampToValueAtTime(.16,tt+.01);g.gain.exponentialRampToValueAtTime(.0001,tt+p[1]);
+   o.connect(g);g.connect(AC.destination);o.start(tt);o.stop(tt+p[1]+.02);tt+=p[1]+.04;});
+ }catch(e){}
+}
+
+/* ═════════ simulateur de serrure ═════════
+   Reproduit les séquences des notices fabricant utilisées par Contessa. Ce qui n'est pas documenté est signalé dans les missions. */
+var FACT={num:"—",role:"admin",type:"code",val:"123456",factory:true};
+function makeSim(model,ui){
+ var M=MODELS[model],F=M.fam,P802=M.menu==="802";
+ var LIM={x5:{n:5,s:30},m1:{n:5,s:180},vc:{n:5,s:30}}[F];
+ var S={users:[],seq:1,lang:(F==="x5")?"en":"fr",mode:1,dbl:false,nopen:false,wrong:0,lockUntil:0,battery:"ok",usb:false,charged:false,paired:false,pairUntil:0,
+  awake:0,door:"locked",ctx:null,buf:"",starEmpty:false,stars:0,first:null,records:[],skew:0,pendingRemote:false,win5:0,vol:2,voiceOn:true,timeoutOn:false,lastAct:0,closeT:null};
+ function now(){return Date.now()+S.skew;}
+ function emit(e,d){ui.emit(e,d||{});}
+ function say(p,tone){ui.say(p,tone||"info",S);}
+ function led(c){ui.led(c);}
+ function powered(){if(F==="vc")return S.battery!=="dead"&&S.battery!=="out";return S.battery!=="dead"||S.usb;}
+ function blocked(){return S.lockUntil>now();}
+ function admins(){return S.users.filter(function(u){return u.role==="admin";});}
+ function isFactory(){return admins().length===0;}
+ /* le premier code que la personne tape devient « son » code dans le jeu : on ne lui impose aucun chiffre */
+ function adopt(type,val){
+  if(type!=="code"||S.mine||S.noAdopt||isFactory())return;
+  val=String(val||"");if(!/^\d{6,16}$/.test(val))return;
+  var me=S.users.filter(function(u){return u.type==="code"&&u.who==="vous"&&!u.isNew;})[0];if(!me)return;
+  if(S.users.some(function(u){return u.type==="code"&&u!==me&&val.indexOf(u.val)>-1;}))return;
+  me.val=val.slice(0,10);S.mine=me.val;
+ }
+ function adminFor(type,val){
+  adopt(type,val);
+  if(isFactory())return (type==="code"&&val==="123456")?FACT:null;
+  return admins().filter(function(u){return u.type===type&&u.val===val;})[0]||null;
+ }
+ function userFor(type,val){
+  adopt(type,val);
+  if(isFactory()){
+   if(type==="code")return String(val).indexOf("123456")>-1?FACT:null;
+   if(F==="x5"&&(type==="finger"||type==="card"))return FACT;
+   return null;
+  }
+  if(type==="code"){var max=F==="m1"?22:16;if(val.length>max)return null;
+   return S.users.filter(function(u){return u.type==="code"&&val.indexOf(u.val)>-1;})[0]||null;}
+  return S.users.filter(function(u){return u.type===type&&u.val===val;})[0]||null;
+ }
+ function lockedMsg(){beep("err");say(V.locked(Math.ceil((S.lockUntil-now())/1000)),"err");}
+ function fail(type,val,actor){
+  S.wrong++;S.first=null;beep("err");led("red");say(V.refused,"err");emit("refused",{type:type,val:val,actor:actor});
+  if(S.wrong>=LIM.n){S.wrong=0;S.lockUntil=now()+LIM.s*1000;setTimeout(function(){say(V.locked(LIM.s),"err");},500);emit("lockout",{sec:LIM.s});}
+  setTimeout(function(){if(S.door!=="open")led(S.ctx?"amber":"idle");ui.refresh();},900);
+ }
+ function scheduleClose(){clearTimeout(S.closeT);if(S.nopen)return;S.closeT=setTimeout(function(){if(S.nopen)return;S.door="locked";led(S.ctx?"amber":"idle");ui.refresh();emit("closed");},3500);}
+ function openDoor(u,how,meta){
+  S.wrong=0;S.first=null;S.door="open";beep("ok");led("green");
+  S.records.unshift({num:u.num,how:how,at:now()});S.records=S.records.slice(0,30);
+  say(u.factory?V.openedFactory:(how==="remote"?V.remoteOpen:V.opened),"ok");
+  var low=(F==="vc"&&S.battery==="low")||(F!=="vc"&&S.battery==="low"&&!S.usb);
+  if(low)setTimeout(function(){beep("warn");say(F==="vc"?V.lowBattVC:V.lowBatt,"warn");emit("lowbatt");},650);
+  if(F==="m1"&&u.role==="admin"&&how!=="remote"){S.win5=now()+7000;setTimeout(function(){say(V.keys5,"info");},low?1300:650);}
+  emit("open",{u:u,how:how,meta:meta||{}});
+  scheduleClose();ui.refresh();
+ }
+ function attempt(type,val,meta){
+  if(!powered()){emit("dead");return;}
+  if(blocked()){lockedMsg();return;}
+  var u=userFor(type,val);
+  if(!u){fail(type,val,meta&&meta.actor);ui.refresh();return;}
+  var combo=(F==="vc"?S.dbl:S.mode===2)&&!u.factory;
+  if(combo){
+   if(!S.first||now()-S.first.at>10000||S.first.type===type){S.first={type:type,at:now()};beep("key");led("amber");say(V.second,"menu");emit("first",{u:u});ui.refresh();return;}
+   S.first=null;
+  }
+  openDoor(u,type,meta);
+ }
+ function setLang(l){S.lang=l;beep("ok");led("green");say(V.langSet(l),"ok");emit("lang",{lang:l});setTimeout(function(){led(S.ctx?"amber":"idle");ui.refresh();},900);}
+ function exitMenu(silent){S.ctx=null;S.buf="";if(!silent)say(V.exit,"menu");led("idle");emit("menuexit");}
+ function adminCheck(next){S.ctx={k:"admin",next:next};S.buf="";beep("menu");led("amber");say(V.adminCheck,"menu");emit("admincheck");}
+ function adminTry(type,val){
+  var c=S.ctx,a=adminFor(type,val);
+  if(!a){S.ctx=null;S.buf="";emit("adminfail");fail(type,val);return;}
+  S.wrong=0;beep("ok");emit("adminok",{a:a});c.next(a);
+ }
+ /* menus */
+ var TREES={
+  x5:{root:{say:"x5root",c:{1:"admin",2:"users",3:"sys",4:{act:"resetcheck"}}},
+   admin:{say:"x5admin",up:"root",c:{1:{enrol:"admin"},2:{input:"deladmin"},3:"net"}},
+   users:{say:"x5users",up:"root",c:{1:{enrol:"user"},2:"udel"}},
+   udel:{say:"x5udel",up:"users",c:{1:{input:"delnum"},2:{act:"delall"}}},
+   sys:{say:P802?"p802sys":"x5sys",up:"root",c:P802?{1:"voice",2:"mode",3:"lang802",4:{input:"time"},5:{input:"room"}}:{1:"voice",2:"mode",3:{act:"relock"}}},
+   net:{say:"net",up:"admin",c:{1:{act:"pair"},2:{act:"pair"}}},
+   voice:{say:"voiceOpt",up:"sys",c:{1:{act:"voiceon"},2:{act:"voiceoff"}}},
+   mode:{say:"modeOpt",up:"sys",c:{1:{act:"mode1"},2:{act:"mode2"}}},
+   lang802:{say:"lang802",up:"sys",c:{1:{act:"lzh"},2:{act:"len"}}}},
+  vc:{root:{say:"vcroot",c:{1:"vadd",2:"vdel",3:"vsys",4:"vq"}},
+   vadd:{say:"vcadd",up:"root",c:{1:{enrol:"admin"},2:{enrol:"user"}}},
+   vdel:{say:"vcdel",up:"root",c:{1:{act:"presentdel"},2:{input:"vdelid"}}},
+   vsys:{say:"vcsys",up:"root",c:{1:{input:"vtime"},2:{act:"tech"},3:"vfunc",4:{act:"vresetask"}}},
+   vfunc:{say:"vcfunc",up:"vsys",c:{1:{act:"pair"},2:{act:"vol"},3:{act:"dbl"}}},
+   vq:{say:"vcq",up:"root",c:{1:{act:"count"},2:{act:"rec"}}}}
+ };
+ var TREE=TREES[F]||{};
+ function menu(node){S.ctx={k:"menu",node:node};S.buf="";beep("menu");led("amber");say(V[TREE[node].say],"menu");emit("menu",{node:node});}
+ function menuKey(c,k){
+  var n=TREE[c.node];
+  if(k==="*"){if(n.up)menu(n.up);else exitMenu();return;}
+  if(k==="#"){say(V[n.say],"menu");return;}
+  var ch=n.c[k];
+  if(!ch){beep("err");say(V[n.say],"menu");return;}
+  if(typeof ch==="string"){menu(ch);return;}
+  if(ch.enrol){startEnrol(ch.enrol,c.node);return;}
+  if(ch.input){startInput(ch.input,c.node);return;}
+  if(ch.act)doAct(ch.act,c.node);
+ }
+ function doAct(a,parent){
+  if(a==="delall"){S.users=S.users.filter(function(u){return u.role==="admin";});beep("ok");say(V.deletedAll,"ok");emit("deleted",{all:true});return;}
+  if(a==="relock"){beep("ok");say(V.relockSet,"ok");emit("set",{what:"relock"});menu(parent);return;}
+  if(a==="pair"){startPair();return;}
+  if(a==="voiceon"||a==="voiceoff"){S.voiceOn=a==="voiceon";beep("ok");say(V.saved,"ok");emit("set",{what:"voice"});menu("sys");return;}
+  if(a==="mode1"||a==="mode2"){S.mode=a==="mode2"?2:1;beep("ok");say(V.saved,"ok");emit("set",{what:"mode",v:S.mode});menu("sys");return;}
+  if(a==="lzh"||a==="len"){setLang(a==="lzh"?"zh":"en");menu("sys");return;}
+  if(a==="resetcheck"){say(V.resetVerify,"warn");emit("resetask");S.ctx={k:"admin",next:function(){doReset();}};S.buf="";led("amber");return;}
+  if(a==="presentdel"){S.ctx={k:"presentdel",parent:parent};S.buf="";say(V.presentDel,"menu");emit("input",{what:"presentdel"});return;}
+  if(a==="tech"){beep("err");say(V.techOnly,"warn");return;}
+  if(a==="vresetask"){S.ctx={k:"confirmreset",parent:parent};say(V.resetConfirm,"warn");emit("resetask");return;}
+  if(a==="vol"){S.vol=S.vol%3+1;beep("ok");say(V.volSet,"ok");return;}
+  if(a==="dbl"){S.dbl=!S.dbl;beep("ok");say(S.dbl?V.dblOn:V.dblOff,"ok");emit("set",{what:"dbl",v:S.dbl});return;}
+  if(a==="count"){say(V.count(S.users.length),"info");return;}
+  if(a==="rec"){say(V.rec(S.records[0]),"info");return;}
+ }
+ function startPair(){S.pairUntil=now()+180000;S.ctx=null;S.buf="";beep("menu");led("blue");say(V.netMode,"menu");emit("pairing");}
+ function doReset(){
+  S.users=[];S.seq=1;S.nopen=false;S.mode=1;S.dbl=false;S.ctx=null;S.buf="";S.records=[];S.wrong=0;S.door="locked";
+  beep("ok");led("green");say(V.resetDone,"ok");emit("reset");setTimeout(function(){led("idle");ui.refresh();},1000);
+ }
+ /* enregistrement */
+ function codeRange(){return F==="x5"?[6,8]:[6,10];}
+ function startEnrol(role,parent){
+  if(role==="admin"&&F!=="m1"&&admins().length>=9){beep("err");say(V.full,"err");return;}
+  S.ctx={k:"enrol",role:role,parent:parent,step:"wait",code:"",fn:null,n:0,pending:null};S.buf="";
+  led("amber");say(F==="vc"?V.enrolVC:V.enrolAny,"menu");emit("enrolstart",{role:role});
+ }
+ function dupCode(b){return S.users.some(function(u){return u.type==="code"&&u.val===b;});}
+ function dupCred(type,v){return S.users.some(function(u){return u.type===type&&u.val===v;});}
+ function enrolKey(c,k){
+  if(k==="*"){if(S.buf){S.buf=S.buf.slice(0,-1);return;}if(c.pending){c.pending=null;}backFromEnrol(c);return;}
+  if(k==="#"){
+   if(c.pending){commit(c);return;}
+   var b=S.buf,r=codeRange();S.buf="";
+   if(c.step!=="code2"){
+    if(!b)return;
+    if(b.length<r[0]||b.length>r[1]){beep("err");say(V.codeLen(r[0],r[1]),"err");return;}
+    if(dupCode(b)){beep("err");say(V.already,"err");return;}
+    c.step="code2";c.code=b;beep("key");say(V.repeat,"menu");emit("enrolprog",{type:"code",n:1});return;
+   }
+   if(b!==c.code){beep("err");say(V.mismatch,"err");c.step="wait";c.code="";return;}
+   ready(c,{type:"code",val:b,who:ui.actor()});return;
+  }
+  S.buf+=k;
+ }
+ function enrolCred(c,type,actor){
+  if(dupCred(type,actor)){beep("err");say(V.already,"err");return;}
+  if(type==="finger"){var need=F==="x5"?5:3;if(c.fn!==actor){c.fn=actor;c.n=0;}c.n++;
+   if(c.n<need){beep("key");say(V.again(c.n,need),"menu");emit("enrolprog",{type:type,n:c.n,of:need});return;}}
+  ready(c,{type:type,val:actor,who:actor});
+ }
+ function ready(c,cred){
+  if(F==="vc"){c.pending=cred;beep("key");say(V.confirmHash,"menu");emit("enrolready",{cred:cred});return;}
+  commit(c,cred);
+ }
+ function commit(c,cred){
+  cred=cred||c.pending;c.pending=null;
+  var u={num:pad3(S.seq++),role:c.role,type:cred.type,val:cred.val,who:cred.who,isNew:true};
+  S.users.push(u);beep("ok");led("green");say(V.enrolled(u.num),"ok");emit("enrolled",{u:u});
+  if(F==="m1"){S.ctx=null;S.buf="";setTimeout(function(){led("idle");ui.refresh();},900);return;}
+  if(F==="vc"){setTimeout(function(){if(S.ctx&&S.ctx===c)menu(c.parent);ui.refresh();},1100);c.step="done";return;}
+  c.step="wait";c.code="";c.fn=null;c.n=0;setTimeout(function(){if(S.ctx===c)led("amber");ui.refresh();},900);
+ }
+ function backFromEnrol(c){if(F==="m1"||!c.parent){exitMenu();return;}menu(c.parent);}
+ /* saisies */
+ function startInput(what,parent){
+  S.ctx={k:"input",what:what,parent:parent};S.buf="";
+  var p={deladmin:V.enterNum,delnum:V.enterNum,vdelid:V.enterNum,time:V.enterTime,vtime:V.enterTime,room:V.enterRoom,m1clock:V.enterTime,m1vol:V.enterLevel,m1mode:V.enterLevel}[what];
+  say(p,"menu");emit("input",{what:what});
+ }
+ function remove(u){S.users=S.users.filter(function(x){return x!==u;});beep("ok");say(V.deleted(u.num),"ok");emit("deleted",{num:u.num,u:u});}
+ function inputKey(c,k){
+  if(k==="*"){if(S.buf){S.buf=S.buf.slice(0,-1);return;}if(c.parent)menu(c.parent);else exitMenu();return;}
+  if(c.what==="m1vol"||c.what==="m1mode"){
+   if(k==="#")return;
+   var ok=c.what==="m1vol"?/[0-3]/.test(k):/[12]/.test(k);
+   if(!ok){beep("err");say(V.badInput,"err");return;}
+   if(c.what==="m1vol")S.vol=+k;else S.mode=+k;
+   beep("ok");say(V.saved,"ok");emit("set",{what:c.what==="m1vol"?"vol":"mode",v:+k});exitMenu(true);return;
+  }
+  if(c.what==="m1clock"){if(k==="#")return;S.buf+=k;if(S.buf.length>=12){S.buf="";beep("ok");say(V.timeSet,"ok");emit("time");exitMenu(true);}return;}
+  if(k!=="#"){S.buf+=k;return;}
+  var b=S.buf;S.buf="";
+  if(c.what==="deladmin"||c.what==="delnum"||c.what==="vdelid"){
+   if(!b){return;}
+   var num=pad3(parseInt(b,10)),role=c.what==="deladmin"?"admin":c.what==="delnum"?"user":null;
+   var u=S.users.filter(function(x){return x.num===num&&(!role||x.role===role);})[0];
+   if(!u){beep("err");say(V.notFound,"err");emit("notfound",{num:num});return;}
+   if(u.role==="admin"&&admins().length<=1){beep("err");say(V.keepAdmin,"err");return;}
+   remove(u);return;
+  }
+  if(c.what==="time"){if(b.length!==10){beep("err");say(V.badInput,"err");return;}beep("ok");say(V.timeSet,"ok");emit("time");menu(c.parent);return;}
+  if(c.what==="vtime"){if(b.length<10){beep("err");say(V.badInput,"err");return;}beep("ok");say(V.timeSet,"ok");emit("time");menu(c.parent);return;}
+  if(c.what==="room"){if(b.length!==4){beep("err");say(V.badInput,"err");return;}beep("ok");say(V.saved,"ok");emit("set",{what:"room"});menu(c.parent);return;}
+ }
+ /* touches selon la famille */
+ function idleX5(k){
+  if(k==="*"){if(S.buf){S.buf=S.buf.slice(0,-1);S.stars++;if(S.stars>=3){S.buf="";S.stars=0;}S.starEmpty=false;}else{S.starEmpty=true;}return;}
+  S.stars=0;
+  if(k==="#"){
+   if(S.buf===""&&S.starEmpty){S.starEmpty=false;adminCheck(function(){menu("root");});return;}
+   S.starEmpty=false;
+   if(S.buf==="5"){S.buf="";S.ctx={k:"nopen"};beep("menu");led("amber");say(V.presentValid,"menu");emit("nopenask");return;}
+   if(S.buf==="")return;
+   var b=S.buf;S.buf="";attempt("code",b,{len:b.length,actor:ui.actor()});return;
+  }
+  S.starEmpty=false;S.buf+=k;
+  var m=/55566688(\d)$/.exec(S.buf);
+  if(m&&!P802){S.buf="";
+   if(S.users.length){beep("err");say(V.langNoUsers,"err");emit("langrefused");return;}
+   var map={"1":"en","4":"ar"};if(map[m[1]])setLang(map[m[1]]);else{beep("err");say(V.langUnknown,"err");}
+  }
+ }
+ function idleVC(k){
+  if(k==="*"){if(S.buf){S.buf=S.buf.slice(0,-1);S.starEmpty=false;}else S.starEmpty=true;return;}
+  if(k==="#"){
+   if(S.buf===""&&S.starEmpty){S.starEmpty=false;adminCheck(function(){menu("root");});return;}
+   S.starEmpty=false;var b=S.buf;S.buf="";
+   if(b==="888"){S.ctx={k:"factory"};beep("menu");led("amber");say(V.factoryMenu,"menu");emit("factorymenu");return;}
+   if(b)attempt("code",b,{len:b.length,actor:ui.actor()});return;
+  }
+  S.starEmpty=false;S.buf+=k;
+ }
+ function idleM1(k){
+  if(k==="*"){if(S.buf)S.buf=S.buf.slice(0,-1);return;}
+  if(k!=="#"){S.buf+=k;return;}
+  var b=S.buf;S.buf="";
+  if(b==="5"&&S.win5>now()){S.win5=0;S.nopen=!S.nopen;beep("ok");say(S.nopen?V.nopenOn:V.nopenOff,"ok");S.door=S.nopen?"open":"locked";if(!S.nopen)led("idle");emit("nopen",{on:S.nopen});return;}
+  if(b===""){if(S.paired){S.pendingRemote=true;beep("menu");led("blue");say(V.remoteReq,"menu");emit("remotereq");}return;}
+  var lm=/88991(\d)$/.exec(b);
+  if(lm){if(S.users.length){beep("err");say(V.langNoUsers,"err");emit("langrefused");return;}
+   var map={"1":"en","4":"fr","5":"ar"};if(map[lm[1]])setLang(map[lm[1]]);else{beep("err");say(V.langUnknown,"err");}return;}
+  var fn={
+   "1":function(){adminCheck(function(){startEnrol("admin",null);});},
+   "2":function(){adminCheck(function(){startEnrol("user",null);});},
+   "888":function(){adminCheck(function(){doReset();});},
+   "21":function(){adminCheck(function(){startInput("m1vol",null);});},
+   "31":function(){adminCheck(function(){startInput("m1mode",null);});},
+   "7":function(){adminCheck(function(){startInput("m1clock",null);});},
+   "51":function(){adminCheck(function(){S.ctx={k:"records",i:0};say(V.rec(S.records[0]),"info");});},
+   "9":function(){adminCheck(function(){startPair();});},
+   "01":function(){adminCheck(function(){S.ctx=null;say(V.antiSkid,"info");led("idle");});}
+  }[b];
+  if(fn){emit("fn",{code:b});fn();return;}
+  attempt("code",b,{len:b.length,actor:ui.actor()});
+ }
+ function ctxKey(c,k){
+  if(c.k==="admin"){
+   if(k==="*"){if(S.buf){S.buf=S.buf.slice(0,-1);}else exitMenu();return;}
+   if(k==="#"){var b=S.buf;S.buf="";if(b)adminTry("code",b);return;}
+   S.buf+=k;
+   if(F==="vc"&&adminFor("code",S.buf)){var b2=S.buf;S.buf="";adminTry("code",b2);}
+   return;
+  }
+  if(c.k==="menu"){menuKey(c,k);return;}
+  if(c.k==="enrol"){if(c.step==="done")return;enrolKey(c,k);return;}
+  if(c.k==="input"){inputKey(c,k);return;}
+  if(c.k==="nopen"){
+   if(k==="*"){if(S.buf)S.buf=S.buf.slice(0,-1);else exitMenu(true);return;}
+   if(k==="#"){var b3=S.buf;S.buf="";nopenTry("code",b3);return;}
+   S.buf+=k;return;
+  }
+  if(c.k==="presentdel"){
+   if(k==="*"){if(S.buf)S.buf=S.buf.slice(0,-1);else menu(c.parent);return;}
+   if(k==="#"){var b4=S.buf;S.buf="";var u=S.users.filter(function(x){return x.type==="code"&&x.val===b4;})[0];
+    if(!u){beep("err");say(V.notFound,"err");return;}S.ctx={k:"confirmdel",u:u,parent:c.parent};say(V.confirmHash,"menu");return;}
+   S.buf+=k;return;
+  }
+  if(c.k==="confirmdel"){
+   if(k==="#"){if(c.u.role==="admin"&&admins().length<=1){beep("err");say(V.keepAdmin,"err");menu(c.parent);return;}remove(c.u);menu(c.parent);return;}
+   if(k==="*"){menu(c.parent);}return;
+  }
+  if(c.k==="confirmreset"){if(k==="#"){doReset();return;}if(k==="*"){if(c.parent)menu(c.parent);else exitMenu();}return;}
+  if(c.k==="factory"){
+   if(k==="*"){if(S.buf)S.buf=S.buf.slice(0,-1);else exitMenu();return;}
+   if(k!=="#"){S.buf+=k;return;}
+   var f=S.buf;S.buf="";
+   var lm={"3001":"en","3008":"fr","3006":"ar"}[f];
+   if(lm){S.ctx=null;setLang(lm);return;}
+   if(/^30\d\d$/.test(f)){beep("err");say(V.langUnknown,"err");return;}
+   if(/^(8004|8005|8009|8101|70\d\d|71\d\d|72\d\d|60\d\d|40\d\d|50\d\d|730\d|1000)$/.test(f)){beep("err");say(V.techOnly,"warn");emit("tech",{code:f});return;}
+   beep("err");say(V.unknownCode,"err");return;
+  }
+  if(c.k==="records"){
+   if(k==="*"){exitMenu();return;}
+   if(k==="5"||k==="8"){c.i=Math.max(0,Math.min(S.records.length-1,c.i+(k==="8"?1:-1)));say(V.rec(S.records[c.i]),"info");}
+   return;
+  }
+ }
+ function nopenTry(type,val){
+  var u=userFor(type,val);S.ctx=null;
+  if(!u){fail(type,val);return;}
+  S.nopen=!S.nopen;beep("ok");say(S.nopen?V.nopenOn:V.nopenOff,"ok");S.door=S.nopen?"open":"locked";led(S.nopen?"green":"idle");emit("nopen",{on:S.nopen});
+ }
+ /* entrées publiques */
+ function touch(){S.awake=now();S.lastAct=now();}
+ var api={
+  S:S,M:M,F:F,now:now,
+  key:function(k){
+   if(!powered()){emit("dead");ui.refresh();return;}
+   if(k==="#"&&M.bellKey&&!S.ctx&&!S.buf&&!S.starEmpty&&!blocked()){api.bell();return;}
+   touch();beep("key");
+   if(blocked()){lockedMsg();S.buf="";ui.refresh();return;}
+   emit("key",{k:k});
+   if(S.ctx)ctxKey(S.ctx,k);
+   else if(F==="x5")idleX5(k);else if(F==="vc")idleVC(k);else idleM1(k);
+   ui.refresh();
+  },
+  wake:function(){if(!powered()){emit("dead");ui.refresh();return;}touch();emit("wake");ui.refresh();},
+  cred:function(type,actor){
+   if(!powered()){emit("dead");ui.refresh();return;}
+   if(type==="face"&&F!=="vc")return;
+   touch();
+   if(blocked()){lockedMsg();ui.refresh();return;}
+   var c=S.ctx;
+   if(c){
+    if(c.k==="admin"){adminTry(type,actor);}
+    else if(c.k==="enrol"&&c.step!=="done"&&!c.pending){enrolCred(c,type,actor);}
+    else if(c.k==="nopen"){nopenTry(type,actor);}
+    else if(c.k==="presentdel"){var u=S.users.filter(function(x){return x.type===type&&x.val===actor;})[0];
+     if(!u){beep("err");say(V.notFound,"err");}else{S.ctx={k:"confirmdel",u:u,parent:c.parent};say(V.confirmHash,"menu");}}
+    ui.refresh();return;
+   }
+   attempt(type,actor,{actor:actor});ui.refresh();
+  },
+  bell:function(){
+   if(!powered()){emit("dead");ui.refresh();return;}
+   touch();beep("bell");
+   if(M.cam&&S.paired){S.pendingRemote=true;led("blue");say(V.bellApp,"menu");emit("bell",{app:true});emit("remotereq");}
+   else{say(V.bell,"info");emit("bell",{app:false});}
+   ui.refresh();
+  },
+  mech:function(){clearTimeout(S.closeT);S.door="open";beep("ok");say(V.mech,"ok");emit("open",{u:{num:"—",role:"key"},how:"key",meta:{}});scheduleClose();ui.refresh();},
+  usb:function(){if(F==="vc")return;S.usb=!S.usb;emit("usb",{on:S.usb});if(S.usb){touch();beep("key");led("idle");}else if(!powered())led("off");ui.refresh();},
+  holdReset:function(){
+   if(F==="m1"){if(!powered())return;doReset();ui.refresh();return;}
+   if(F==="vc"){if(!powered())return;touch();S.ctx={k:"confirmreset",parent:null};beep("warn");led("amber");say(V.resetConfirm,"warn");emit("resetask");ui.refresh();}
+  },
+  batt:function(a){
+   if(F==="vc"){
+    if(a==="out"&&S.battery!=="out"){S.prevBatt=S.battery;S.battery="out";S.charged=false;S.ctx=null;led("off");emit("battout");}
+    else if(a==="charge"&&S.battery==="out"){S.charged=true;emit("charged");}
+    else if(a==="in"&&S.battery==="out"){S.battery=S.charged?"ok":(S.prevBatt||"low");beep("ok");led("idle");say(V.battIn,"ok");emit("battin",{charged:S.charged});}
+   }else if(a==="replace"){S.battery="ok";S.usb=false;beep("ok");led("idle");emit("battok");}
+   ui.refresh();
+  },
+  remoteAccept:function(ok){if(!S.pendingRemote)return;S.pendingRemote=false;if(ok)openDoor({num:"app",role:"admin"},"remote",{});else{led("idle");emit("remoterefused");}ui.refresh();},
+  appDelete:function(num){var u=S.users.filter(function(x){return x.num===num;})[0];if(!u)return false;
+   if(u.role==="admin"&&admins().length<=1){say(V.keepAdmin,"err");return false;}
+   S.users=S.users.filter(function(x){return x!==u;});emit("deleted",{num:num,u:u,via:"app"});ui.refresh();return true;},
+  advance:function(sec){S.skew+=sec*1000;api.tick();},
+  tick:function(){
+   if(S.lockUntil&&!blocked()){S.lockUntil=0;say(V.kpBack,"ok");emit("unlockout");}
+   if(S.pairUntil&&S.pairUntil<now()){S.pairUntil=0;if(!S.ctx)led("idle");emit("pairend");}
+   if(S.win5&&S.win5<now())S.win5=0;
+   if(S.timeoutOn&&F==="x5"&&S.ctx&&now()-S.lastAct>10000){say(V.timeout,"menu");exitMenu(true);}
+  },
+  set:function(o){for(var k in o)S[k]=o[k];},
+  powered:powered,blocked:blocked,isFactory:isFactory,
+  inMenu:function(){return !!S.ctx;},
+  pairing:function(){return S.pairUntil>now();}
+ };
+ return api;
+}
+
+/* ═════════ missions ═════════ */
+function E(type,f){return function(e,d,S){return e===type&&(!f||f(d||{},S));};}
+function ANY(){var fs=[].slice.call(arguments);return function(e,d,S){return fs.some(function(f){return f(e,d,S);});};}
+var CODE=["code"];
+var BASE=function(F){return [{num:"001",role:"admin",type:"code",val:"246810",who:"vous"},{num:"002",role:"admin",type:F==="vc"?"face":"finger",val:"vous",who:"vous"}];};
+var FAMILY=function(F){return BASE(F).concat([{num:"003",role:"user",type:"code",val:"135790",who:"sara"},{num:"004",role:"user",type:"card",val:"karim",who:"karim"}]);};
+var KEYS_OUT=L("Gardez les clés mécaniques hors de chez vous : chez un voisin, dans la voiture, au bureau. Des clés enfermées à l'intérieur ne servent à rien.","Keep the mechanical keys outside your home: with a neighbour, in the car, at work. Keys locked inside can't help you.","خلّي السوارت الميكانيكية برّا الدار: عند الجار، فالطوموبيل، فالخدمة. السوارت اللي سادّين عليهم الداخل ما غاديش ينفعوك.");
+var LEAVE=L("La serrure quitte le mode appairage au bout d'un moment : enchaînez tout de suite dans l'application.","The lock leaves pairing mode after a while: go straight to the app.","القفل كيخرج من وضع الربط من بعد شوية: دوز للتطبيق دغيا.");
+function missions(model){
+ var M=MODELS[model],F=M.fam,P802=M.menu==="802",vc=F==="vc",m1=F==="m1";
+ var setBase=function(sim){sim.set({users:BASE(F),seq:3});};
+ var setFam=function(sim){sim.set({users:FAMILY(F),seq:5});};
+ var star=function(){return vc?{txt:L("Touchez l'écran, puis appuyez sur ✱ puis #.","Touch the screen, then press ✱ then #.","قيس الشاشة، ومن بعد ورّك * و #."),hint:["*","#"],on:E("admincheck"),start:true}
+   :{txt:L("Ouvrez le menu : appuyez sur ✱ puis #.","Open the menu: press ✱ then #.","حل القائمة: ورّك * ومن بعد #."),hint:["*","#"],on:E("admincheck"),start:true};};
+ var verify=function(on){return {txt:vc?L("Vérifiez-vous : regardez la caméra (touchez-la), ou tapez votre code administrateur puis #.","Verify yourself: look at the camera (tap it), or type your admin code then #.","تحقق من راسك: شوف فالكاميرا (ورّك عليها)، ولا كتب الكود ديال المسؤول ومن بعد #.")
+   :m1?L("Vérifiez-vous : tapez votre code administrateur puis # (ou posez votre doigt).","Verify yourself: type your admin code then # (or place your finger).","تحقق من راسك: كتب الكود ديال المسؤول ومن بعد # (ولا حط الصبع ديالك).")
+   :L("Vérifiez-vous : tapez votre code administrateur puis # (ou posez votre doigt).","Verify yourself: type your admin code then # (or place your finger).","تحقق من راسك: كتب الكود ديال المسؤول ومن بعد # (ولا حط الصبع ديالك)."),
+   hint:vc?["face"]:["code","#"],on:on,menu:true};};
+ var mk=function(txt,hint,on,extra){var s={txt:txt,hint:hint,on:on,menu:true};for(var k in (extra||{}))s[k]=extra[k];return s;};
+ var testNew=function(){return {txt:vc?L("Sortez du menu avec *, puis testez : choisissez « Sara » et ouvrez avec l'identifiant que vous venez d'enregistrer.","Leave the menu with *, then test: choose “Sara” and open with the credential you just saved.","خرج من القائمة بـ *، ومن بعد جرّب: ختار «سارة» وحل بالوسيلة اللي سجّلتي دابا.")
+   :m1?L("Testez : choisissez « Sara » et ouvrez avec l'identifiant que vous venez d'enregistrer.","Test it: choose “Sara” and open with the credential you just saved.","جرّب: ختار «سارة» وحل بالوسيلة اللي سجّلتي دابا.")
+   :L("Testez : choisissez « Sara » et ouvrez avec l'identifiant que vous venez d'enregistrer.","Test it: choose “Sara” and open with the credential you just saved.","جرّب: ختار «سارة» وحل بالوسيلة اللي سجّلتي دابا."),
+   hint:vc?["*"]:[],on:E("open",function(d){return d.u&&d.u.role==="user"&&d.u.isNew;})};};
+ var list=[];
+
+ /* 1. ouvrir */
+ list.push({id:"open",ic:"key",title:L("Ouvrir la porte","Open the door","حل الباب"),
+  sub:L("Code, "+(vc?"visage":"empreinte")+", code anti-regard","Code, "+(vc?"face":"fingerprint")+", privacy code","الكود، "+(vc?"الوجه":"البصمة")+"، الكود المخبّي"),
+  intro:L("Trois façons d'entrer chez vous. Vous êtes l'administrateur n° 001.","Three ways into your home. You are administrator no. 001.","تلاتة دالطرق باش تدخل للدار. نتا المسؤول نمرة 001."),
+  setup:setFam,
+  steps:vc?[
+   {txt:L("Touchez l'écran, tapez votre code administrateur puis #.","Touch the screen, type your admin code then #.","قيس الشاشة، كتب الكود ديال المسؤول ومن بعد #."),hint:CODE.concat(["#"]),on:E("open",function(d){return d.how==="code"&&d.u.num==="001";}),conf:true},
+   {txt:L("Regardez la caméra : touchez-la.","Look at the camera: tap it.","شوف فالكاميرا: ورّك عليها."),hint:["face"],on:E("open",function(d){return d.how==="face";})},
+   {txt:L("Maintenant c'est un inconnu qui se présente : touchez la caméra, la serrure doit refuser.","Now a stranger shows up: tap the camera, the lock must refuse.","ختار «واحد براني» وورّك على الوجه: خاص القفل يرفض."),hint:["face"],actor:"inconnu",on:E("refused",function(d){return d.type==="face"&&d.val==="inconnu";})}
+  ]:[
+   {txt:L("Touchez le clavier, tapez votre code administrateur puis #.","Touch the keypad, type your admin code then #.","قيس لوحة الأرقام، كتب الكود ديال المسؤول ومن بعد #."),hint:CODE.concat(["#"]),on:E("open",function(d){return d.how==="code"&&d.u.num==="001";})},
+   {txt:L("Posez votre doigt sur le capteur d'empreinte.","Place your finger on the fingerprint sensor.","حط الصبع ديالك على القارئ ديال البصمة."),hint:["finger"],on:E("open",function(d){return d.how==="finger";})},
+   {txt:L("Anti-regard : tapez des chiffres au hasard, votre code, encore des chiffres, puis #. Par exemple : 9 7, votre code, 5 3, puis #.","Privacy code: type random digits, your code, more digits, then #. For example: 9 7, your code, 5 3, then #.","الكود المخبّي: كتب أرقام عشوائية، الكود ديالك، أرقام أخرى، ومن بعد #. مثلا: 9 7، الكود ديالك، 5 3، ومن بعد #."),
+    hint:["9","7"].concat(CODE,["5","3","#"]),on:E("open",function(d){return d.how==="code"&&d.u.num==="001"&&d.meta&&d.meta.len>6;}),conf:!P802&&!m1}
+  ],
+  notes:[m1?{k:"tip",txt:L("Ouverture en administrateur : les touches 5 et # s'allument. 5 puis # active le mode toujours ouvert ; refaites pareil pour l'arrêter.","When an administrator opens, keys 5 and # light up. 5 then # turns on normally open; repeat to turn it off.","ملي كيحل المسؤول، 5 و # كيشعلو. 5 ومن بعد # كيشعل الحلان الدايم؛ عاود باش تطفيه.")}:
+   vc?{k:"tip",txt:L("La porte se reverrouille seule après le délai réglé par votre technicien.","The door locks itself again after the delay your technician set.","الباب كيتسد بوحدو من بعد الوقت اللي ضبط التقني.")}:
+   {k:"tip",txt:L("5 puis #, puis un identifiant valide : mode toujours ouvert. Refaites-le pour l'arrêter.","5 then #, then a valid credential: normally open mode. Repeat to turn it off.","5 ومن بعد #، ومن بعد وسيلة صالحة: الحلان الدايم. عاود باش تطفيه.")},
+   P802?{k:"tip",txt:L("Code anti-regard : 16 caractères au maximum.","Privacy code: 16 characters maximum.","الكود المخبّي: 16 رقم على الأكثر.")}:m1?{k:"tip",txt:L("Code anti-regard : 22 caractères au maximum.","Privacy code: 22 characters maximum.","الكود المخبّي: 22 رقم على الأكثر.")}:
+   vc?{k:"conf",txt:L("Sur la vraie serrure, suivez l'écran après le code : la touche # finale est à confirmer avec Contessa.","On the real lock, follow the screen after the code: whether # is needed at the end is to be confirmed with Contessa.","فالقفل الحقيقي، تبّع الشاشة من بعد الكود: واش خاص # فالأخير خاص التأكيد مع كونتيسا.")}:
+   {k:"conf",txt:L("Longueur maximale du code anti-regard sur ce modèle : à confirmer avec Contessa.","Maximum privacy-code length on this model: to confirm with Contessa.","الطول الأقصى ديال الكود المخبّي فهاد الموديل: خاص التأكيد مع كونتيسا.")}]});
+
+ /* 2. ajouter une personne : par l'empreinte, expliquée en images */
+ var nFp=F==="x5"?5:3;
+ var fpTxt=L("Posez le doigt de Sara sur le capteur, levez-le au bip, et recommencez : "+nFp+" fois en tout.","Place Sara's finger on the sensor, lift it at the beep, and repeat: "+nFp+" times in all.","حط الصبع ديال سارة على القارئ، هزّو ملي يصوني، وعاود: "+nFp+" مرات.");
+ var testFp={txt:vc?L("Sortez du menu avec ✱, puis faites l'essai : Sara pose son doigt, la porte s'ouvre.","Leave the menu with ✱, then try it: Sara places her finger, the door opens.","خرج من القائمة بـ ✱، ومن بعد جرّب: سارة كتحط الصبع ديالها، الباب كيتحل.")
+   :L("Faites l'essai : Sara pose son doigt, la porte s'ouvre.","Try it: Sara places her finger, the door opens.","جرّب: سارة كتحط الصبع ديالها، الباب كيتحل."),
+   hint:vc?["**","finger"]:["finger"],actor:"sara",on:E("open",function(d){return d.u&&d.u.role==="user"&&d.u.isNew;})};
+ var addSteps=vc?[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 1 (Ajouter).","Press 1 (Add).","ورّك 1 (زيد)."),["1"],E("menu",function(d){return d.node==="vadd";})),
+   mk(L("Appuyez sur 2 (Utilisateur).","Press 2 (User).","ورّك 2 (مستخدم)."),["2"],E("enrolstart",function(d){return d.role==="user";})),
+   mk(fpTxt,["finger"],E("enrolready"),{conf:true,actor:"sara"}),
+   mk(L("Appuyez sur # pour valider.","Press # to confirm.","ورّك # باش تأكّد."),["#"],E("enrolled",function(d){return d.u.role==="user";})),
+   testFp]
+  :m1?[{txt:L("Tapez 2 puis #.","Type 2 then #.","كتب 2 ومن بعد #."),hint:["2","#"],on:E("admincheck"),start:true},
+   verify(E("enrolstart",function(d){return d.role==="user";})),
+   mk(fpTxt,["finger"],E("enrolled",function(d){return d.u.role==="user";}),{conf:true,actor:"sara"}),
+   testFp]
+  :[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 2 (Utilisateurs).","Press 2 (Users).","ورّك 2 (المستخدمين)."),["2"],E("menu",function(d){return d.node==="users";})),
+   mk(L("Appuyez sur 1 (Ajouter).","Press 1 (Add).","ورّك 1 (زيد)."),["1"],E("enrolstart",function(d){return d.role==="user";})),
+   mk(fpTxt,["finger"],E("enrolled",function(d){return d.u.role==="user";}),{actor:"sara"}),
+   {txt:L("Appuyez sur ✱ jusqu'à sortir du menu.","Press ✱ until you leave the menu.","ورّك ✱ حتى تخرج من القائمة."),hint:["**"],on:E("menuexit")},
+   testFp];
+ list.push({id:"add",ic:"users",fp:true,title:L("Ajouter une personne","Add a person","زيد شي واحد"),sub:L("Enregistrer son empreinte","Save their fingerprint","سجّل البصمة ديالو"),
+  intro:L("Sara emménage chez vous. Enregistrez son doigt : elle ouvrira la porte, sans pouvoir changer les réglages.","Sara is moving in. Save her finger: she will open the door but cannot change the settings.","سارة غادي تسكن معاك. سجّل الصبع ديالها: غادي تحل الباب، بلا ما تقدر تبدّل الإعدادات."),
+  setup:setBase,steps:addSteps,
+  notes:[{k:"tip",txt:L("À la même étape, vous pouvez aussi lui donner un code (tapé deux fois, avec #) ou un badge.","At the same step you can also give them a code (typed twice, with #) or a card.","فنفس المرحلة، تقدر تعطيه حتى كود (كيتكتب جوج مرات، مع #) ولا كارط.")},
+   {k:"tip",txt:L("La serrure annonce un numéro pour chaque personne (003, 004…). Notez-le : c'est avec ce numéro qu'on retire quelqu'un.","The lock announces a number for each person (003, 004…). Write it down: that number is how you remove someone.","القفل كيقول نمرة لكل واحد (003، 004…). كتبها: بهاد النمرة كتحيّد شي واحد.")},
+   vc||m1?{k:"conf",txt:L("Nombre de passages du doigt : 3 dans ce guide, à confirmer avec Contessa. Suivez la voix de votre serrure.","Number of finger touches: 3 in this guide, to confirm with Contessa. Follow your lock's voice.","عدد المرات ديال الصبع: 3 فهاد الدليل، خاص التأكيد مع كونتيسا. تبع الصوت ديال القفل ديالك.")}:null]});
+
+ /* 3. retirer */
+ var verifyKarim={txt:L("Vérifiez : Karim passe son badge (touchez la zone badge). Il doit être refusé.","Check: choose “Karim” and tap his card. It must be refused.","تأكد: ختار «كريم» ودوّز الكارط ديالو. خاصو يترفض."),hint:["card"],actor:"karim",on:E("refused",function(d){return d.type==="card"&&d.val==="karim";})};
+ var delSteps=vc?[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 2 (Supprimer).","Press 2 (Delete).","ورّك 2 (مسح)."),["2"],E("menu",function(d){return d.node==="vdel";})),
+   mk(L("Appuyez sur 2 (par numéro).","Press 2 (by user ID).","ورّك 2 (بالنمرة)."),["2"],E("input",function(d){return d.what==="vdelid";})),
+   mk(L("Tapez 0 0 4 (Karim) puis #.","Type 0 0 4 (Karim) then #.","كتب 0 0 4 (كريم) ومن بعد #."),["0","0","4","#"],E("deleted",function(d){return d.num==="004";})),
+   {txt:L("Sortez du menu (* jusqu'à « Sortie du menu »), puis vérifiez : « Karim » passe son badge, il doit être refusé.","Leave the menu (* until “Exiting the menu”), then check: “Karim” taps his card, it must be refused.","خرج من القائمة (* حتى يقول «خرجتي من القائمة»)، ومن بعد تأكد: «كريم» يدوّز الكارط ديالو، خاصو يترفض."),hint:["**","card"],actor:"karim",on:verifyKarim.on}]
+  :m1?[{txt:L("Sur le téléphone, dans Tuya Smart, ouvrez votre serrure « Porte d'entrée ».","On the phone, in Tuya Smart, open your lock “Front door”.","فالتيليفون، فـ Tuya Smart، حل القفل ديالك «الباب الكبير»."),hint:["app:dev"],on:E("app:device"),conf:true},
+   {txt:L("Touchez « Users » (utilisateurs).","Tap “Users”.","ورّك على «Users» (المستخدمين)."),hint:["app:users"],on:E("app:users"),conf:true},
+   {txt:L("Supprimez Karim (n° 004).","Delete Karim (no. 004).","مسح كريم (نمرة 004)."),hint:["app:del004"],on:E("deleted",function(d){return d.num==="004";})},
+   verifyKarim]
+  :[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 2 (Utilisateurs).","Press 2 (Users).","ورّك 2 (المستخدمين)."),["2"],E("menu",function(d){return d.node==="users";})),
+   mk(L("Appuyez sur 2 (Supprimer).","Press 2 (Delete).","ورّك 2 (مسح)."),["2"],E("menu",function(d){return d.node==="udel";})),
+   mk(L("Appuyez sur 1 (par numéro).","Press 1 (by number).","ورّك 1 (بالنمرة)."),["1"],E("input",function(d){return d.what==="delnum";})),
+   mk(L("Tapez 0 0 4 (Karim) puis #. Les numéros ont toujours trois chiffres.","Type 0 0 4 (Karim) then #. Numbers always have three digits.","كتب 0 0 4 (كريم) ومن بعد #. النمرات ديما من 3 أرقام."),["0","0","4","#"],E("deleted",function(d){return d.num==="004";})),
+   {txt:L("Sortez du menu (* jusqu'à « Sortie du menu »), puis vérifiez : « Karim » passe son badge, il doit être refusé.","Leave the menu (* until “Exiting the menu”), then check: “Karim” taps his card, it must be refused.","خرج من القائمة (* حتى يقول «خرجتي من القائمة»)، ومن بعد تأكد: «كريم» يدوّز الكارط ديالو، خاصو يترفض."),hint:["**","card"],actor:"karim",on:verifyKarim.on}];
+ list.push({id:"del",ic:"minus",title:L("Retirer un utilisateur","Remove a user","حيّد مستخدم"),sub:L("Karim, votre locataire, est parti","Karim, your tenant, has left","كريم، الكاري ديالك، مشى"),
+  intro:L("Karim a rendu l'appartement. Retirez son badge (utilisateur n° 004) : c'est au numéro qu'on retire quelqu'un, d'où l'intérêt de les noter.","Karim has moved out. Remove his card (user no. 004): people are removed by number, which is why you write them down.","كريم خوا البيت. حيّد الكارط ديالو (المستخدم نمرة 004): كنحيّدو الناس بالنمرة، داكشي علاش كنكتبوها."),
+  setup:setFam,steps:delSteps,phone:m1,appPreset:m1,
+  notes:[vc?{k:"tip",txt:L("Avec 1 au lieu de 2, vous présentez directement le badge, le doigt, le visage ou le code à retirer.","With 1 instead of 2, you present the card, finger, face or code to remove.","بـ 1 بلاصة 2، كتقدّم ديريكت الكارط، الصبع، الوجه ولا الكود اللي بغيتي تحيّد.")}
+   :m1?{k:"conf",txt:L("Sur ce modèle, le retrait se fait par numéro dans l'application. Libellés exacts des menus de l'application : à confirmer avec Contessa.","On this model, removal is done by number in the app. Exact app menu labels: to confirm with Contessa.","فهاد الموديل، كتحيّد بالنمرة فالتطبيق. السميات بالضبط ديال القوايم: خاص التأكيد مع كونتيسا.")}
+   :{k:"tip",txt:L("2 au lieu de 1 supprime tous les utilisateurs d'un coup ; les administrateurs restent. Pratique au départ d'un locataire.","2 instead of 1 deletes all users at once; administrators stay. Handy when a tenant leaves.","2 بلاصة 1 كتمسح كاع المستخدمين دقة وحدة؛ المسؤولين كيبقاو. مزيانة ملي يخرج الكاري.")}]});
+
+ /* 4. changer le code administrateur */
+ var oldRefused={txt:L("Testez votre ancien code, puis #. Il doit être refusé.","Test your old code, then #. It must be refused.","جرّب الكود القديم ديالك، ومن بعد #. خاصو يترفض."),hint:CODE.concat(["#"]),on:E("refused",function(d,S){return d.type==="code"&&(!S.mine||String(d.val).indexOf(S.mine)>-1);})};
+ var newOpens={txt:L("Ouvrez avec votre nouveau code.","Open with your new code.","حل بالكود الجديد ديالك."),hint:["newcode","#"],on:E("open",function(d){return d.how==="code"&&d.u.role==="admin"&&d.u.isNew;})};
+ var adminSteps=vc?[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 1 (Ajouter).","Press 1 (Add).","ورّك 1 (زيد)."),["1"],E("menu",function(d){return d.node==="vadd";})),
+   mk(L("Appuyez sur 1 (Administrateur).","Press 1 (Administrator).","ورّك 1 (مسؤول)."),["1"],E("enrolstart",function(d){return d.role==="admin";})),
+   mk(L("Tapez votre nouveau code puis #, deux fois.","Type your new code then #, twice.","كتب الكود الجديد ومن بعد #، جوج مرات."),["newcode","#","newcode","#"],E("enrolready",function(d){return d.cred.type==="code";}),{conf:true}),
+   mk(L("Appuyez sur # pour valider.","Press # to confirm.","ورّك # باش تأكد."),["#"],E("enrolled",function(d){return d.u.role==="admin"&&d.u.type==="code";})),
+   mk(L("Revenez au menu principal (*), puis 2 (Supprimer) et 2 (par numéro).","Go back to the main menu (*), then 2 (Delete) and 2 (by user ID).","رجع للقائمة الرئيسية (*)، ومن بعد 2 (مسح) و 2 (بالنمرة)."),["*","2","2"],E("input",function(d){return d.what==="vdelid";})),
+   mk(L("Tapez 0 0 1 (l'ancien code) puis #.","Type 0 0 1 (the old code) then #.","كتب 0 0 1 (الكود القديم) ومن بعد #."),["0","0","1","#"],E("deleted",function(d){return d.num==="001";})),
+   {txt:L("Sortez du menu (* jusqu'à « Sortie du menu »), puis testez votre ancien code, puis #. Il doit être refusé.","Leave the menu (* until “Exiting the menu”), then test your old code, then #. It must be refused.","خرج من القائمة (* حتى يقول «خرجتي من القائمة»)، ومن بعد جرّب الكود القديم ديالك، ومن بعد #. خاصو يترفض."),hint:["**","code","#"],on:oldRefused.on},newOpens]
+  :m1?[{txt:L("Tapez 1 puis #.","Type 1 then #.","كتب 1 ومن بعد #."),hint:["1","#"],on:E("admincheck"),start:true},
+   verify(E("enrolstart",function(d){return d.role==="admin";})),
+   mk(L("Tapez votre nouveau code (6 à 10 chiffres) puis #, deux fois.","Type your new code (6 to 10 digits) then #, twice.","كتب الكود الجديد (من 6 حتى 10 أرقام) ومن بعد #، جوج مرات."),["newcode","#","newcode","#"],E("enrolled",function(d){return d.u.role==="admin"&&d.u.type==="code";})),
+   {txt:L("Sur le téléphone : « Porte d'entrée » › Users.","On the phone: “Front door” › Users.","فالتيليفون: «الباب الكبير» › Users."),hint:["app:dev","app:users"],on:E("app:users"),conf:true},
+   {txt:L("Supprimez l'ancien code (n° 001).","Delete the old code (no. 001).","مسح الكود القديم (نمرة 001)."),hint:["app:del001"],on:E("deleted",function(d){return d.num==="001";}),conf:true},
+   oldRefused,newOpens]
+  :[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 1 (Administrateur).","Press 1 (Administrator).","ورّك 1 (المسؤول)."),["1"],E("menu",function(d){return d.node==="admin";})),
+   mk(L("Appuyez sur 1 (Ajouter).","Press 1 (Add).","ورّك 1 (زيد)."),["1"],E("enrolstart",function(d){return d.role==="admin";})),
+   mk(L("Tapez votre nouveau code (6 à 8 chiffres) puis #, deux fois.","Type your new code (6 to 8 digits) then #, twice.","كتب الكود الجديد (من 6 حتى 8 أرقام) ومن بعد #، جوج مرات."),["newcode","#","newcode","#"],E("enrolled",function(d){return d.u.role==="admin"&&d.u.type==="code";})),
+   mk(L("Appuyez sur * pour revenir au menu Administrateur.","Press * to go back to the Administrator menu.","ورّك * باش ترجع لقائمة المسؤول."),["*"],E("menu",function(d){return d.node==="admin";})),
+   mk(L("Appuyez sur 2 (Supprimer un administrateur).","Press 2 (Delete an administrator).","ورّك 2 (مسح مسؤول)."),["2"],E("input",function(d){return d.what==="deladmin";})),
+   mk(L("Tapez 0 0 1 (l'ancien code) puis #.","Type 0 0 1 (the old code) then #.","كتب 0 0 1 (الكود القديم) ومن بعد #."),["0","0","1","#"],E("deleted",function(d){return d.num==="001";})),
+   {txt:L("Sortez du menu (* jusqu'à « Sortie du menu »), puis testez votre ancien code, puis #. Il doit être refusé.","Leave the menu (* until “Exiting the menu”), then test your old code, then #. It must be refused.","خرج من القائمة (* حتى يقول «خرجتي من القائمة»)، ومن بعد جرّب الكود القديم ديالك، ومن بعد #. خاصو يترفض."),hint:["**","code","#"],on:oldRefused.on},newOpens];
+ list.push({id:"admin",ic:"shield",title:L("Changer le code administrateur","Change the admin code","بدّل الكود ديال المسؤول"),sub:L("Nouveau code, puis retirer l'ancien","New code, then remove the old one","كود جديد، ومن بعد حيّد القديم"),
+  intro:L("Quelqu'un a vu votre code. Créez un nouveau code administrateur, puis retirez l'ancien (n° 001). Gardez toujours au moins un administrateur.","Someone saw your code. Create a new administrator code, then remove the old one (no. 001). Always keep at least one administrator.","شي واحد شاف الكود ديالك. صايب كود جديد ديال المسؤول، ومن بعد حيّد القديم (نمرة 001). خلّي ديما على الأقل مسؤول واحد."),
+  setup:setBase,steps:adminSteps,phone:m1,appPreset:m1,
+  notes:[{k:"tip",txt:L("Choisissez un code que personne ne devine : pas une date de naissance, pas 123456.","Choose a code nobody can guess: not a birth date, not 123456.","ختار كود ما يخمّنو حد: ماشي تاريخ الزيادة، ماشي 123456.")},
+   m1?{k:"conf",txt:L("Retrait de l'ancien code administrateur dans l'application : à confirmer avec Contessa.","Removing the old administrator code in the app: to confirm with Contessa.","مسح الكود القديم ديال المسؤول فالتطبيق: خاص التأكيد مع كونتيسا.")}:
+   vc?{k:"conf",txt:L("Longueur du code sur la série i : non précisée par la notice (6 à 10 chiffres dans ce jeu), à confirmer avec Contessa.","Code length on the i series: not stated in the manual (6 to 10 digits in this game), to confirm with Contessa.","الطول ديال الكود فالسلسلة i: ما مكتوبش فالدليل (من 6 حتى 10 أرقام فهاد اللعبة)، خاص التأكيد مع كونتيسا.")}:null]});
+
+ /* 5. langue */
+ var langSteps,langNotes;
+ if(vc){langSteps=[{txt:L("Touchez l'écran pour réveiller la serrure. Pour l'instant elle parle chinois.","Touch the screen to wake the lock. For now it speaks Chinese.","قيس الشاشة باش يفيق القفل. دابا كيهضر بالشينوية."),hint:["screen"],on:ANY(E("wake"),E("key"))},
+   {txt:L("Tapez 8 8 8 puis # : le menu usine s'ouvre.","Type 8 8 8 then #: the factory menu opens.","كتب 8 8 8 ومن بعد #: قائمة المعمل كتحل."),hint:["8","8","8","#"],on:E("factorymenu")},
+   {txt:L("Tapez 3 0 0 8 # pour le français, 3 0 0 1 # pour l'anglais ou 3 0 0 6 # pour l'arabe.","Type 3 0 0 8 # for French, 3 0 0 1 # for English or 3 0 0 6 # for Arabic.","كتب 3 0 0 8 # للفرنسية، 3 0 0 1 # للإنجليزية، ولا 3 0 0 6 # للعربية."),hint:["3","0","0","8","#"],on:E("lang",function(d){return d.lang!=="zh";})}];
+  langNotes=[{k:"warn",txt:L("Le menu usine contient aussi des réglages techniciens : tapez uniquement le code de langue.","The factory menu also holds technician settings: type only the language code.","قائمة المعمل فيها حتى إعدادات التقني: كتب غير الكود ديال اللغة.")}];}
+ else if(m1){langSteps=[{txt:L("Touchez le clavier. La serrure neuve parle chinois.","Touch the keypad. The new lock speaks Chinese.","قيس لوحة الأرقام. القفل الجديد كيهضر بالشينوية."),hint:[],on:E("key")},
+   {txt:L("Tapez 8 8 9 9 1, puis 4 (français), 1 (anglais) ou 5 (arabe), puis #.","Type 8 8 9 9 1, then 4 (French), 1 (English) or 5 (Arabic), then #.","كتب 8 8 9 9 1، ومن بعد 4 (الفرنسية)، 1 (الإنجليزية) ولا 5 (العربية)، ومن بعد #."),hint:["8","8","9","9","1","4","#"],on:E("lang",function(d){return d.lang!=="zh";})}];
+  langNotes=[{k:"warn",txt:L("Faites-le en premier : la langue ne change que tant qu'aucun utilisateur n'est enregistré.","Do it first: the language only changes while no user is registered.","دير هادي هي الأولى: اللغة ما كتبدّل غير ملي ما كاين حتى مستخدم مسجّل.")}];}
+ else if(P802){langSteps=[star(),
+   {txt:L("Vérifiez-vous avec le code d'usine : 1 2 3 4 5 6 puis #.","Verify with the factory code: 1 2 3 4 5 6 then #.","تحقق بكود المعمل: 1 2 3 4 5 6 ومن بعد #."),hint:["1","2","3","4","5","6","#"],on:E("menu",function(d){return d.node==="root";}),menu:true},
+   mk(L("Appuyez sur 3 (Système).","Press 3 (System).","ورّك 3 (النظام)."),["3"],E("menu",function(d){return d.node==="sys";})),
+   mk(L("Appuyez sur 3 (Langue).","Press 3 (Language).","ورّك 3 (اللغة)."),["3"],E("menu",function(d){return d.node==="lang802";})),
+   mk(L("Appuyez sur 2 (Anglais).","Press 2 (English).","ورّك 2 (الإنجليزية)."),["2"],E("lang",function(d){return d.lang==="en";}))];
+  langNotes=[{k:"warn",txt:L("Cette serrure parle uniquement chinois ou anglais : pas de voix française ni arabe.","This lock speaks Chinese or English only: no French or Arabic voice.","هاد القفل كيهضر غير بالشينوية ولا الإنجليزية: ما فيهش الفرنسية ولا العربية.")}];}
+ else{langSteps=[{txt:L("Touchez le clavier. La serrure neuve parle chinois.","Touch the keypad. The new lock speaks Chinese.","قيس لوحة الأرقام. القفل الجديد كيهضر بالشينوية."),hint:[],on:E("key")},
+   {txt:L("Tapez 5 5 5 6 6 6 8 8, puis 1 pour l'anglais ou 4 pour l'arabe. Sans * ni #.","Type 5 5 5 6 6 6 8 8, then 1 for English or 4 for Arabic. No * or #.","كتب 5 5 5 6 6 6 8 8، ومن بعد 1 للإنجليزية ولا 4 للعربية. بلا * ولا #."),hint:["5","5","5","6","6","6","8","8","1"],on:E("lang",function(d){return d.lang!=="zh";})}];
+  langNotes=[{k:"warn",txt:L("Pas de voix française sur ce modèle. Et faites-le en premier : la langue ne change que sans utilisateur, sinon il faut tout remettre à zéro.","No French voice on this model. And do it first: the language only changes with no users, otherwise everything must be reset.","ما فيهش الصوت بالفرنسية فهاد الموديل. ودير هادي هي الأولى: اللغة ما كتبدّل غير بلا مستخدمين، وإلا خاص ترجع كلشي لإعدادات المعمل.")}];
+  if(M.check)langNotes.push({k:"conf",txt:L("X5 Plus : menu et codes repris de la série X5, à confirmer avec Contessa.","X5 Plus: menu and codes taken from the X5 series, to confirm with Contessa.","X5 Plus: القائمة والكودات ماخودين من السلسلة X5، خاص التأكيد مع كونتيسا.")});}
+ list.push({id:"lang",ic:"voice",title:L("Choisir la langue de la voix","Choose the voice language","ختار لغة الصوت"),sub:L("La serrure neuve parle chinois","A new lock speaks Chinese","القفل الجديد كيهضر بالشينوية"),
+  intro:L("Votre serrure sort de la boîte : aucun utilisateur, et une voix en chinois. Changez la langue avant tout le reste.","Your lock is fresh out of the box: no users, and a Chinese voice. Change the language before anything else.","القفل خارج من الكارطونة: حتى مستخدم، والصوت بالشينوية. بدّل اللغة قبل كلشي."),
+  setup:function(sim){sim.set({users:[],seq:1,lang:"zh"});},steps:langSteps,notes:langNotes});
+
+ /* 6. application */
+ var pairStep=vc?{txt:L("Sur la serrure : * #, vérifiez-vous (visage ou code administrateur, puis #), puis 3 (Système), 3 (Fonctions), 1 (Réseau).","On the lock: * #, verify yourself (face or admin code, then #), then 3 (System), 3 (Functions), 1 (Network).","فالقفل: * #، تحقق من راسك (الوجه ولا الكود ديال المسؤول، ومن بعد #)، ومن بعد 3 (النظام)، 3 (الوظائف)، 1 (الشبكة)."),hint:["*","#","face","3","3","1"],on:E("pairing")}
+  :m1?{txt:L("Sur la serrure : tapez 9 #, puis votre code administrateur et #.","On the lock: type 9 #, then your admin code and #.","فالقفل: كتب 9 #، ومن بعد الكود ديال المسؤول و #."),hint:["9","#","code","#"],on:E("pairing")}
+  :{txt:L("Sur la serrure : ✱ #, votre code administrateur, #, puis 1 (Administrateur), 3 (Réseau), 2 (connexion rapide).","On the lock: ✱ #, your admin code, #, then 1 (Administrator), 3 (Network), 2 (quick connection).","فالقفل: ✱ #، الكود ديال المسؤول، #، ومن بعد 1 (المسؤول)، 3 (الشبكة)، 2 (الربط السريع)."),hint:["*","#","code","#","1","3","2"],on:E("pairing")};
+ var appSteps=[{txt:L("Sur le téléphone : installez Tuya Smart.","On the phone: install Tuya Smart.","فالتيليفون: ثبّت Tuya Smart."),hint:["app:install"],on:E("app:installed")},
+  {txt:L("Créez votre compte (Register).","Create your account (Register).","صايب الكونط ديالك (Register)."),hint:["app:register"],on:E("app:account")},
+  pairStep,
+  {txt:L("Dans l'application, touchez les menus dans l'ordre : ","In the app, tap the menus in order: ","فالتطبيق، ورّك على القوايم بهاد الترتيب: ").fr?null:null,hint:["app:path"],on:E("app:path")},
+  {txt:L("Choisissez le Wi-Fi 2,4 GHz de la maison (pas le 5 GHz), confirmez que le voyant clignote, puis Next.","Choose the home 2.4 GHz Wi-Fi (not 5 GHz), confirm the light is blinking, then Next.","ختار الويفي ديال 2.4 GHz ديال الدار (ماشي 5 GHz)، أكّد بلي الضو كيطفي ويشعل، ومن بعد Next."),hint:["app:wifi"],on:E("app:wifi")},
+  {txt:L("Patientez pendant la connexion, environ 2 minutes (ou avancez le temps).","Wait while it connects, about 2 minutes (or skip ahead).","تسنّى حتى يتربط، تقريباً جوج دقايق (ولا قدّم الوقت)."),hint:["skip"],on:E("app:paired")},
+  {txt:L("Renommez la serrure selon la porte, par exemple « Porte d'entrée ».","Rename the lock after the door, e.g. “Front door”.","بدّل السمية ديال القفل على حساب الباب، بحال «الباب الكبير»."),hint:["app:rename"],on:E("app:renamed")}];
+ var pathNames=(vc?APATH.vc:APATH.x5).map(function(x){return x[0];}).join(" › ");
+ appSteps[3].txt=L("Dans l'application : "+pathNames+".","In the app: "+pathNames+".","فالتطبيق: "+pathNames+".");
+ if(m1)appSteps.push({txt:L("Bonus : réveillez la serrure, appuyez sur # seul, puis acceptez la demande sur le téléphone.","Bonus: wake the lock, press # on its own, then approve the request on the phone.","زيادة: فيّق القفل، ورّك # بوحدها، ومن بعد وافق على الطلب فالتيليفون."),hint:["#","app:accept"],on:E("open",function(d){return d.how==="remote";})});
+ var appNotes=[{k:"tip",txt:LEAVE}];
+ if(vc)appNotes.push({k:"warn",txt:L("L'application affiche « Reset the device first » : cela veut dire mode appairage, que vous venez de lancer. Ne remettez pas la serrure à zéro.","The app shows “Reset the device first”: it means pairing mode, which you just started. Do not factory-reset the lock.","التطبيق كيكتب «Reset the device first»: المقصود هو وضع الربط اللي دابا شعلتي. ما ترجعش القفل لإعدادات المعمل.")});
+ if(M.wifi==="maybe")appNotes.push({k:"tip",txt:L("Seules les versions Wi-Fi s'appairent. Si votre serrure n'annonce pas « configuration réseau », elle n'a pas de Wi-Fi.","Only Wi-Fi versions pair. If your lock doesn't announce “network configuration”, it has no Wi-Fi.","غير النسخ بالويفي اللي كيتربطو. إلا القفل ديالك ما قالش «إعداد الشبكة»، ما فيهش الويفي.")});
+ appNotes.push({k:"conf",txt:L("Les autres choix affichés dans le téléphone sont des leurres pour l'exercice ; l'ordre et les libellés exacts peuvent varier selon la version de l'application.","The other choices shown on the phone are decoys for the exercise; exact order and labels may vary with the app version.","الاختيارات الأخرى اللي فالتيليفون غير للتمرين؛ الترتيب والسميات بالضبط يقدرو يتبدلو على حساب النسخة ديال التطبيق.")});
+ list.push({id:"app",ic:"phone",title:L("Connecter l'application Tuya Smart","Connect the Tuya Smart app","ربط التطبيق Tuya Smart"),sub:L("Ouverture à distance, codes invités, historique","Remote unlock, guest codes, records","الحلان من بعيد، كودات الضيوف، السجل"),
+  intro:L("Reliez la serrure à votre téléphone. Le téléphone doit être sur le Wi-Fi 2,4 GHz de la maison.","Link the lock to your phone. The phone must be on the home 2.4 GHz Wi-Fi.","ربط القفل مع التيليفون ديالك. خاص التيليفون يكون مربوط بالويفي ديال 2.4 GHz ديال الدار."),
+  setup:setBase,steps:appSteps,phone:true,notes:appNotes});
+
+ /* 7. piles */
+ var battSteps=vc?[
+   {txt:L("Ouvrez avec votre visage (touchez la caméra) : la serrure signale une batterie faible.","Open with your face (tap the camera): the lock warns of low battery.","حل بالوجه ديالك («نتا»، الوجه): القفل كينبّه بلي البطارية ضعيفة."),hint:["face"],on:E("lowbatt")},
+   {txt:L("De l'intérieur, retirez la batterie rechargeable de son boîtier.","From inside, take the rechargeable battery out of its box.","من الداخل، خرّج البطارية اللي كتشارجا من البواط ديالها."),hint:["battout"],on:E("battout")},
+   {txt:L("Chargez-la complètement.","Charge it fully.","شارجيها مزيان."),hint:["charge"],on:E("charged")},
+   {txt:L("Remettez-la et refermez le couvercle.","Put it back and close the cover.","رجّعها وسد الغطا."),hint:["battin"],on:E("battin")},
+   {txt:L("Ouvrez de nouveau : plus d'alerte.","Open again: no more warning.","حل عاوتاني: ما بقاش التنبيه."),hint:["face"],on:E("open",function(d,S){return S.battery==="ok";})}]
+  :[{txt:L("Ouvrez avec votre code puis # et écoutez : la serrure signale une tension basse.","Open with your code then # and listen: the lock warns of low voltage.","حل بالكود ديالك ومن بعد # وسمع: القفل كينبّه بلي الضو ضعيف."),hint:CODE.concat(["#"]),on:E("lowbatt"),after:function(sim){setTimeout(function(){sim.set({battery:"dead",usb:false});ui.led("off");ui.refresh();},1500);}},
+   {txt:L("Quelques jours plus tard, les piles sont vides. Touchez le clavier : il ne s'allume plus.","A few days later, the batteries are flat. Touch the keypad: it no longer lights up.","من بعد شي أيام، البطاريات تقاداو. قيس لوحة الأرقام: ما بقاتش كتشعل."),hint:["1"],on:E("dead")},
+   {txt:L("Branchez une batterie externe USB 5 V (power bank) sur le port de secours : touchez le port USB, sous la serrure.","Connect a 5 V USB power bank to the emergency port: tap the USB port, under the lock.","ركّب باور بانك USB ديال 5 فولت فالبور ديال الطوارئ: ورّك على USB تحت القفل."),hint:["usb"],on:E("usb",function(d){return d.on;})},
+   {txt:L("Ouvrez maintenant avec votre code.","Now open with your code.","دابا حل بالكود ديالك."),hint:CODE.concat(["#"]),on:E("open")},
+   {txt:L("Une fois rentré, changez les piles.","Once inside, change the batteries.","ملي دخلتي، بدّل البطاريات."),hint:["replace"],on:E("battok")}];
+ var battNotes=vc?[{k:"tip",txt:KEYS_OUT},{k:"conf",txt:L("Alimentation de secours de la série i (sans batterie) : non documentée, à confirmer avec Contessa. En attendant, utilisez la clé mécanique.","Emergency power on the i series (without battery): not documented, to confirm with Contessa. Meanwhile, use the mechanical key.","الطاقة ديال الطوارئ فالسلسلة i (بلا بطارية): ما موثقاش، خاص التأكيد مع كونتيسا. فهاد الوقت، استعمل الساروت الميكانيكي.")}]
+  :[{k:"tip",txt:F==="x5"?L("Sous 4,8 V, la serrure prévient à chaque ouverture et permet encore environ 200 ouvertures ; ensuite chaque ouverture prend 5 secondes de plus.","Below 4.8 V the lock warns at every opening and still allows about 200 openings; after that every opening takes 5 extra seconds.","تحت 4.8 فولت، القفل كينبّه فكل حلان وباقي كيعطي تقريباً 200 حلة؛ من بعد كل حلة كتاخد 5 ثواني زايدين."):L("Sous 4,8 V, la serrure signale une tension basse à chaque ouverture.","Below 4.8 V the lock warns of low voltage at every opening.","تحت 4.8 فولت، القفل كينبّه على الضو الضعيف فكل حلان.")},
+   {k:"warn",txt:L("Ne branchez jamais une autre source d'alimentation que la batterie externe USB 5 V.","Never connect any power source other than a 5 V USB power bank.","عمرك ما تركّب شي مصدر ضو آخر غير الباور بانك USB ديال 5 فولت.")},
+   {k:"conf",txt:L("Type et nombre de piles : à confirmer avec Contessa.","Battery type and count: to confirm with Contessa.","النوع والعدد ديال البطاريات: خاص التأكيد مع كونتيسا.")}];
+ list.push({id:"battery",ic:"batt",title:vc?L("Batterie faible","Low battery","البطارية ضعيفة"):L("Piles faibles et secours USB","Low battery and USB backup","البطاريات الضعيفة وUSB ديال الطوارئ"),sub:vc?L("Retirer, charger, remettre","Remove, charge, put back","خرّج، شارجي، رجّع"):L("Entrer même avec des piles vides","Get in even with flat batteries","دخل واخا البطاريات خاويين"),
+  intro:vc?L("Votre serrure fonctionne avec une batterie rechargeable. Apprenez le signal, puis la recharge.","Your lock runs on a rechargeable battery. Learn the warning, then how to recharge.","القفل ديالك خدام ببطارية كتشارجا. تعلّم التنبيه، ومن بعد كيفاش تشارجي."):L("Les piles s'usent. Apprenez le signal, et comment entrer quand elles sont vides.","Batteries run down. Learn the warning, and how to get in when they're flat.","البطاريات كيتقاداو. تعلّم التنبيه، وكيفاش تدخل ملي يكونو خاويين."),
+  setup:function(sim){setBase(sim);sim.set({battery:"low"});},steps:battSteps,notes:battNotes});
+
+ /* 8. clés mécaniques */
+ var Q=[{q:L("Où gardez-vous les clés mécaniques livrées avec la serrure ?","Where do you keep the mechanical keys that came with the lock?","فين كتخلّي السوارت الميكانيكية اللي جاو مع القفل؟"),
+   o:[[L("Dans le tiroir de l'entrée","In the hall drawer","فالتيروار ديال الباب"),false,L("Enfermées à l'intérieur, elles ne servent à rien si la serrure ne répond plus.","Locked inside, they're useless if the lock stops responding.","إلا كانو الداخل، ما غاديش ينفعوك إلا القفل ما بقاش كيجاوب.")],
+    [L("Chez un voisin, dans la voiture ou au bureau","With a neighbour, in the car or at work","عند الجار، فالطوموبيل ولا فالخدمة"),true,L("Exact : hors de chez vous, là où vous pouvez les récupérer.","Right: outside your home, where you can get them back.","صحيح: برّا الدار، فين تقدر تجيبهم.")],
+    [L("Accrochées derrière la porte","Hanging behind the door","معلّقين مور الباب"),false,L("Derrière la porte, c'est encore à l'intérieur.","Behind the door is still inside.","مور الباب، راه باقي الداخل.")]]},
+  {q:vc?L("La batterie est vide et vous êtes dehors. Que faites-vous ?","The battery is flat and you're outside. What do you do?","البطارية خاوية ونتا برّا. شنو غادي دير؟"):L("Les piles sont vides et vous êtes dehors. Que faites-vous ?","The batteries are flat and you're outside. What do you do?","البطاريات خاويين ونتا برّا. شنو غادي دير؟"),
+   o:vc?[[L("J'utilise la clé mécanique, puis je recharge la batterie","I use the mechanical key, then charge the battery","كنستعمل الساروت الميكانيكي، ومن بعد كنشارجي البطارية"),true,L("Oui. Et la batterie se recharge à l'intérieur.","Yes. And the battery is charged from inside.","إيه. والبطارية كتشارجا من الداخل.")],
+    [L("Je force la poignée","I force the handle","كنزيّر على المقبض"),false,L("Forcer peut abîmer le moteur. Utilisez la clé mécanique.","Forcing can damage the motor. Use the mechanical key.","الزيار يقدر يخسر الموتور. استعمل الساروت الميكانيكي.")],
+    [L("Je démonte la façade extérieure","I take the outer panel off","كنفكّ الواجهة اللي برّا"),false,L("Ne démontez jamais la façade : appelez Contessa.","Never take the panel off: call Contessa.","عمرك ما تفكّ الواجهة: عيّط لكونتيسا.")]]
+   :[[L("Je branche une batterie externe USB 5 V sur le port de secours, ou j'utilise la clé mécanique","I connect a 5 V USB power bank to the emergency port, or use the mechanical key","كنركّب باور بانك USB ديال 5 فولت فالبور ديال الطوارئ، ولا كنستعمل الساروت الميكانيكي"),true,L("Exactement. Puis vous changez les piles.","Exactly. Then you change the batteries.","بالضبط. ومن بعد كتبدّل البطاريات.")],
+    [L("Je force la poignée","I force the handle","كنزيّر على المقبض"),false,L("Forcer peut abîmer le moteur.","Forcing can damage the motor.","الزيار يقدر يخسر الموتور.")],
+    [L("Je démonte la façade extérieure","I take the outer panel off","كنفكّ الواجهة اللي برّا"),false,L("Ne démontez jamais la façade : appelez Contessa.","Never take the panel off: call Contessa.","عمرك ما تفكّ الواجهة: عيّط لكونتيسا.")]]},
+  {q:L("Quand vérifier que la clé mécanique ouvre bien la porte ?","When should you check the mechanical key opens the door?","فوقاش خاصك تتأكد بلي الساروت الميكانيكي كيحل الباب؟"),
+   o:[[L("Le jour de la pose, avec le technicien","On installation day, with the technician","نهار التركيب، مع التقني"),true,L("C'est l'un des contrôles de remise : la clé doit ouvrir la serrure de l'extérieur.","It's one of the handover checks: the key must open the lock from outside.","هادي وحدة من التحققات عند التسليم: خاص الساروت يحل القفل من البرّا.")],
+    [L("Le jour où les piles sont vides","The day the batteries are flat","النهار اللي يتقاداو البطاريات"),false,L("Trop tard : testez-la dès la pose.","Too late: test it at installation.","معطّل بزاف: جرّبو نهار التركيب.")],
+    [L("Jamais, la serrure suffit","Never, the lock is enough","عمرك، القفل كافي"),false,L("La clé mécanique est votre secours : vérifiez qu'elle marche.","The mechanical key is your backup: check it works.","الساروت الميكانيكي هو الاحتياط ديالك: تأكد بلي خدام.")]]}];
+ list.push({id:"keys",ic:"mkey",title:L("Les clés mécaniques","The mechanical keys","السوارت الميكانيكية"),sub:L("Le secours qui ne tombe jamais en panne","The backup that never fails","الاحتياط اللي عمرو ما كيخسر"),
+  intro:L("Trois questions, puis un essai sur la serrure.","Three questions, then a try on the lock.","تلاتة دالأسئلة، ومن بعد تجربة فالقفل."),
+  setup:setBase,quiz:Q,steps:[{txt:L("Répondez aux trois questions.","Answer the three questions.","جاوب على التلاتة دالأسئلة."),hint:[],on:E("quiz:done")},
+   {txt:L("Ouvrez la porte avec la clé de secours : touchez la serrure à clé.","Open the door with the backup key: tap the keyhole.","حل الباب بالساروت الميكانيكي (البوطونة ديال الساروت)."),hint:["key"],on:E("open",function(d){return d.how==="key";})}],
+  notes:[{k:"tip",txt:KEYS_OUT}]});
+
+ /* 9. codes faux */
+ var lockTxt=F==="x5"?L("Le clavier est bloqué 30 secondes : ce n'est pas une panne. Attendez, ou touchez « Avancer le temps ».","The keypad is locked for 30 seconds: it's not broken. Wait, or tap “Skip ahead”.","لوحة الأرقام مسدودة 30 ثانية: ماشي خاسرة. تسنّى، ولا ورّك على «قدّم الوقت».")
+  :m1?L("Le clavier ne répond plus pendant 3 minutes : ce n'est pas une panne. Attendez, ou touchez « Avancer le temps ».","The keypad stops answering for 3 minutes: it's not broken. Wait, or tap “Skip ahead”.","لوحة الأرقام ما كتجاوبش 3 دقايق: ماشي خاسرة. تسنّى، ولا ورّك على «قدّم الوقت».")
+  :L("La serrure fait une pause : ce n'est pas une panne. Attendez, ou touchez « Avancer le temps ».","The lock pauses: it's not broken. Wait, or tap “Skip ahead”.","القفل كيوقف شوية: ماشي خاسر. تسنّى، ولا ورّك على «قدّم الوقت».");
+ list.push({id:"wrong",ic:"alert",title:L("Cinq codes faux","Five wrong codes","5 كودات غالطين"),sub:L("Pourquoi le clavier se bloque","Why the keypad locks","علاش لوحة الأرقام كتتبلوكا"),
+  intro:L("Un enfant a joué avec le clavier. Voyez ce qui se passe, et comment repartir.","A child played with the keypad. See what happens, and how to start again.","شي دري لعب بلوحة الأرقام. شوف شنو كيوقع، وكيفاش تعاود.") ,
+  setup:function(sim){setBase(sim);sim.set({noAdopt:true});},steps:[{txt:L("Tapez un mauvais code, par exemple 1 1 1 1 1 1 #, cinq fois de suite.","Type a wrong code, e.g. 1 1 1 1 1 1 #, five times in a row.","كتب كود غالط، بحال 1 1 1 1 1 1 #، 5 دالمرات ورا بعضياتهم."),hint:["1","1","1","1","1","1","#"],on:E("lockout")},
+   {txt:lockTxt,hint:["skip"],on:E("unlockout"),conf:vc,after:function(sim){sim.set({noAdopt:false});}},
+   {txt:L("Tapez votre code puis # : la porte s'ouvre.","Type your code then #: the door opens.","كتب الكود ديالك ومن بعد #: الباب كيتحل."),hint:CODE.concat(["#"]),on:E("open",function(d){return d.how==="code";})}],
+  notes:vc?[{k:"conf",txt:L("Sur la série i, le nombre d'essais (3 à 9) et la durée de la pause sont réglés par votre technicien. Ce jeu utilise 5 essais et 30 secondes, à titre d'exemple.","On the i series, the number of tries (3 to 9) and the pause length are set by your technician. This game uses 5 tries and 30 seconds as an example.","فالسلسلة i، عدد المحاولات (من 3 حتى 9) والمدة ديال التوقف كيضبطهم التقني. هاد اللعبة كتستعمل 5 محاولات و30 ثانية كمثال.")}]
+   :[{k:"tip",txt:L("Chaque essai faux est aussi enregistré et envoyé dans l'application, si elle est connectée.","Each wrong try is also recorded and pushed to the app, if it's connected.","كل محاولة غالطة كتتسجل وكتوصل للتطبيق، إلا كان مربوط.")}]});
+
+ /* 10. remise à zéro */
+ var resetSteps=vc?[{txt:L("Maintenez 5 secondes le bouton reset de la façade arrière (côté intérieur).","Hold the reset button on the rear panel (inside) for 5 seconds.","شد 5 ثواني البوطونة ديال الريسيت فالواجهة اللورانية (من الداخل)."),hint:["reset"],on:E("resetask")},
+   {txt:L("Quand la voix le demande, appuyez sur #.","When the voice asks, press #.","ملي يطلب الصوت، ورّك #."),hint:["#"],on:E("reset")},
+   {txt:L("Vérifiez : touchez l'écran, * #, puis 1 2 3 4 5 6 : le menu s'ouvre de nouveau.","Check: touch the screen, * #, then 1 2 3 4 5 6: the menu opens again.","تأكد: قيس الشاشة، * #، ومن بعد 1 2 3 4 5 6: القائمة كتحل عاوتاني."),hint:["*","#","1","2","3","4","5","6"],on:E("adminok",function(d){return d.a&&d.a.factory;})},
+   {txt:L("Sortez du menu avec *.","Leave the menu with *.","خرج من القائمة بـ *."),hint:["**"],on:E("menuexit")}]
+  :m1?[{txt:L("Tapez 8 8 8 puis #. (Autre méthode : maintenir 6 secondes le bouton reset de la façade arrière.)","Type 8 8 8 then #. (Other way: hold the rear-panel reset button for 6 seconds.)","كتب 8 8 8 ومن بعد #. (طريقة أخرى: شد 6 ثواني البوطونة ديال الريسيت فالواجهة اللورانية.)"),hint:["8","8","8","#"],on:ANY(E("admincheck"),E("reset"))},
+   {txt:L("Vérifiez-vous : votre code administrateur, puis #. Tout est effacé.","Verify yourself: your admin code, then #. Everything is erased.","تحقق من راسك: الكود ديال المسؤول، ومن بعد #. كلشي تمسح."),hint:CODE.concat(["#"]),on:E("reset"),menu:true},
+   {txt:L("Vérifiez : 1 2 3 4 5 6 # ouvre de nouveau la porte.","Check: 1 2 3 4 5 6 # opens the door again.","تأكد: 1 2 3 4 5 6 # كيحل الباب عاوتاني."),hint:["1","2","3","4","5","6","#"],on:E("open",function(d){return d.u&&d.u.factory;})}]
+  :[star(),verify(E("menu",function(d){return d.node==="root";})),
+   mk(L("Appuyez sur 4 (Réinitialisation).","Press 4 (Factory reset).","ورّك 4 (الرجوع لإعدادات المعمل)."),["4"],E("resetask")),
+   mk(L("Confirmez avec votre code, puis #.","Confirm with your code, then #.","أكّد بالكود ديالك، ومن بعد #."),CODE.concat(["#"]),E("reset")),
+   {txt:L("Vérifiez : 1 2 3 4 5 6 # ouvre de nouveau la porte.","Check: 1 2 3 4 5 6 # opens the door again.","تأكد: 1 2 3 4 5 6 # كيحل الباب عاوتاني."),hint:["1","2","3","4","5","6","#"],on:E("open",function(d){return d.u&&d.u.factory;})}];
+ list.push({id:"reset",ic:"reset",title:L("Remise à zéro","Factory reset","الرجوع لإعدادات المعمل"),sub:L("À ne faire qu'en dernier recours","Only as a last resort","غير فآخر حل"),
+  intro:L("Vous vendez la maison, ou plus personne ne connaît de code administrateur. La remise à zéro efface tout.","You're selling the house, or nobody knows an administrator code any more. A factory reset erases everything.","غادي تبيع الدار، ولا حتى واحد ما بقا عارف الكود ديال المسؤول. الرجوع لإعدادات المعمل كيمسح كلشي."),
+  gate:L("J'ai compris : la remise à zéro efface tous les codes, empreintes, badges"+(vc?" et visages":"")+". Ensuite, le code 123456 fonctionne de nouveau jusqu'à ce qu'un administrateur soit ajouté.","I understand: a factory reset erases every code, fingerprint and card"+(vc?" and face":"")+". After it, 123456 works again until an administrator is added.","فهمت: الرجوع لإعدادات المعمل كيمسح كاع الكودات، البصمات والكارطات"+(vc?" والوجوه":"")+". من بعد، 123456 كيرجع يخدم حتى يتزاد مسؤول."),
+  setup:setFam,steps:resetSteps,
+  notes:[{k:"warn",txt:L("Ensuite, refaites tout : la langue, puis votre administrateur, puis les autres personnes. Sans administrateur, n'importe qui peut entrer avec 123456.","Then redo everything: language, then your administrator, then everyone else. Without an administrator, anyone can get in with 123456.","من بعد، عاود كلشي: اللغة، ومن بعد المسؤول ديالك، ومن بعد الناس الآخرين. بلا مسؤول، أي واحد يقدر يدخل بـ 123456.")},
+   F==="x5"?{k:"tip",txt:L("Sur ce modèle, aucun bouton reset n'est documenté : la remise à zéro se fait par le menu, avec un code administrateur. Si plus personne n'en connaît, appelez Contessa.","No reset button is documented on this model: the reset goes through the menu, with an administrator code. If nobody knows one, call Contessa.","فهاد الموديل، ما كاينة حتى بوطونة ريسيت موثقة: الرجوع كيتدار من القائمة بكود المسؤول. إلا حتى واحد ما عارفو، عيّط لكونتيسا.")}:null,
+   {k:"conf",txt:L("Langue de la voix après la remise à zéro : à confirmer avec Contessa.","Voice language after the reset: to confirm with Contessa.","لغة الصوت من بعد الرجوع لإعدادات المعمل: خاص التأكيد مع كونتيسا.")}]});
+ if(M.bell){list.splice(1,0,{id:"bell",ic:"bell",title:L("La sonnette","The doorbell","الجرس"),
+   sub:M.cam?L("Un visiteur sonne : vous le voyez sur le téléphone","A visitor rings: you see them on your phone","زائر كيصوني: كتشوفو فالتيليفون"):L("Le bouton cloche de la façade","The bell button on the front","بوطونة الجرس اللي فالواجهة"),
+   intro:M.cam?L("Le bouton cloche fait sonner la serrure. Quand l'application est connectée, il appelle aussi votre téléphone avec l'image de la caméra.","The bell button makes the lock chime. When the app is connected, it also calls your phone with the camera picture.","بوطونة الجرس كتصوني القفل. وملي كيكون التطبيق مربوط، كتعيّط حتى للتيليفون ديالك بالصورة ديال الكاميرا.")
+     :L("Le bouton cloche fait retentir le carillon de la serrure.","The bell button rings the lock's chime.","بوطونة الجرس كتصوني الجرس ديال القفل."),
+   setup:setFam,phone:!!M.cam,appPreset:!!M.cam,
+   steps:[{txt:M.bellKey?L("Vous êtes le visiteur : appuyez sur la touche cloche du clavier, c'est la touche #.","You are the visitor: press the bell key on the keypad, it is the # key.","نتا الزائر: ورّك على الزر ديال الجرس فلوحة الأرقام، هو الزر #."):L("Vous êtes le visiteur : touchez la cloche sur la serrure.","You are the visitor: tap the bell on the lock.","نتا الزائر: ورّك على الجرس اللي فالقفل."),hint:M.bellKey?["#"]:["bell"],on:E("bell")}].concat(M.cam?[
+    {txt:L("Vous êtes à l'intérieur : sur le téléphone, touchez « Accepter » pour ouvrir au visiteur.","You are inside: on the phone, tap “Approve” to let the visitor in.","نتا لداخل: فالتيليفون، ورّك على «وافق» باش تحل للزائر."),hint:["app:accept"],on:E("open",function(d){return d.how==="remote";})}]:[]),
+   notes:[M.cam&&M.basic?{k:"conf",txt:L("Appel vidéo sur le téléphone : "+CONF.fr+" pour ce modèle.","Video call on the phone: "+CONF.en+" for this model.","مكالمة الفيديو فالتيليفون: "+CONF.ar+" لهاد الموديل.")}:null,
+    {k:"tip",txt:L("La sonnette ne déverrouille jamais la porte toute seule : c'est toujours vous qui décidez d'ouvrir.","The doorbell never unlocks the door by itself: you always decide whether to open.","الجرس عمرو ما كيحل الباب بوحدو: ديما نتا اللي كتقرر واش تحل.")}]});}
+ if(M.basic)list=list.filter(function(x){return BASIC_OK.indexOf(x.id)>-1;});
+ return list;
+}
+var APATH={
+ x5:[["Add Device",["Scan","Add Device","Smart Scenes"]],["Camera / Lock",["Electrical","Lighting","Camera / Lock"]],["Door Lock – Wi-Fi",["Smart Camera","Door Lock – Wi-Fi","Door Lock (Zigbee)"]],["Wi-Fi Fast Connection",["Wi-Fi Fast Connection","Bluetooth"]]],
+ vc:[["+ Add Device",["Scan","+ Add Device","Smart Scenes"]],["Add Manually",["Auto Scan","Add Manually"]],["Camera & Lock",["Electrical","Lighting","Camera & Lock"]],["Lock (Wi-Fi)",["Smart Camera","Lock (Wi-Fi)","Lock (Zigbee)"]]]
+};
+
+/* ═════════ état de l'écran ═════════ */
+var PROG={};try{PROG=JSON.parse(localStorage.getItem("contessa-guide-jeu-v1")||"{}")||{};}catch(e){PROG={};}
+function saveProg(){try{localStorage.setItem("contessa-guide-jeu-v1",JSON.stringify(PROG));}catch(e){}}
+function doneOf(model){return PROG[model]||(PROG[model]={});}
+var ALLSTEPS=false,HINTS=true;try{HINTS=localStorage.getItem("ct-guide-aide")!=="0";}catch(e){}
+var route={view:"pick",model:null,mission:null};
+var FP=null;
+var SIM=null,MS=null,APP=null,ACTOR="vous",VOICE=[],LEDC="idle",TICK=null,QUIZ=null,FLASH="";
+var app=document.getElementById("app");
+
+var ui={
+ emit:function(e,d){onEvent(e,d);},
+ say:function(p,tone,S){VOICE.unshift({p:p,tone:tone,lang:S.lang,muted:!S.voiceOn});VOICE=VOICE.slice(0,3);paintVoice();},
+ led:function(c){LEDC=c;paintLock();},
+ refresh:function(){paintLock();paintSide();},
+ actor:function(){return ACTOR;}
+};
+
+function onEvent(e,d){
+ if(!MS)return;
+ if(e==="enrolstart")FP={n:0,of:MODELS[route.model].fam==="x5"?5:3,done:false};
+ if(e==="enrolprog"&&d&&d.type==="finger"){FP={n:d.n,of:d.of,done:false};setTimeout(paintSteps,0);}
+ if((e==="enrolled"||e==="enrolready")&&FP)FP.done=true;
+ if(e==="menu"||e==="menuexit")MS.menuAt=Date.now();
+ if(e==="refused"||e==="adminfail"||e==="lockout"||e==="notfound"||e==="langrefused"){MS.hi=0;MS.hc=0;MS.hb="";}
+ if((e==="menuexit"||e==="adminfail")&&MS.step<MS.def.steps.length&&MS.def.steps[MS.step].menu){
+  var back=MS.step;while(back>0&&!MS.def.steps[back].start)back--;
+  MS.step=back;FLASH=e==="adminfail"?t(L("Vérification refusée : recommencez à l'étape "+(back+1)+".","Verification refused: start again at step "+(back+1)+".","التحقق ترفض: عاود من المرحلة "+(back+1)+".")):t(L("Le menu s'est fermé : reprenez à l'étape "+(back+1)+".","The menu closed: start again at step "+(back+1)+".","القائمة تسدّات: عاود من المرحلة "+(back+1)+"."));
+  paintSteps();return;
+ }
+ var guard=0;
+ while(MS.step<MS.def.steps.length&&guard<4){
+  var st=MS.def.steps[MS.step];
+  if(!st.on(e,d,SIM?SIM.S:{}))break;
+  MS.step++;FLASH="";guard++;
+  if(st.after)st.after(SIM);
+ }
+ if(guard){paintSteps();if(MS.step>=MS.def.steps.length)complete();}
+}
+
+/* ═════════ rendu ═════════ */
+function setLang(l){lang=l;try{localStorage.setItem("ct-guide-lang",l);}catch(e){}render();}
+function render(){
+ var r=document.documentElement;r.lang=lang==="ar"?"ar":lang;r.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===lang);});
+ $("#topSub").textContent=t(L("Guide interactif","Interactive guide","الدليل التفاعلي"));
+ var snd=$("#sound");snd.innerHTML=SOUND?I.sound:I.mute;snd.setAttribute("aria-pressed",SOUND);snd.setAttribute("aria-label",t(SOUND?L("Couper le son","Mute","سكّت الصوت"):L("Activer le son","Sound on","شعل الصوت")));
+ document.title=t(L("Guide interactif des serrures — Contessa","Interactive smart lock guide — Contessa","الدليل التفاعلي ديال الأقفال — كونتيسا"));
+ paintFoot();
+ if(TICK){clearInterval(TICK);TICK=null;}
+ if(route.view==="play")renderPlay();else if(route.view==="hub")renderHub();else renderPick();
+}
+function paintFoot(){
+ $("#footNav").innerHTML='<a href="home.html">'+esc(t(L("Accueil","Home","الرئيسية")))+'</a><a href="installation.html">'+esc(t(L("Installation","Installation","التركيب")))+'</a><a href="faq.html">FAQ</a><a href="garantie.html">'+esc(t(L("Garantie","Warranty","الضمانة")))+'</a><a href="https://wa.me/'+WA+'" target="_blank" rel="noopener">WhatsApp · 06 60 11 29 15</a><a href="tel:+212660112915">'+esc(t(L("Appeler","Call","عيّط")))+' · 06 60 11 29 15</a>';
+ $("#footNote").textContent=t(L("Simulation pédagogique d'après les notices des fabricants. Les sons, la voix et les durées sont reproduits pour apprendre ; ce qui n'est pas encore vérifié est marqué « à confirmer avec Contessa ». Votre progression reste sur cet appareil.","A learning simulation based on the manufacturers' manuals. Sounds, voice and timings are reproduced to help you learn; anything not yet verified is marked “to confirm with Contessa”. Your progress stays on this device.","محاكاة للتعلّم على حساب الدلائل ديال المعامل. الأصوات والمدد معاودين باش تتعلّم؛ اللي مازال ما تأكدش مكتوب عليه «خاص التأكيد مع كونتيسا». التقدّم ديالك كيبقى فهاد الجهاز."));
+}
+function lockMini(){return "";}
+function renderPick(){
+ var h='<section class="screen pick"><div class="hero"><p class="eyebrow">'+esc(t(L("Guide interactif","Interactive guide","الدليل التفاعلي")))+'</p>'+
+  '<h1>'+t(L("Votre serrure, <em>pas à pas</em>.","Your lock, <em>step by step</em>.","القفل ديالك، <em>خطوة بخطوة</em>."))+'</h1>'+
+  '<p class="lead">'+esc(t(L("Ouvrir, ajouter une personne, changer votre code : le guide vous montre où toucher, sur la photo de votre serrure.","Open, add a person, change your code: the guide shows where to tap, on the photo of your lock.","تحل، تزيد شي واحد، تبدّل الكود ديالك: الدليل كيورّيك فين تورّك، فالتصويرة ديال القفل ديالك.")))+'</p>'+
+  '<div class="me" id="meBox"></div></div>'+
+  '<div class="sec-h"><h2>'+t(L("Ou choisissez votre <em>modèle</em>.","Or choose your <em>model</em>.","ولا ختار <em>الموديل</em> ديالك."))+'</h2><p class="small">'+esc(t(L("Son nom est sur la boîte et sur la facture.","Its name is on the box and on the invoice.","السمية ديالو فالكارطونة وفالفاكتورة.")))+'</p></div>'+
+  '<div class="fams">'+FAMS.map(function(f){return '<div class="fam"><h3>'+esc(t(f[1]))+'</h3><div class="models">'+f[2].map(function(k){var m=MODELS[k],n=Object.keys(doneOf(k)).length;
+   return '<button type="button" class="model" data-go="hub" data-model="'+k+'"><span class="mph">'+photo(k)+'</span><b>'+esc(m.name)+'</b><small>'+esc(t(m.sub))+'</small>'+(n?'<span class="done-n">'+n+'/'+missions(k).length+' ✓</span>':'')+'</button>';}).join("")+'</div></div>';}).join("")+'</div>'+
+  '<p class="small reassure">'+esc(t(L("Rien de ce que vous faites ici ne touche votre vraie serrure.","Nothing you do here touches your real lock.","حتى حاجة دير هنا ما كتمس القفل الحقيقي ديالك.")))+'</p>'+
+  helpStrip()+'</section>';
+ app.innerHTML=h;paintMe();window.scrollTo(0,0);
+}function helpStrip(){return '<div class="help-strip"><p>'+esc(t(L("Une question sur votre serrure ? Le service client vous répond sur WhatsApp.","A question about your lock? Customer service answers on WhatsApp.","عندك سؤال على القفل ديالك؟ خدمة الزبناء كتجاوبك فالواتساب.")))+'</p><a class="btn dark sm" href="https://wa.me/'+WA+'?text='+encodeURIComponent(t(L("Bonjour, j'ai une question sur ma serrure Contessa.","Hello, I have a question about my Contessa lock.","السلام، عندي سؤال على القفل ديال كونتيسا.")))+'" target="_blank" rel="noopener">'+I.wa+' WhatsApp</a></div>';}
+function adminInfo(F){return F==="vc"
+ ?L("Votre code administrateur, c'est le tout premier code enregistré dans la serrure le jour de la pose (le n° 001). Selon ce que vous avez choisi ce jour-là, cela peut être aussi votre visage ou votre empreinte. Dans ce guide, tapez le code que vous voulez (6 chiffres ou plus) : rien ne touche votre vraie serrure.","Your admin code is the very first code saved in the lock on installation day (no. 001). Depending on what you chose that day, it can also be your face or your fingerprint. In this guide, type any code you like (6 digits or more): nothing touches your real lock.","الكود ديال المسؤول هو أول كود تسجّل فالقفل نهار التركيب (النمرة 001). وعلى حساب شنو ختاريتي داك النهار، يقدر يكون حتى الوجه ديالك ولا البصمة ديالك. فهاد الدليل، كتب الكود اللي بغيتي (6 أرقام ولا كثر): حتى حاجة ما كتمس القفل الحقيقي ديالك.")
+ :L("Votre code administrateur, c'est le tout premier code enregistré dans la serrure le jour de la pose (le n° 001). Selon ce que vous avez choisi ce jour-là, cela peut être aussi votre empreinte. Dans ce guide, tapez le code que vous voulez (6 chiffres ou plus) : rien ne touche votre vraie serrure.","Your admin code is the very first code saved in the lock on installation day (no. 001). Depending on what you chose that day, it can also be your fingerprint. In this guide, type any code you like (6 digits or more): nothing touches your real lock.","الكود ديال المسؤول هو أول كود تسجّل فالقفل نهار التركيب (النمرة 001). وعلى حساب شنو ختاريتي داك النهار، يقدر يكون حتى البصمة ديالك. فهاد الدليل، كتب الكود اللي بغيتي (6 أرقام ولا كثر): حتى حاجة ما كتمس القفل الحقيقي ديالك.");}
+var PRIMARY=["open","add","del","admin"];
+function renderHub(){
+ var m=MODELS[route.model],ms=missions(route.model),d=doneOf(route.model),n=ms.filter(function(x){return d[x.id];}).length;
+ var prim=ms.filter(function(x){return PRIMARY.indexOf(x.id)>-1;});if(prim.length<3)prim=ms.slice(0,4);
+ var rest=ms.filter(function(x){return prim.indexOf(x)<0;});
+ var h='<section class="screen hub"><div class="hub-top"><div class="plinth"><img src="img/guide/'+(m.draw||route.model)+'.webp" alt="'+esc(m.name)+'" decoding="async"></div>'+
+  '<div><p class="eyebrow">'+esc(t(L("Votre serrure","Your lock","القفل ديالك")))+' · '+esc(m.name)+'</p><h1>'+t(L("Que voulez-vous <em>faire</em> ?","What do you want to <em>do</em>?","شنو بغيتي <em>دير</em>؟"))+'</h1>'+
+  '<p class="lead">'+esc(t(L("Choisissez : le guide vous montre où toucher, étape par étape.","Choose: the guide shows you where to tap, step by step.","ختار: الدليل كيورّيك فين تورّك، خطوة بخطوة.")))+'</p>'+
+  '<button type="button" class="linkbtn" data-go="pick">'+I.back+' '+esc(t(L("Ce n'est pas ma serrure","This is not my lock","ماشي القفل ديالي")))+'</button></div></div>';
+ if(n===ms.length)h+=badgeHTML(m);
+ h+='<div class="bigs">'+prim.map(function(x,i){var ok=!!d[x.id];return '<button type="button" class="big'+(ok?' ok':'')+'" data-go="play" data-mission="'+x.id+'"><span class="no">0'+(i+1)+'</span><span class="ic">'+I[x.ic]+'</span><b>'+esc(t(x.title))+'</b><small>'+esc(t(x.sub))+'</small><span class="st">'+(ok?'✓ '+esc(t(L("Déjà fait","Done","تدار"))):esc(t(L("Commencer","Start","بدا")))+' '+I.arrow)+'</span></button>';}).join("")+'</div>';
+ if(m.basic)h+='<p class="note conf" style="margin-top:14px">'+I.tip+'<span>'+esc(t(L("Pour ajouter une personne, changer le code ou connecter l'application sur votre "+m.name+", la marche à suivre dépend de sa version : demandez-la sur WhatsApp, nous vous l'envoyons.","To add someone, change the code or connect the app on your "+m.name+", the steps depend on its version: ask on WhatsApp and we will send them.","باش تزيد شي حد، تبدّل الكود ولا تربط التطبيق ف "+m.name+"، الطريقة كتعلق بالنسخة ديالو: طلبها فالواتساب وغادي نصيفطوها ليك.")))+' <a href="https://wa.me/'+WA+'?text='+encodeURIComponent(t(L("Bonjour, je voudrais la procédure de réglage de ma serrure "+m.name+".","Hello, I would like the setup steps for my "+m.name+" lock.","السلام، بغيت الطريقة ديال الإعدادات ديال القفل "+m.name+".")))+'" target="_blank" rel="noopener" style="font-weight:600;color:inherit">WhatsApp</a></span></p>';
+ if(m.check)h+='<p class="note conf" style="margin-top:12px">'+I.tip+'<span>'+esc(t(L("X5 Plus : les étapes affichées sont celles de la série X5. À confirmer avec Contessa.","X5 Plus: the steps shown are those of the X5 series. To confirm with Contessa.","X5 Plus: المراحل اللي كاينين هنا ديال السلسلة X5. خاص التأكيد مع كونتيسا.")))+'</span></p>';
+ if(rest.length)h+='<details class="more"'+(rest.some(function(x){return d[x.id];})?' open':'')+'><summary><span><b>'+esc(t(L("Un souci, ou un autre réglage ?","A problem, or another setting?","مشكل، ولا شي إعداد آخر؟")))+'</b><small>'+esc(rest.map(function(x){return t(x.title);}).slice(0,4).join(" · "))+'…</small></span><i>'+I.arrow+'</i></summary>'+
+   '<div class="missions">'+rest.map(function(x){var ok=!!d[x.id];return '<button type="button" class="mis'+(ok?' ok':'')+'" data-go="play" data-mission="'+x.id+'"><span class="ic">'+I[x.ic]+'</span><span><b>'+esc(t(x.title))+'</b><small>'+esc(t(x.sub))+'</small></span><span class="st">'+(ok?'✓':I.arrow)+'</span></button>';}).join("")+
+   '<button type="button" class="mis" data-go="play" data-mission="libre"><span class="ic">'+I.play+'</span><span><b>'+esc(t(L("Essayer librement","Try freely","جرّب بحريتك")))+'</b><small>'+esc(t(L("La serrure, sans consigne","The lock, with no instructions","القفل، بلا تعليمات")))+'</small></span><span class="st">'+I.arrow+'</span></button></div></details>';
+ h+='<div class="admin-card"><span class="ic">'+I.shield+'</span><div><h3>'+esc(t(L("C'est quoi, mon code administrateur ?","What is my admin code?","شنو هو الكود ديال المسؤول ديالي؟")))+'</h3><p>'+esc(t(adminInfo(m.fam)))+'</p></div></div>'+
+  (n?'<p class="small" style="margin-top:14px"><button type="button" class="linkbtn" data-act="resetprog">'+esc(t(L("Effacer ce que j'ai déjà fait","Clear what I have done","مسح داكشي اللي درت")))+'</button></p>':'')+helpStrip()+'</section>';
+ app.innerHTML=h;window.scrollTo(0,0);
+}function badgeHTML(m){return '<div class="badge-card">'+medal()+'<div><h3>'+esc(t(L("Maître de votre serrure","Master of your lock","معلّم فالقفل ديالك")))+'</h3><p>'+esc(m.name)+' · '+esc(t(L("dix missions réussies","ten missions completed","عشرة دالمهام نجحو")))+'</p><a class="btn gold sm" style="margin-top:10px" href="https://wa.me/?text='+encodeURIComponent(t(L("J'ai réussi les dix missions du guide interactif Contessa pour ma serrure "+m.name+" : https://contessa.ma/guide/","I completed the ten missions of the Contessa interactive guide for my "+m.name+" lock: https://contessa.ma/guide/","كمّلت العشرة دالمهام ديال الدليل التفاعلي ديال كونتيسا للقفل "+m.name+": https://contessa.ma/guide/")))+'" target="_blank" rel="noopener">'+I.wa+' '+esc(t(L("Partager","Share","بارطاجي")))+'</a></div></div>';}
+
+/* ── mission ── */
+function freeDef(model){var F=MODELS[model].fam;return {id:"libre",ic:"play",title:L("Mode libre","Free mode","الوضع الحر"),intro:L("Essayez tout ce que vous voulez. Vous êtes l'administrateur n° 001 ; Sara (003) et Karim (004) sont enregistrés.","Try anything you like. You are administrator no. 001; Sara (003) and Karim (004) are registered.","جرّب اللي بغيتي. نتا المسؤول نمرة 001؛ سارة (003) وكريم (004) مسجّلين."),
+ setup:function(sim){sim.set({users:FAMILY(F),seq:5});},steps:[],phone:true,notes:[]};}
+function startMission(){
+ var model=route.model,def=route.mission==="libre"?freeDef(model):missions(model).filter(function(x){return x.id===route.mission;})[0];
+ if(!def){route.view="hub";return null;}
+ VOICE=[];LEDC="idle";FLASH="";ACTOR="vous";
+ SIM=makeSim(model,ui);def.setup(SIM);
+ APP=newApp(def.appPreset);if(def.appPreset)SIM.set({paired:true});
+ QUIZ=def.quiz?{i:0,ans:null}:null;
+ MS={def:def,step:0,gated:!!def.gate,done:false,hi:0,hc:0,hb:"",hstep:-1};FP=null;
+ return def;
+}
+function renderPlay(){
+ var def=startMission();if(!def){render();return;}
+ var m=MODELS[route.model];
+ var h='<section class="screen playv"><div class="play-head"><div class="row"><button type="button" class="linkbtn" data-go="hub">'+I.back+' '+esc(m.name)+'</button>'+
+  (def.id!=="libre"?'<button type="button" class="btn ghost sm" data-act="restart">'+I.reset+' '+esc(t(L("Recommencer","Start again","عاود من الأول")))+'</button>':'<button type="button" class="btn ghost sm" data-act="factory">'+esc(t(L("Serrure neuve","New lock","قفل جديد")))+'</button>')+'</div>'+
+  '<h2>'+esc(t(def.title))+'</h2><p class="lead">'+esc(t(def.intro))+'</p></div>'+
+  '<div class="play"><div class="a-steps" id="stepsBox"></div>'+
+  '<div class="a-lock"><div class="seq" id="seq"></div><div class="stage'+(lockIsWide(route.model)?' wide':'')+'" id="stage">'+lockHTML(route.model)+'</div>'+
+   '<div class="under"><div class="door" id="door">'+doorSVG()+'<b id="doorTxt"></b></div><div class="chips" id="chips"></div></div>'+
+   '<div class="typed" id="typed" aria-hidden="true"></div><div class="voice" id="voice" aria-live="polite"></div><div class="ctl" id="ctl"></div></div>'+
+  '<div class="a-side" id="side"></div></div></section>';
+ app.innerHTML=h;
+ seqSync();paintCtl();paintSteps();paintLock();paintSide();paintVoice();paintSeq();
+ TICK=setInterval(function(){if(SIM){SIM.tick();appTick();paintLock();paintChips();}},250);
+ window.scrollTo(0,0);
+}
+/* ═════════ la vraie serrure, en photo, avec ses zones à toucher ═════════
+   La photo est celle du produit. Dessus : les zones réelles (capteur, caméra, sonnette, clé…) en pourcentage de l'image.
+   À côté : le clavier agrandi, parce qu'un chiffre de serrure est trop petit pour un doigt sur un téléphone. */
+function kLab(k){return k==="*"?t(L("étoile","star","النجمة")):k==="#"?t(L("dièse","hash","الشباك")):k;}
+var LB={
+ face:L("Caméra : présenter le visage","Camera: present the face","الكاميرا: قدّم الوجه"),
+ finger:L("Capteur d'empreinte","Fingerprint sensor","القارئ ديال البصمة"),
+ card:L("Zone badge","Card zone","بلاصة الكارط"),
+ bell:L("Sonnette","Doorbell","الجرس"),
+ key:L("Clé de secours","Backup key","ساروت الطوارئ"),
+ usb:L("Port USB de secours","Emergency USB port","البور USB ديال الطوارئ"),
+ screen:L("Écran : toucher pour réveiller","Screen: tap to wake","الشاشة: قيس باش يفيق")
+};
+var TOK={ /* nom court de chaque geste, pour la bande « à toucher maintenant » */
+ face:L("Visage","Face","الوجه"),finger:L("Empreinte","Fingerprint","البصمة"),card:L("Badge","Card","الكارط"),bell:L("Sonnette","Doorbell","الجرس"),
+ key:L("Clé","Key","الساروت"),usb:L("USB","USB","USB"),screen:L("Écran","Screen","الشاشة"),code:L("Votre code","Your code","الكود ديالك"),newcode:L("Nouveau code","New code","كود جديد"),
+ reset:L("Bouton reset","Reset button","بوطونة الريسيت"),skip:L("Attendre","Wait","تسنّى"),battout:L("Retirer la batterie","Remove battery","خرّج البطارية"),charge:L("Charger","Charge","شارجي"),
+ battin:L("Remettre","Put back","رجّع"),replace:L("Changer les piles","New batteries","بدّل البطاريات"),phone:L("Sur le téléphone","On the phone","فالتيليفون")
+};
+/* w,h : taille de la photo ; k : colonnes puis lignes du clavier (en % de l'image) ; les autres : [x %, y %, rayon % de la largeur] */
+var PH={
+ i30:{w:215,h:1100,k:[[45,61.5,77],[38.5,42,45.7,49]],face:[58,9.5,17],screen:[61.5,33,12],bell:[61.5,52,8],finger:[61.5,67.5,12],key:[61,95.5,7],card:[61.5,43.8,6]},
+ i40:{w:226,h:1100,k:[[35,51,67],[25.5,29,32,35]],face:[53,10.5,15],screen:[52,20,11],bell:[51,38.5,8],finger:[67,65,13],key:[51,96,7],card:[51,30.5,6]},
+ i50:{w:239,h:1100,k:[[56,68.7,82.5],[36.8,40.2,44,47.3]],face:[69.5,13,15],finger:[69.5,25,8],screen:[69.5,31.7,10],bell:[68.7,51.2,8],key:[69.5,62,9],led:[69.5,87.5],card:[68.7,42.2,6]},
+ k10:{w:255,h:1100,k:[[13.4,23.3,34.5],[24.3,28,31.7,35.3]],face:[27,9,12],screen:[25.4,18.5,9],bell:[22.4,38.5,6.5],finger:[21.5,43.7,7],key:[22.8,67.5,8],card:[23.3,29.8,5]},
+ urus:{w:225,h:1100,k:[[34.6,50,66],[21.2,25,29,32.5]],face:[50,7.5,15],screen:[50,17.5,10],bell:[51,35.8,7],finger:[36.6,54.5,9],key:[36.6,70,9],card:[50,27,6]},
+ a30:{w:229,h:1100,k:[[54,68,81],[25,28.5,32,35.3]],face:[68.7,11.5,15],screen:[68,20.5,10],bell:[68,38.3,6.5],finger:[68,44.3,8],key:[68,71.5,9],led:[68,91.7],card:[68,30.2,6]},
+ d5prime:{w:188,h:1100,k2:[[38,57],[19.8,23,26.2,29.3,32.5,35.5]],finger:[50,14.5,12],key:[52.6,79.3,12],usb:[52,97,8],card:[47.5,27.7,8]},
+ d5slim:{w:458,h:1100,k2:[[16.7,25],[20,22.9,25.7,28.7,31.6,34.5]],finger:[20.8,14.5,6],key:[17.2,75,6],usb:[20.8,96.3,5],led:[20.8,5.8],card:[20.8,27.3,4]},
+ m1profc:{w:566,h:1100,k:[[20.8,28.7,36.5],[16,19.7,23.5,27.2]],card:[28.7,7.5,6],finger:[42.3,50.7,5],key:[20.5,94.5,4.5],usb:[37,94.5,4.5],led:[28.7,11.5]},
+ m1pro:{w:489,h:1100,k:[[19.8,28.8,37.7],[16.3,20.7,24.5,28.3]],bellKey:1,finger:[45.6,49.3,5.5],card:[29.7,69,8],key:[20,94.5,4.5],usb:[38,94.5,4.5],led:[28.8,9.7]},
+ x5:{w:660,h:1100,k:[[16.8,26.3,35.8],[14.5,20,25.5,31]],finger:[46.7,52,5],key:[28.8,74.5,6],usb:[27,96,4],card:[26.3,22.6,3.5],led:[27.2,8.8]},
+ x5cam:{w:701,h:1100,k:[[18,25,32],[19.5,24,28.3,32.7]],bell:[25,37.5,4],finger:[38.5,51.8,5],key:[24.8,76.2,5.5],usb:[25,96,3.6],led:[24.8,15.7],card:[25,26.2,3.5]},
+ x5plus:{w:535,h:1100,k:[[26.5,35.2,43.4],[16.8,20.8,24.6,28.7]],finger:[35.6,37.5,6.5],key:[35.2,80.5,6],usb:[35,96,4.5],card:[35.2,22.6,3.5],led:[35,6]},
+ x5mini:{w:749,h:939,k:[[24,31.6,39.2],[17.9,23.5,29,34.7]],finger:[33.2,85,6.5],key:[22,96,3.6],usb:[44,96,3.6],card:[31.6,26.2,3],led:[30.8,12.4]},
+ x1:{w:1100,h:824,row:1,finger:[36.8,25.5,5.5],key:[19.7,76.4,7],usb:[80,38,4],led:[93,25.5],card:[62,25.5,4]}
+};
+function phOf(model){return PH[MODELS[model].draw||model]||PH.x5;}
+function hsBtn(c,p,extra){return '<button type="button" class="hs hs-'+c+'" data-c="'+c+'" style="left:'+p[0]+'%;top:'+p[1]+'%;--r:'+(p[2]||5)+'%" aria-label="'+esc(t(LB[c]))+'"'+(extra||'')+'><i></i></button>';}
+function lockHTML(model){
+ var M=MODELS[model],F=M.fam,P=phOf(model),id=M.draw||model,h="",ks,rows;
+ var tall=P.h/P.w>3, dw=tall?Math.round(520*P.w/P.h):(P.w>=P.h?340:Math.round(Math.min(330,430*P.w/P.h)));
+ ["face","screen","finger","card","bell","key","usb"].forEach(function(c){if(P[c]&&(c!=="face"||F==="vc"))h+=hsBtn(c,P[c]);});
+ /* repères du clavier sur la photo : montrent où est la touche sur la vraie serrure */
+ var kw=((P.k||P.k2||[[0,10]])[0][1]-(P.k||P.k2||[[0,10]])[0][0])*.92;
+ if(P.k){ks=[["1","2","3"],["4","5","6"],["7","8","9"],["*","0","#"]];ks.forEach(function(r,i){r.forEach(function(k,j){h+='<i class="kd" data-kd="'+k+'" style="left:'+P.k[0][j]+'%;top:'+P.k[1][i]+'%;width:'+kw.toFixed(1)+'%"></i>';});});}
+ if(P.k2){ks=[["1","2"],["3","4"],["5","6"],["7","8"],["9","0"],["*","#"]];ks.forEach(function(r,i){r.forEach(function(k,j){h+='<i class="kd" data-kd="'+k+'" style="left:'+P.k2[0][j]+'%;top:'+P.k2[1][i]+'%;width:'+kw.toFixed(1)+'%"></i>';});});}
+ if(P.led)h+='<i class="lk-led" style="left:'+P.led[0]+'%;top:'+P.led[1]+'%"></i>';
+ var order=P.k2?["1","2","3","4","5","6","7","8","9","0","*","#"]:P.row?["1","2","3","4","5","6","7","8","9","0","*","#"]:["1","2","3","4","5","6","7","8","9","*","0","#"];
+ var kp='<div class="lk-kp'+(P.k2?' c2':P.row?' c6':'')+'" id="lkPad" dir="ltr"><p>'+esc(t(L("Le clavier de votre serrure, agrandi","Your lock's keypad, enlarged","لوحة الأرقام ديال القفل ديالك، مكبّرة")))+'</p><div>'+
+  order.map(function(k){var bell=P.bellKey&&k==="#";return '<button type="button" class="lk-k'+(bell?' kbell':'')+'" data-k="'+k+'" aria-label="'+esc(kLab(k))+'">'+(k==="*"?"✱":k)+(bell?'<small>'+I.bell+'</small>':'')+'</button>';}).join("")+'</div></div>';
+ return '<div class="lock fam-'+F+(tall?' tall':' wide')+'" id="lock" data-m="'+model+'"><div class="lk-ph" style="width:'+dw+'px;aspect-ratio:'+P.w+'/'+P.h+'"><img src="img/guide/'+id+'.webp" alt="'+esc(M.name)+'" width="'+P.w+'" height="'+P.h+'" decoding="async">'+h+'</div>'+kp+'</div>';
+}
+function lockIsWide(model){var P=phOf(model);return P.h/P.w<=3;}
+
+function doorSVG(){return '<svg viewBox="0 0 70 96" aria-hidden="true"><rect x="6" y="4" width="58" height="88" rx="3" fill="#EDE9E1" stroke="#C9B48A"/><g class="leaf"><rect x="14" y="10" width="44" height="80" rx="2" fill="#0F1B33"/><rect x="18" y="14" width="36" height="34" rx="2" fill="none" stroke="#CFC6B8" stroke-opacity=".5"/><rect x="18" y="52" width="36" height="34" rx="2" fill="none" stroke="#CFC6B8" stroke-opacity=".5"/><rect x="48" y="44" width="5" height="14" rx="2" fill="#CFC6B8"/></g></svg>';}
+function paintCtl(){
+ var el=$("#ctl");if(!el)return;
+ var F=MODELS[route.model].fam,def=MS.def,libre=def.id==="libre",battM=def.id==="battery",acts="",h="";
+ if(F!=="x5"&&(def.id==="reset"||libre))acts+='<button type="button" class="btn ghost hold" data-c="reset" data-hold="'+(F==="vc"?5:6)+'"><i></i>'+I.reset+' '+esc(t(L("Bouton reset, à l'intérieur (maintenir "+(F==="vc"?5:6)+" s)","Reset button, inside (hold "+(F==="vc"?5:6)+" s)","بوطونة الريسيت، من لداخل (شد "+(F==="vc"?5:6)+" ث)")))+'</button>';
+ if(F==="vc"&&(battM||libre))acts+='<button type="button" class="btn ghost" data-c="battout">'+I.batt+' '+esc(t(L("Retirer la batterie","Remove the battery","خرّج البطارية")))+'</button><button type="button" class="btn ghost" data-c="charge">'+esc(t(L("Charger","Charge","شارجي")))+'</button><button type="button" class="btn ghost" data-c="battin">'+esc(t(L("Remettre la batterie","Put the battery back","رجّع البطارية")))+'</button>';
+ if(F!=="vc"&&(battM||libre))acts+='<button type="button" class="btn ghost" data-c="replace">'+I.batt+' '+esc(t(L("Changer les piles","Change the batteries","بدّل البطاريات")))+'</button>';
+ acts+='<button type="button" class="btn prune" data-c="skip" hidden>'+I.clock+' '+esc(t(L("Avancer le temps","Skip ahead","قدّم الوقت")))+'</button>';
+ if(libre)h+='<div><p class="lbl">'+esc(t(L("Qui se présente à la porte ?","Who is at the door?","شكون واقف فالباب؟")))+'</p><div class="actors" role="radiogroup">'+ACTORS.map(function(a){return '<button type="button" role="radio" data-actor="'+a[0]+'" aria-pressed="'+(ACTOR===a[0])+'" aria-checked="'+(ACTOR===a[0])+'">'+esc(t(a[1]))+'</button>';}).join("")+'</div></div>';
+ h+='<div class="acts">'+acts+'</div>'+
+  (libre&&F==="x5"?'<label class="toggle"><input type="checkbox" id="tmo"'+(SIM.S.timeoutOn?" checked":"")+'> '+esc(t(L("Comme la vraie serrure : fermer le menu après 10 s","Like the real lock: close the menu after 10 s","بحال القفل الحقيقي: سدّ القائمة من بعد 10 ث")))+'</label>':'');
+ el.innerHTML=h;
+ var gl=MS.gated;$("#stage").classList.toggle("locked-ui",gl);el.classList.toggle("locked-ui",gl);
+}
+function paintSteps(){
+ var def=MS.def,box=$("#stepsBox");if(!box)return;
+ seqSync();
+ var h='<div class="card stepsc">';
+ if(def.gate&&MS.gated){h+='<div class="gate"><p style="margin:0;font-weight:600;color:#6E2A1B">'+esc(t(L("Avant de commencer","Before you start","قبل ما تبدا")))+'</p><label><input type="checkbox" id="gateOk"><span>'+esc(t(def.gate))+'</span></label></div>';}
+ if(def.steps.length){
+  var fin=MS.step>=def.steps.length;
+  h+='<p class="eyebrow" style="margin-bottom:10px">'+(fin?esc(t(L("Terminé","Finished","سالات"))):esc(t(L("Étape","Step","المرحلة")))+' '+Math.min(MS.step+1,def.steps.length)+' / '+def.steps.length)+'</p><ol class="steps'+(ALLSTEPS?' all':'')+'">'+def.steps.map(function(s,i){var cls=(i<MS.step?"done":i===MS.step?"now":"later")+(i===MS.step-1?" prev":i===MS.step+1?" next":"");
+   return '<li class="'+cls+'"><span>'+esc(t(s.txt))+(s.conf?' <span class="cf">'+esc(t(CONF))+'</span>':'')+'</span></li>';}).join("")+'</ol>';
+  h+='<div class="steps-tools">'+(def.steps.length>2?'<button type="button" class="linkbtn allsteps" data-act="allsteps">'+esc(t(ALLSTEPS?L("Masquer les autres étapes","Hide the other steps","خبّي المراحل الأخرى"):L("Voir toutes les étapes","See every step","شوف كاع المراحل")))+'</button>':'<span></span>')+'<label class="toggle"><input type="checkbox" id="hintsOk"'+(HINTS?" checked":"")+'> '+esc(t(L("Me montrer où toucher","Show me where to tap","وريني فين نورّك")))+'</label></div>';
+  if(FLASH)h+='<p class="flash">'+esc(FLASH)+'</p>';
+  var cs=def.steps[MS.step];if(def.fp&&cs&&cs.hint&&cs.hint[0]==="finger"&&cs.menu)h+=fpCard();
+ }else{
+  h+='<p class="small">'+esc(t(L("Pas de consigne ici : touchez la serrure comme vous voulez. Rien ne touche votre vraie serrure.","No instructions here: tap the lock as you like. Nothing touches your real lock.","ما كاين حتى تعليمة هنا: ورّك على القفل كيف بغيتي. حتى حاجة ما كتمس القفل الحقيقي ديالك.")))+'</p>';
+ }
+ h+='</div>';
+ box.innerHTML=h;
+ paintHints();paintSeq();
+}
+/* ── « à toucher maintenant » : les gestes de l'étape, un par un ── */
+function seqOf(){if(!MS||MS.gated)return [];var s=MS.def.steps[MS.step];return s&&s.hint?s.hint:[];}
+function seqSync(){
+ if(!MS||MS.hstep===MS.step)return;
+ MS.hstep=MS.step;MS.hi=0;MS.hc=0;MS.hb="";
+ var s=MS.def.steps[MS.step];
+ if(MS.def.id!=="libre")ACTOR=s&&s.actor?s.actor:"vous";
+}
+function seqFeed(tok,st0){
+ if(!MS||!SIM)return;
+ if(MS.hstep!==MS.step||(st0!==undefined&&st0!==MS.step)){seqSync();paintHints();paintSeq();return;}   /* ce geste a terminé l'étape d'avant : il ne compte pas pour la suivante */
+ var q=seqOf();if(!q.length)return;
+ var cur=q[MS.hi],nx=q[MS.hi+1],dig=/^\d$/.test(tok),S=SIM.S;
+ if(cur==="code"||cur==="newcode"){
+  if(dig){MS.hc++;MS.hb+=tok;
+   if(cur==="code"&&S.mine&&MS.hb.slice(-S.mine.length)===S.mine&&nx!==undefined){MS.hi++;MS.hc=0;MS.hb="";}}
+  else if(tok==="*"){MS.hb=MS.hb.slice(0,-1);MS.hc=Math.max(0,MS.hc-1);}
+  else if(tok===nx&&MS.hc>=6){MS.hi+=2;MS.hc=0;MS.hb="";}
+  else if(tok===nx){MS.hc=0;MS.hb="";}
+ }else if(cur==="**"){
+  if(tok==="*"&&!S.ctx)MS.hi++;                          /* ✱ autant de fois qu'il faut pour sortir du menu */
+ }else if(tok===cur){
+  if(cur!=="*"||nx==="#"||!S.ctx||Date.now()-(MS.menuAt||0)<120)MS.hi++;   /* un ✱ qui n'a rien fait ne compte pas */
+ }
+ if(MS.hi>=q.length)MS.hi=0;
+ paintHints();paintSeq();
+}
+function curHint(){
+ if(!MS||!HINTS||MS.gated)return [];
+ var q=seqOf();if(!q.length)return [];
+ var cur=q[Math.min(MS.hi,q.length-1)];
+ if(cur==="code"||cur==="newcode")return MS.hc>=6&&q[MS.hi+1]?["@any",q[MS.hi+1]]:["@any"];
+ return [cur==="**"?"*":cur];
+}
+function tokLabel(k){if(k==="*"||k==="**")return "✱";if(/^[0-9#]$/.test(k))return k;if(k.indexOf("app:")===0)return t(TOK.phone);return t(TOK[k]||k);}
+function paintSeq(){
+ var el=$("#seq");if(!el)return;var q=seqOf();
+ if(!q.length||!HINTS||MS.step>=MS.def.steps.length){el.innerHTML="";el.hidden=true;return;}
+ el.hidden=false;
+ var seen={},list=[];q.forEach(function(k,i){if(k.indexOf("app:")===0){if(seen.p)return;seen.p=1;}list.push([k,i]);});
+ el.innerHTML='<span class="seq-t">'+esc(t(L("Touchez","Tap","ورّك")))+'</span>'+list.map(function(x){var k=x[0],i=x[1],cls=i<MS.hi?"done":i===MS.hi?"now":"";
+   return '<span class="tk '+cls+(/^([0-9*#]|\*\*)$/.test(k)?" key":"")+'">'+esc(tokLabel(k))+'</span>';}).join('<i class="sep">›</i>');
+}
+function paintHints(){
+ var hs=curHint(),any=hs.indexOf("@any")>-1;
+ var pad=$("#lkPad");if(pad)pad.classList.toggle("any",any);
+ document.querySelectorAll(".lk-k").forEach(function(b){b.classList.toggle("hint",hs.indexOf(b.dataset.k)>-1);});
+ document.querySelectorAll(".kd").forEach(function(b){b.classList.toggle("on",hs.indexOf(b.dataset.kd)>-1||(any&&/\d/.test(b.dataset.kd)));});
+ document.querySelectorAll("[data-c]").forEach(function(b){b.classList.toggle("hintc",hs.indexOf(b.dataset.c)>-1);});
+ document.querySelectorAll("[data-ph]").forEach(function(b){b.classList.toggle("hintc",hs.indexOf(b.dataset.ph)>-1||(b.dataset.ph2&&hs.indexOf(b.dataset.ph2)>-1));});
+}
+/* ── enregistrer une empreinte, en images ── */
+function fpDraw(kind){
+ var sensor='<circle cx="60" cy="58" r="17" fill="#17121C" stroke="#CFC6B8" stroke-width="2"/><path d="M52 62a8 8 0 0 1 16 0M55.5 63.5a4.5 4.5 0 0 1 9 0M60 60v5" fill="none" stroke="#CFC6B8" stroke-width="1.4" stroke-linecap="round" opacity=".8"/>';
+ var finger=function(dx,dy,rot,lift){return '<g transform="translate('+dx+' '+dy+') rotate('+rot+' 60 40)"><path d="M48 -6h24v40a12 12 0 0 1-24 0z" fill="#E9C6A4" stroke="#B98F6C" stroke-width="1.5"/><path d="M52 20h16v13a8 8 0 0 1-16 0z" fill="#F6E3D2" opacity=".85"/><path d="M50 8h20" stroke="#B98F6C" stroke-width="1" opacity=".5"/></g>'+(lift?'<path d="M34 30l-7-5M32 40h-9M86 30l7-5M88 40h9" stroke="#6E6455" stroke-width="2" stroke-linecap="round"/>':'');};
+ var v={a:sensor+finger(0,14,0),b:sensor+finger(0,-8,0,1)+'<path d="M60 22v10M56 28l4 4 4-4" fill="none" stroke="#0F1B33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 60 27)"/>',
+  c:sensor+finger(-7,14,-18)+'<path d="M86 52a22 22 0 0 1-6 22" fill="none" stroke="#0F1B33" stroke-width="2" stroke-linecap="round"/><path d="M78 74l2.5.5.5-3" fill="none" stroke="#0F1B33" stroke-width="2" stroke-linecap="round"/>',
+  d:'<circle cx="60" cy="46" r="26" fill="#E3F1E7" stroke="#2E7A4C" stroke-width="2"/><path d="M48 46l8 8 16-17" fill="none" stroke="#2E7A4C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'}[kind];
+ return '<svg viewBox="0 0 120 84" aria-hidden="true">'+v+'</svg>';
+}
+function fpCard(){
+ var need=MODELS[route.model].fam==="x5"?5:3,n=FP?FP.n:0,done=FP&&FP.done;if(done)n=need;
+ var st=[["a",L("Posez le doigt à plat, bien au centre du capteur.","Lay the finger flat, right in the centre of the sensor.","حط الصبع مسطّح، فوسط القارئ.")],
+  ["b",L("Levez-le dès que la serrure fait bip.","Lift it as soon as the lock beeps.","هزّو غير يصوني القفل.")],
+  ["c",L("Reposez-le en changeant un peu l'angle : à gauche, à droite, le bout.","Put it back at a slightly different angle: left, right, the tip.","رجّعو وبدّل شوية الزاوية: ليسر، ليمن، الراس ديال الصبع.")],
+  ["d",L("La voix annonce un numéro : l'empreinte est enregistrée.","The voice announces a number: the fingerprint is saved.","الصوت كيقول نمرة: البصمة تسجّلات.")]];
+ return '<div class="fpc"><p class="eyebrow">'+esc(t(L("Enregistrer un doigt, en images","Saving a finger, in pictures","تسجيل الصبع، بالتصاور")))+'</p><div class="fpg">'+st.map(function(s,i){return '<figure><span>'+(i+1)+'</span>'+fpDraw(s[0])+'<figcaption>'+esc(t(s[1]))+'</figcaption></figure>';}).join("")+'</div>'+
+  '<div class="fpp" role="status"><div class="dots">'+Array.apply(null,{length:need}).map(function(_,i){return '<i class="'+(i<n?"on":"")+'"></i>';}).join("")+'</div><b>'+(done?esc(t(L("Empreinte enregistrée","Fingerprint saved","البصمة تسجّلات"))):esc(t(L("Passages du doigt","Finger touches","المرات ديال الصبع")))+' : '+n+' / '+need)+'</b></div>'+
+  '<p class="small">'+esc(t(L("Doigt propre et sec. Choisissez un doigt facile à présenter, le pouce ou l'index, et enregistrez-en un deuxième par sécurité.","Clean, dry finger. Pick one that is easy to present, thumb or index, and save a second one to be safe.","الصبع نقي وناشف. ختار صبع ساهل، الإبهام ولا السبابة، وسجّل واحد آخر للاحتياط.")))+'</p></div>';
+}function paintLock(){
+ if(!SIM||!$("#lock"))return;
+ var S=SIM.S,F=SIM.F,pw=SIM.powered(),lk=$("#lock");
+ var lit=pw&&(SIM.now()-S.awake<9000||S.ctx||S.buf);
+ var c=pw?(SIM.pairing()&&!S.ctx&&LEDC!=="green"&&LEDC!=="red"?"blue":(S.ctx&&LEDC==="idle"?"amber":LEDC)):"off";
+ lk.className="lock fam-"+F+(lk.classList.contains("tall")?" tall":" wide")+" led-"+c+(lit?" lit":"")+(pw?"":" dark-lock")+(S.door==="open"?" is-open":"");
+ var sc=$("#lkScreen");
+ if(sc){
+  if(!pw){sc.className="lk-screen off";sc.innerHTML="";}
+  else{sc.className="lk-screen";var d=new Date(),hh=String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");
+   var label=S.ctx?(S.ctx.k==="menu"?t(L("Menu","Menu","القائمة")):S.ctx.k==="admin"?t(L("Administrateur ?","Administrator?","المسؤول؟")):S.ctx.k==="factory"?t(L("Menu usine","Factory menu","قائمة المعمل")):S.ctx.k==="enrol"?t(L("Enregistrement","Enrolment","التسجيل")):"…"):(lit?t(L("Bonjour","Hello","مرحبا")):"");
+   sc.innerHTML='<b>'+hh+'</b><span>'+esc(label)+'</span><span style="letter-spacing:.3em">'+(S.buf?S.buf.replace(/./g,"*"):"")+'</span>';}
+ }
+ var usb=document.querySelector(".hs-usb");if(usb)usb.classList.toggle("on",!!S.usb);
+ var dr=$("#door");if(dr){dr.classList.toggle("open",S.door==="open");$("#doorTxt").textContent=t(S.door==="open"?L("Porte ouverte","Door open","الباب محلول"):L("Porte verrouillée","Door locked","الباب مسدود"));}
+ var ty=$("#typed");if(ty)ty.textContent=S.buf?t(L("Saisie : ","Typed: ","مكتوب: "))+S.buf.replace(/./g,"•"):"";
+ var sk=document.querySelector('[data-c="skip"]');if(sk)sk.hidden=!(SIM.blocked()||(APP&&APP.screen==="wait"));
+ paintChips();paintHints();
+}
+function paintChips(){
+ var el=$("#chips");if(!el||!SIM)return;var S=SIM.S,F=SIM.F,h="";
+ var bl=S.battery;
+ h+='<span class="chip '+(bl==="ok"?"ok":bl==="low"?"warn":"err")+'">'+esc(t(F==="vc"?L("Batterie","Battery","البطارية"):L("Piles","Batteries","البطاريات")))+' : '+esc(t(bl==="ok"?L("bonnes","good","مزيانين"):bl==="low"?L("faibles","low","ضعاف"):bl==="out"?L("retirée","removed","خارجة"):L("vides","flat","خاويين")))+'</span>';
+ if(S.usb)h+='<span class="chip ok">USB 5 V</span>';
+ h+='<span class="chip">'+esc(t(L("Voix","Voice","الصوت")))+' : '+esc(t(LANGNAME[S.lang]))+'</span>';
+ if(S.paired)h+='<span class="chip blue">Wi-Fi · Tuya</span>';
+ if(SIM.pairing())h+='<span class="chip blue">'+esc(t(L("Mode appairage","Pairing mode","وضع الربط")))+'</span>';
+ if(S.nopen)h+='<span class="chip warn">'+esc(t(L("Toujours ouvert","Normally open","الحلان الدايم")))+'</span>';
+ if(SIM.blocked())h+='<span class="chip err">'+esc(t(L("Bloqué","Locked","مسدود")))+' '+Math.ceil((S.lockUntil-SIM.now())/1000)+' s</span>';
+ if(SIM.isFactory())h+='<span class="chip err">'+esc(t(L("Réglages d'usine","Factory settings","إعدادات المعمل")))+'</span>';
+ el.innerHTML=h;
+}
+function paintVoice(){
+ var el=$("#voice");if(!el)return;
+ el.innerHTML=VOICE.map(function(v,i){var lg=LANGNAME[v.lang]||LANGNAME.fr;
+  return '<div class="vb '+v.tone+(i?" old":"")+'"><span class="vt">'+I.voice+esc(t(L("La serrure dit","The lock says","القفل كيقول")))+' · '+esc(v.muted?t(L("voix coupée, bips seulement","voice off, beeps only","الصوت طافي، غير البيب")):t(L("en ","in ","ب"))+t(lg))+'</span>'+esc(t(v.p))+'</div>';}).join("")||
+  '<div class="vb old"><span class="vt">'+I.voice+esc(t(L("La serrure dit","The lock says","القفل كيقول")))+'</span>…</div>';
+}
+function paintSide(){
+ var el=$("#side");if(!el||!MS)return;var def=MS.def,S=SIM.S,h="";
+ if(QUIZ)h+=quizHTML();
+ if(def.phone)h+='<div class="card"><p class="eyebrow">'+esc(t(L("Votre téléphone","Your phone","التيليفون ديالك")))+'</p>'+phoneHTML()+'</div>';
+ var notes=(def.notes||[]).filter(Boolean);
+ if(def.steps.some(function(s){return (s.hint||[]).indexOf("code")>-1;}))notes=[{k:"tip",txt:adminInfo(MODELS[route.model].fam)}].concat(notes);
+ if(notes.length)h+='<div class="notes">'+notes.map(function(n){return '<p class="note '+n.k+'">'+(n.k==="warn"?I.alert:I.tip)+'<span>'+(n.k==="conf"?'<b>'+esc(t(CONF))+' · </b>':'')+esc(t(n.txt))+'</span></p>';}).join("")+'</div>';
+ var keep=document.activeElement&&document.activeElement.id==="phName"?document.activeElement.value:null;
+ el.innerHTML=h;
+ if(keep!==null){var pi=$("#phName");if(pi){pi.value=keep;pi.focus();}}
+ paintHints();
+}
+
+/* ── téléphone ── */
+function newApp(preset){
+ var a={installed:false,account:false,screen:"store",path:0,picked:[],net:"",blink:false,err:"",bad:"",waitUntil:0,name:"",renamed:false};
+ if(preset){a.installed=true;a.account=true;a.screen="home";a.name=t(L("Porte d'entrée","Front door","الباب الكبير"));a.renamed=true;}
+ return a;
+}
+function phoneHTML(){
+ var A=APP,S=SIM.S,F=SIM.F,path=F==="vc"?APATH.vc:APATH.x5,b="",title="Tuya Smart",help="";
+ if(A.screen==="store"){title=t(L("Boutique d'applications","App store","متجر التطبيقات"));
+  help=t(L("Cherchez « Tuya Smart » dans l'App Store ou Google Play.","Search for “Tuya Smart” in the App Store or Google Play.","قلّب على «Tuya Smart» فـ App Store ولا Google Play."));
+  b='<div class="ph-card"><div style="display:flex;gap:10px;align-items:center"><i style="width:44px;height:44px;border-radius:12px;background:#FF5A28;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700">T</i><div><b>Tuya Smart</b><div class="ph-crumb">Smart Life · Home</div></div></div><button type="button" class="ph-btn" data-ph="app:install">'+esc(A.installed?"Open":"Get")+'</button></div>';}
+ else if(A.screen==="login"){help=t(L("Créez votre compte avec votre numéro de mobile ou votre e-mail.","Create your account with your mobile number or e-mail.","صايب الكونط بالنمرة ديال التيليفون ولا الإيميل."));
+  b='<div class="ph-card"><b style="font-size:20px">Tuya Smart</b><button type="button" class="ph-btn" data-ph="app:register">Register</button><button type="button" class="ph-btn alt" disabled>Log In</button></div>';}
+ else if(A.screen==="home"){title="My Home";
+  if(S.paired){help=t(L("Votre serrure apparaît ici. Touchez-la pour l'ouvrir.","Your lock shows here. Tap it to open it.","القفل ديالك كيبان هنا. ورّك عليه باش تحلّو."));
+   b='<button type="button" class="ph-dev" data-ph="app:dev"><i>'+I.key+'</i><span><b>'+esc(A.name||MODELS[route.model].dev)+'</b><div class="ph-crumb">Online</div></span></button>';}
+  else{help=t(L("Aucun appareil pour l'instant.","No devices yet.","حتى جهاز مازال."));
+   b='<div class="ph-card" style="text-align:center"><span class="ph-crumb">No devices</span><button type="button" class="ph-btn" data-ph="app:path" data-ph2="app:add">'+esc(path[0][0])+'</button></div>';}}
+ else if(A.screen==="add"){title=t(L("Ajouter un appareil","Add a device","زيد جهاز"));var lvl=path[A.path];
+  help=t(L("Touchez le bon menu.","Tap the right menu.","ورّك على القائمة الصحيحة."));
+  b='<div class="ph-crumb">'+esc(A.picked.join(" › ")||"—")+'</div>'+lvl[1].map(function(o){return '<button type="button" class="ph-opt'+(A.bad===o?" bad":"")+'" data-ph="app:path" data-opt="'+esc(o)+'"'+(o===lvl[0]?' data-ph2="app:path"':'')+'><span>'+esc(o)+'</span><span>›</span></button>';}).join("");}
+ else if(A.screen==="wifi"){title="Wi-Fi";help=t(L("Choisissez le réseau 2,4 GHz : la serrure ne voit pas le 5 GHz.","Choose the 2.4 GHz network: the lock can't see 5 GHz.","ختار الريزو ديال 2.4 GHz: القفل ما كيشوفش 5 GHz."));
+  b='<label class="ph-net"><input type="radio" name="net" value="home24"'+(A.net==="home24"?" checked":"")+'> Maison · 2.4 GHz</label><label class="ph-net"><input type="radio" name="net" value="home5"'+(A.net==="home5"?" checked":"")+'> Maison-5G · 5 GHz</label>'+
+   '<input class="ph-in" type="password" value="contessa24" readonly aria-label="Password">'+
+   '<label class="ph-check"><input type="checkbox" id="phBlink"'+(A.blink?" checked":"")+'> <span>'+esc(F==="vc"?"Confirm the indicator is blinking rapidly":"The lock's light is blinking")+'</span></label>'+
+   (A.err?'<div class="ph-err">'+esc(A.err)+'</div>':'')+'<button type="button" class="ph-btn" data-ph="app:wifi">Next</button>';}
+ else if(A.screen==="wait"){title=t(L("Connexion…","Connecting…","كيتربط…"));var left=Math.max(0,Math.ceil((A.waitUntil-SIM.now())/1000));
+  help=t(L("Gardez le téléphone près de la serrure.","Keep the phone near the lock.","خلّي التيليفون حدا القفل."));
+  b='<div class="ph-card"><div class="ph-time" id="phTime">'+Math.floor(left/60)+':'+String(left%60).padStart(2,"0")+'</div><div class="ph-prog"><i id="phProg" style="width:'+Math.round((1-left/120)*100)+'%"></i></div><button type="button" class="ph-btn alt" data-ph="skip">'+esc(t(L("Avancer le temps","Skip ahead","قدّم الوقت")))+'</button></div>';}
+ else if(A.screen==="rename"){title=t(L("Appareil ajouté","Device added","الجهاز تزاد"));help=t(L("Donnez le nom de la porte.","Give it the door's name.","عطيه السمية ديال الباب."));
+  b='<div class="ph-ok">'+esc(t(L("La serrure apparaît sous son propre nom, par exemple ","The lock shows up under its own name, for example ","القفل كيبان بالسمية ديالو، بحال "))+MODELS[route.model].dev)+'.</div><input class="ph-in" id="phName" value="'+esc(A.name||MODELS[route.model].dev)+'" aria-label="Name"><button type="button" class="ph-btn alt" data-ph="app:suggest">'+esc(t(L("Porte d'entrée","Front door","الباب الكبير")))+'</button><button type="button" class="ph-btn" data-ph="app:rename">Done</button>';}
+ else if(A.screen==="device"){title=A.name||MODELS[route.model].dev;help=t(L("Gérez votre serrure depuis le téléphone.","Manage your lock from the phone.","سيّر القفل ديالك من التيليفون."));
+  b='<button type="button" class="ph-opt" data-ph="app:users"><span>Users</span><span>›</span></button><button type="button" class="ph-opt" data-ph="app:records"><span>Records</span><span>›</span></button><button type="button" class="ph-opt" data-ph="app:home"><span>‹ My Home</span><span></span></button>';}
+ else if(A.screen==="users"){title="Users";help=t(L("Chaque personne avec son numéro.","Each person with their number.","كل واحد بالنمرة ديالو."));
+  b=S.users.map(function(u){return '<div class="ph-user"><span><b>'+u.num+'</b> · '+esc(actorName(u.who||u.val))+' · '+esc(u.role==="admin"?"Admin":"Member")+'</span><button type="button" data-ph="app:del'+u.num+'" data-num="'+u.num+'">Delete</button></div>';}).join("")+'<button type="button" class="ph-opt" data-ph="app:dev"><span>‹ '+esc(A.name||"Lock")+'</span><span></span></button>';}
+ else if(A.screen==="records"){title="Records";help=t(L("Qui a ouvert, quand et comment.","Who opened, when and how.","شكون حل، فوقاش، وكيفاش."));
+  b=(S.records.length?S.records.slice(0,8).map(function(r){var d=new Date(r.at);return '<div class="ph-user"><span><b>'+esc(r.num)+'</b> · '+esc(r.how)+'</span><span class="ph-crumb">'+String(d.getHours()).padStart(2,"0")+':'+String(d.getMinutes()).padStart(2,"0")+'</span></div>';}).join(""):'<span class="ph-crumb">—</span>')+'<button type="button" class="ph-opt" data-ph="app:dev"><span>‹ '+esc(A.name||"Lock")+'</span><span></span></button>';}
+ if(S.pendingRemote)b='<div class="ph-notif"><b>'+esc(t(L("Demande d'ouverture","Unlock request","طلب الحلان")))+'</b><span>'+esc(A.name||MODELS[route.model].dev)+'</span><div style="display:flex;gap:8px"><button type="button" class="ph-btn ok" data-ph="app:accept">'+esc(t(L("Accepter","Approve","وافق")))+'</button><button type="button" class="ph-btn alt" data-ph="app:refuse">'+esc(t(L("Refuser","Refuse","رفض")))+'</button></div></div>'+b;
+ var tm=new Date();
+ return '<div class="phone"><div class="ph"><div class="ph-bar"><span>'+String(tm.getHours()).padStart(2,"0")+':'+String(tm.getMinutes()).padStart(2,"0")+'</span><span>Wi-Fi ▲ ▮▮▮</span></div><div class="ph-h">'+esc(title)+'</div><div class="ph-b">'+(help?'<div class="ph-help">'+esc(help)+'</div>':'')+b+'</div></div></div>';
+}
+function appEmit(e,d){onEvent(e,d||{});paintSide();paintLock();paintSeq();}
+function appTick(){
+ if(!APP||APP.screen!=="wait")return;
+ var left=Math.max(0,Math.ceil((APP.waitUntil-SIM.now())/1000));
+ var tEl=$("#phTime"),pEl=$("#phProg");if(tEl)tEl.textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(pEl)pEl.style.width=Math.round((1-left/120)*100)+"%";
+ if(left<=0){APP.screen="rename";SIM.set({paired:true,pairUntil:0});beep("ok");appEmit("app:paired");}
+}
+function phoneClick(btn){
+ var a=btn.dataset.ph,A=APP,S=SIM.S,path=SIM.F==="vc"?APATH.vc:APATH.x5;
+ if(a==="app:install"){if(!A.installed){A.installed=true;A.screen="login";appEmit("app:installed");}else{A.screen="login";paintSide();}return;}
+ if(a==="app:register"){A.account=true;A.screen="home";appEmit("app:account");return;}
+ if(a==="app:path"&&A.screen==="home"){A.screen="add";A.path=0;A.picked=[];A.bad="";paintSide();return;}
+ if(a==="app:path"&&A.screen==="add"){var o=btn.dataset.opt,lvl=path[A.path];
+  if(o!==lvl[0]){A.bad=o;beep("err");paintSide();return;}
+  A.bad="";A.picked.push(o);A.path++;beep("key");
+  if(A.path===1&&path[0][0]===o&&false){}
+  if(A.path>=path.length){A.screen="wifi";A.err="";appEmit("app:path");}else paintSide();
+  return;}
+ if(a==="app:wifi"){var net=(document.querySelector('input[name="net"]:checked')||{}).value||"",bl=$("#phBlink");A.net=net;A.blink=!!(bl&&bl.checked);
+  if(!net){A.err=t(L("Choisissez un réseau.","Choose a network.","ختار شي ريزو."));paintSide();return;}
+  if(net==="home5"){A.err=t(L("Échec : la serrure ne fonctionne qu'en 2,4 GHz. Choisissez « Maison · 2.4 GHz ».","Failed: the lock only works on 2.4 GHz. Choose “Maison · 2.4 GHz”.","ما نجحش: القفل كيخدم غير بـ 2.4 GHz. ختار «Maison · 2.4 GHz»."));beep("err");paintSide();return;}
+  if(!A.blink){A.err=t(L("Confirmez d'abord que le voyant de la serrure clignote.","First confirm the lock's light is blinking.","أكّد قبل بلي الضو ديال القفل كيطفي ويشعل."));beep("err");paintSide();return;}
+  if(!SIM.pairing()){A.err=t(L("Appareil introuvable : la serrure n'est pas (ou plus) en mode appairage. Remettez-la en mode appairage, puis touchez Next.","Device not found: the lock is not (or no longer) in pairing mode. Put it back in pairing mode, then tap Next.","الجهاز ما تلقاش: القفل ماشي (ولا ما بقاش) فوضع الربط. رجّعو لوضع الربط ومن بعد ورّك Next."));beep("err");paintSide();return;}
+  A.err="";A.screen="wait";A.waitUntil=SIM.now()+120000;appEmit("app:wifi");return;}
+ if(a==="skip"){SIM.advance(40);appTick();paintSide();paintLock();return;}
+ if(a==="app:suggest"){var pi=$("#phName");if(pi)pi.value=t(L("Porte d'entrée","Front door","الباب الكبير"));return;}
+ if(a==="app:rename"){var nm=($("#phName")||{}).value||"";A.name=nm.trim().slice(0,30)||MODELS[route.model].dev;A.renamed=true;A.screen="device";beep("ok");appEmit("app:renamed");return;}
+ if(a==="app:dev"){A.screen="device";appEmit("app:device");return;}
+ if(a==="app:home"){A.screen="home";paintSide();return;}
+ if(a==="app:users"){A.screen="users";appEmit("app:users");return;}
+ if(a==="app:records"){A.screen="records";paintSide();return;}
+ if(a==="app:accept"||a==="app:refuse"){SIM.remoteAccept(a==="app:accept");paintSide();return;}
+ if(a.indexOf("app:del")===0){var num=btn.dataset.num;if(!SIM.appDelete(num)){beep("err");}else beep("ok");paintSide();return;}
+}
+
+/* ── quiz ── */
+function quizHTML(){
+ var Qs=MS.def.quiz,qi=QUIZ.i;
+ if(qi>=Qs.length)return '<div class="card"><p class="eyebrow">Quiz</p><p class="qexp good">'+esc(t(L("Trois bonnes réponses. Essayez maintenant la clé sur la serrure.","Three right answers. Now try the key on the lock.","تلاتة دالأجوبة صحاح. دابا جرّب الساروت فالقفل.")))+'</p></div>';
+ var q=Qs[qi];
+ return '<div class="card"><p class="eyebrow">Quiz · '+(qi+1)+'/'+Qs.length+'</p><h3 style="margin-bottom:12px">'+esc(t(q.q))+'</h3><div class="quiz">'+q.o.map(function(o,i){var cls=QUIZ.ans===i?(o[1]?" good":" bad"):"";return '<button type="button" class="qopt'+cls+'" data-q="'+i+'">'+esc(t(o[0]))+'</button>';}).join("")+
+  (QUIZ.ans!=null?'<p class="qexp '+(q.o[QUIZ.ans][1]?"good":"bad")+'">'+esc(t(q.o[QUIZ.ans][2]))+'</p>'+(q.o[QUIZ.ans][1]?'<button type="button" class="btn dark sm" data-act="qnext">'+esc(t(L("Question suivante","Next question","السؤال الجاي")))+' '+I.arrow+'</button>':''):'')+'</div></div>';
+}
+
+/* ── fin de mission ── */
+function complete(){
+ if(MS.done||MS.def.id==="libre")return;MS.done=true;
+ var d=doneOf(route.model);d[MS.def.id]=true;saveProg();
+ var ms=missions(route.model),idx=ms.map(function(x){return x.id;}).indexOf(MS.def.id),next=ms.slice(idx+1).concat(ms.slice(0,idx)).filter(function(x){return !d[x.id];})[0];
+ var all=ms.every(function(x){return d[x.id];});
+ setTimeout(function(){
+  $("#modal").innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mdT"><div class="box">'+medal()+'<h2 id="mdT">'+esc(t(all?L("Maître de votre serrure !","Master of your lock!","معلّم فالقفل ديالك!"):L("Mission réussie","Mission complete","نجحتي فالمهمة")))+'</h2>'+
+   '<p class="small">'+esc(t(all?L("Vous avez réussi toutes les missions. Gardez ce guide : il reste disponible à tout moment.","You completed every mission. Keep this guide: it's always here.","كمّلتي كاع المهام. خلّي هاد الدليل: ديما موجود."):MS.def.title))+'</p>'+
+   '<div class="acts">'+(next?'<button type="button" class="btn dark" data-go="play" data-mission="'+next.id+'">'+esc(t(L("Mission suivante","Next mission","المهمة الجاية")))+' '+I.arrow+'</button>':'')+'<button type="button" class="btn ghost" data-go="hub">'+esc(t(L("Retour au guide","Back to the guide","رجع للدليل")))+'</button></div></div></div>';
+  var b=document.querySelector("#modal .btn");if(b)b.focus();
+ },1200);
+}
+
+
+/* ═════════ retrouver ma serrure avec mon nom ═════════
+   Le site ne reçoit que la liste des modèles achetés à ce nom : ni téléphone, ni adresse, ni montant. */
+var SBU="https://ziczsslkzkudxaueqizn.supabase.co",SBK="__SUPABASE_ANON_KEY__";
+var ME=null,MEST={busy:false,msg:"",err:false,q:""};
+try{ME=JSON.parse(localStorage.getItem("ct-guide-moi")||"null");}catch(e){ME=null;}
+if(ME&&(!ME.models||!ME.models.length||ME.models.some(function(k){return !MODELS[k];})))ME=null;
+function modelFromItem(id,nom){
+ var s=(" "+id+" "+nom+" ").toLowerCase().replace(/[^a-z0-9]+/g," ");
+ if(/ ai ?\d/.test(s))return null;
+ var R=[[/ m1 ?pro ?fc|m1profc/,"m1profc"],[/ m1 ?pro |m1pro| m1 /,"m1pro"],[/x5 ?cam /,"x5cam"],[/x5 ?plus/,"x5plus"],[/x5 ?mini/,"x5mini"],[/ x5 /,"x5"],[/ x1 /,"x1"],
+  [/d5 ?(prime|link)/,"d5prime"],[/d5 ?slim/,"d5slim"],[/ urus /,"urus"],[/ k10 /,"k10"],[/ i50 /,"i50"],[/ i40 /,"i40"],[/ i30 /,"i30"],[/ a30 /,"a30"]];
+ for(var i=0;i<R.length;i++)if(R[i][0].test(s))return R[i][1];
+ return null;
+}
+function paintMe(){
+ var el=$("#meBox");if(!el)return;var h;
+ if(ME){var many=ME.models.length>1;
+  h='<p class="eyebrow">'+esc(t(L("Bonjour","Hello","مرحبا")))+' '+esc(ME.nom)+'</p><h2>'+esc(t(many?L("Vos serrures","Your locks","الأقفال ديالك"):L("Votre serrure","Your lock","القفل ديالك")))+'</h2>'+
+   '<p>'+esc(t(many?L("Plusieurs serrures correspondent à ce nom : touchez la vôtre.","Several locks match this name: tap yours.","بزاف دالأقفال عندهم هاد السمية: ورّك على ديالك."):L("C'est la même que sur votre porte. Touchez-la pour ouvrir son guide.","It is the same one as on your door. Tap it to open its guide.","هو نفسو اللي فالباب ديالك. ورّك عليه باش تحل الدليل ديالو.")))+'</p>'+
+   '<div class="res">'+ME.models.map(function(k){var m=MODELS[k];return '<button type="button" class="model big" data-go="hub" data-model="'+k+'">'+photo(k)+'<b>'+esc(m.name)+'</b><small>'+esc(t(m.sub))+'</small><span class="go">'+esc(t(L("Ouvrir mon guide","Open my guide","حل الدليل ديالي")))+' →</span></button>';}).join("")+'</div>'+
+   '<p class="msg"><button type="button" class="linkbtn" data-me="forget">'+esc(t(L("Ce n'est pas moi : chercher un autre nom","Not me: search another name","ماشي أنا: قلّب على سمية أخرى")))+'</button></p>';}
+ else{
+  h='<h2>'+esc(t(L("Retrouvez votre serrure","Find your lock","لقى القفل ديالك")))+'</h2><p>'+esc(t(L("Écrivez le nom donné lors de votre achat : nous affichons votre serrure et son guide.","Type the name you gave when you bought it: we show your lock and its guide.","كتب السمية اللي عطيتي نهار شريتي: غادي نورّيوك القفل ديالك والدليل ديالو.")))+'</p>'+
+   '<form id="meForm" novalidate><input id="meNom" type="text" autocomplete="name" maxlength="60" value="'+esc(MEST.q||"")+'" placeholder="'+esc(t(L("Votre nom","Your name","السمية ديالك")))+'" aria-label="'+esc(t(L("Votre nom","Your name","السمية ديالك")))+'"><button type="submit" class="btn dark"'+(MEST.busy?' disabled':'')+'>'+esc(t(L("Trouver ma serrure","Find my lock","لقى القفل ديالي")))+'</button></form>'+
+   (MEST.msg?'<p class="msg'+(MEST.err?' err':'')+'" role="status">'+esc(MEST.msg)+'</p>':'');}
+ el.innerHTML=h;
+}
+function findMe(nom){
+ nom=String(nom||"").trim().replace(/\s+/g," ");
+ if(nom.length<3){MEST={busy:false,msg:t(L("Écrivez au moins 3 lettres.","Type at least 3 letters.","كتب على الأقل 3 حروف.")),err:true,q:nom};paintMe();return;}
+ if(MEST.busy)return;
+ MEST={busy:true,msg:t(L("Recherche…","Searching…","كنقلّبو…")),err:false,q:nom};paintMe();
+ fetch(SBU+"/rest/v1/rpc/guide_serrures",{method:"POST",headers:{apikey:SBK,Authorization:"Bearer "+SBK,"Content-Type":"application/json"},body:JSON.stringify({p_nom:nom})})
+ .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+ .then(function(j){
+  if(j&&j.erreur){MEST={busy:false,msg:t(L("Trop de recherches en ce moment. Réessayez dans une minute.","Too many searches right now. Try again in a minute.","بزاف دالبحث دابا. عاود من بعد دقيقة.")),err:true,q:nom};paintMe();return;}
+  var seen={},ms=[],all=(j&&j.modeles)||[];
+  all.forEach(function(x){var k=modelFromItem(x.id||"",x.nom||"");if(k&&MODELS[k]&&!seen[k]){seen[k]=1;ms.push(k);}});
+  if(!ms.length){
+   MEST={busy:false,q:nom,err:!all.length,msg:t(all.length?L("Nous avons bien un achat à ce nom, mais ce modèle n'a pas encore son guide interactif. Écrivez-nous sur WhatsApp : nous vous envoyons sa notice.","We do have a purchase under this name, but that model has no interactive guide yet. Message us on WhatsApp and we will send its manual.","عندنا شرية بهاد السمية، ولكن هاد الموديل مازال ما عندوش دليل تفاعلي. كتب لينا فالواتساب وغادي نصيفطو ليك الدليل ديالو.")
+    :L("Aucun achat trouvé à ce nom. Essayez le nom donné au moment de l'achat (ou seulement le prénom), ou choisissez votre modèle ci-dessous.","No purchase found under this name. Try the name given at purchase (or just the first name), or choose your model below.","ما لقينا حتى شرية بهاد السمية. جرّب السمية اللي عطيتي نهار الشرية (ولا غير السمية الأولى)، ولا ختار الموديل ديالك لتحت."))};
+   paintMe();return;}
+  ME={nom:nom.slice(0,40),models:ms.slice(0,6)};try{localStorage.setItem("ct-guide-moi",JSON.stringify(ME));}catch(e){}
+  MEST={busy:false,msg:"",err:false,q:""};paintMe();
+ })
+ .catch(function(){MEST={busy:false,q:nom,err:true,msg:t(L("Recherche impossible pour le moment. Choisissez votre modèle ci-dessous.","Search is unavailable right now. Choose your model below.","البحث ما خدامش دابا. ختار الموديل ديالك لتحت."))};paintMe();});
+}
+document.addEventListener("submit",function(e){if(e.target&&e.target.id==="meForm"){e.preventDefault();findMe(($("#meNom")||{}).value);}});
+document.addEventListener("click",function(e){var f=e.target.closest('[data-me="forget"]');if(!f)return;ME=null;try{localStorage.removeItem("ct-guide-moi");}catch(x){}MEST={busy:false,msg:"",err:false,q:""};paintMe();var i=$("#meNom");if(i)i.focus();});
+/* touches et zones de la serrure dessinée : Entrée et Espace comme un doigt */
+
+
+/* ═════════ événements ═════════ */
+function closeModal(){$("#modal").innerHTML="";}
+function go(view,model,mission){
+ closeModal();route.view=view;if(model)route.model=model;route.mission=mission||null;
+ var h=view==="pick"?"":"#"+route.model+(view==="play"?"/"+route.mission:"");
+ try{history.replaceState(null,"",location.pathname+location.search+h);}catch(e){}
+ render();
+}
+document.addEventListener("click",function(e){
+ var lb=e.target.closest("[data-lang]");if(lb){setLang(lb.dataset.lang);return;}
+ if(e.target.closest("#sound")){SOUND=!SOUND;try{localStorage.setItem("ct-guide-son",SOUND?"1":"0");}catch(x){}render();return;}
+ var g=e.target.closest("[data-go]");if(g){go(g.dataset.go,g.dataset.model||route.model,g.dataset.mission);return;}
+ var ac=e.target.closest("[data-act]");
+ if(ac){var a=ac.dataset.act;
+  if(a==="restart"){closeModal();renderPlay();return;}
+  if(a==="factory"){SIM.set({users:[],seq:1,lang:"zh",nopen:false,paired:false});VOICE=[];paintSide();paintLock();paintVoice();return;}
+  if(a==="allsteps"){ALLSTEPS=!ALLSTEPS;paintSteps();return;}
+  if(a==="resetprog"){PROG[route.model]={};saveProg();render();return;}
+  if(a==="qnext"){QUIZ.i++;QUIZ.ans=null;if(QUIZ.i>=MS.def.quiz.length)onEvent("quiz:done",{});paintSide();return;}
+ }
+ if(!SIM||route.view!=="play")return;
+ var qb=e.target.closest("[data-q]");if(qb&&QUIZ&&QUIZ.ans==null||qb&&QUIZ&&!MS.def.quiz[QUIZ.i].o[QUIZ.ans][1]){var i=+qb.dataset.q;QUIZ.ans=i;beep(MS.def.quiz[QUIZ.i].o[i][1]?"ok":"err");paintSide();return;}
+ var ph=e.target.closest("[data-ph]");if(ph){var sp=MS.step,tp=ph.dataset.ph;phoneClick(ph);seqFeed(tp,sp);return;}
+ var at=e.target.closest("[data-actor]");if(at){ACTOR=at.dataset.actor;document.querySelectorAll("[data-actor]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.actor===ACTOR);b.setAttribute("aria-checked",b.dataset.actor===ACTOR);});return;}
+ if(MS&&MS.gated)return;
+ var k=e.target.closest("[data-k]");if(k){k.classList.add("press");setTimeout(function(){k.classList.remove("press");},120);var s0=MS.step;SIM.key(k.dataset.k);seqFeed(k.dataset.k,s0);return;}
+ var c=e.target.closest("[data-c]");
+ if(c){var cc=c.dataset.c,s0=MS.step;seqSync();
+  if(cc==="finger"||cc==="card"||cc==="face"){c.classList.add("tap");setTimeout(function(){c.classList.remove("tap");},500);SIM.cred(cc,ACTOR);seqFeed(cc,s0);return;}
+  if(cc==="screen"){SIM.wake();seqFeed(cc,s0);return;}
+  if(cc==="key"){SIM.mech();seqFeed(cc,s0);return;}
+  if(cc==="bell"){c.classList.add("ring");setTimeout(function(){c.classList.remove("ring");},1200);SIM.bell();seqFeed(cc,s0);return;}
+  if(cc==="usb"){SIM.usb();seqFeed(cc,s0);return;}
+  if(cc==="skip"){if(SIM.blocked())SIM.advance(Math.ceil((SIM.S.lockUntil-SIM.now())/1000)+1);else SIM.advance(40);appTick();paintSide();paintLock();seqFeed(cc,s0);return;}
+  if(cc==="battout"){SIM.batt("out");seqFeed(cc,s0);return;}
+  if(cc==="charge"){SIM.batt("charge");seqFeed(cc,s0);return;}
+  if(cc==="battin"){SIM.batt("in");seqFeed(cc,s0);return;}
+  if(cc==="replace"){SIM.batt("replace");seqFeed(cc,s0);return;}
+  if(cc==="reset"){if(!c.dataset.done){FLASH=t(L("Maintenez le bouton appuyé "+c.dataset.hold+" secondes.","Hold the button for "+c.dataset.hold+" seconds.","شد البوطونة "+c.dataset.hold+" ثواني."));paintSteps();}c.dataset.done="";seqFeed(cc,s0);return;}
+ }
+});
+var HOLD=null;
+document.addEventListener("pointerdown",function(e){var c=e.target.closest('[data-c="reset"]');if(!c||!SIM||(MS&&MS.gated))return;
+ var need=+c.dataset.hold*1000,t0=Date.now(),bar=c.querySelector("i");
+ HOLD={c:c,iv:setInterval(function(){var p=Math.min(1,(Date.now()-t0)/need);if(bar)bar.style.setProperty("--p",Math.round(p*100)+"%");if(p>=1){clearInterval(HOLD.iv);c.dataset.done="1";if(bar)bar.style.setProperty("--p","0%");HOLD=null;SIM.holdReset();}},100)};});
+function endHold(){if(HOLD){clearInterval(HOLD.iv);var bar=HOLD.c.querySelector("i");if(bar)bar.style.setProperty("--p","0%");HOLD=null;}}
+document.addEventListener("pointerup",endHold);document.addEventListener("pointercancel",endHold);document.addEventListener("pointerleave",endHold);
+document.addEventListener("change",function(e){
+ if(e.target.id==="hintsOk"){HINTS=e.target.checked;try{localStorage.setItem("ct-guide-aide",HINTS?"1":"0");}catch(x){}paintHints();return;}
+ if(e.target.id==="gateOk"&&e.target.checked){MS.gated=false;paintCtl();paintSteps();return;}
+ if(e.target.id==="tmo"&&SIM){SIM.S.timeoutOn=e.target.checked;SIM.S.lastAct=SIM.now();return;}
+ if(e.target.name==="net"&&APP){APP.net=e.target.value;APP.err="";return;}
+ if(e.target.id==="phBlink"&&APP){APP.blink=e.target.checked;return;}
+});
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"&&$("#modal").innerHTML){closeModal();return;}
+ if(route.view!=="play"||!SIM||(MS&&MS.gated))return;
+ var tg=e.target;if(tg&&/^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName))return;
+ if(/^[0-9*#]$/.test(e.key)){e.preventDefault();var b=document.querySelector('.lk-k[data-k="'+e.key+'"]');if(b){b.classList.add("press");setTimeout(function(){b.classList.remove("press");},120);}var s1=MS.step;SIM.key(e.key);seqFeed(e.key,s1);}
+ if(e.key==="Enter"&&tg&&tg.id==="lkScreen"){SIM.wake();}
+});
+function fromHash(){
+ var h=(location.hash||"").replace(/^#/,"").split("/");
+ if(h[0]&&MODELS[h[0]]){route.model=h[0];route.view="hub";
+  var ids=missions(h[0]).map(function(x){return x.id;}).concat(["libre"]);
+  if(h[1]&&ids.indexOf(h[1])>-1){route.view="play";route.mission=h[1];}}
+ else{route.view="pick";}
+}
+window.addEventListener("hashchange",function(){fromHash();closeModal();render();});
+fromHash();render();
+window.ContessaGuide={sim:function(){return SIM;},mission:function(){return MS;},app:function(){return APP;},route:function(){return route;}};
+})();
+</script>
+<script src="js/visite.js?v=20261218" defer></script>
+</body>
+</html>
