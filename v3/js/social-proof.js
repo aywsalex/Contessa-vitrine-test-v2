@@ -7,7 +7,7 @@
 window.CONTESSA_REVIEWS = {
   rating: '5,0',        // FR / AR (virgule)
   ratingEn: '5.0',      // EN (point)
-  count: 60,            // relevé le 08/12/2026 sur la fiche Google
+  count: 65,            // relevé le 22/12/2026 sur la fiche Google
   url: 'https://maps.google.com/?cid=13072115068624479604',
   items: [
     { n: 'Mehdi BOUISSEF', i: 'MB', age: 'il y a une semaine', t: 'Très bonne expérience ! Équipe d’installation avec un matériel adapté et une finition de découpe de la porte irréprochable et une équipe technique professionnelle qui teste le matériel avant et après installation. Le tout avec un prix défiant toute concurrence. Je recommande vivement de travailler avec Contessa.' },

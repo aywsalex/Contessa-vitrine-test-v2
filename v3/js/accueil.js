@@ -81,208 +81,27 @@ document.getElementById('welcomeOverlay')?.addEventListener('click', e => {
   }
 })();
 
-const quizQuestions = [
-  {
-    title: 'Pour quel type de bien ?',
-    options: [
-      { label: 'Villa ou maison familiale', scores: { i:3, k:2 }, property: 'villa' },
-      { label: 'Appartement', scores: { x:2, d:2 }, property: 'appartement' },
-      { label: 'Airbnb / location courte', scores: { m1:3, d:2, lockbox:2 }, property: 'airbnb' },
-      { label: 'Bureau ou espace pro', scores: { m1:2, i:2, tags:1 }, property: 'bureau' }
-    ]
-  },
-  {
-    title: 'Combien de portes à équiper ?',
-    options: [
-      { label: 'Une seule porte', scores: { i:1, x:1, m1:1, k:1, d:1 } },
-      { label: '2 à 3 portes', scores: { x:2, d:2 } },
-      { label: '4 à 5 portes', scores: { x:3, d:2, tags:2 } },
-      { label: '6 portes ou plus', scores: { x:3, d:2, tags:3 } }
-    ]
-  },
-  {
-    title: 'Votre priorité absolue ?',
-    options: [
-      { label: 'Luxe & design éditorial', scores: { i:3, k:2 } },
-      { label: 'Sécurité maximale + caméra', scores: { i:2, m1:3 } },
-      { label: 'Gestion à distance Airbnb', scores: { m1:3, d:2, lockbox:2 } },
-      { label: 'Prix juste, simplicité', scores: { x:3, d:1 } }
-    ]
-  },
-  {
-    title: 'Quel type de porte d’entrée ?',
-    options: [
-      { label: 'Bois ou blindée', scores: { i:2, x:2, m1:2, k:2 } },
-      { label: 'Métallique', scores: { d:3, x:1 } },
-      { label: 'Aluminium fine ou verre', scores: { d:2, x:2 } },
-      { label: 'Je ne suis pas sûr·e', scores: { i:1, x:1, m1:1, k:1, d:1 } }
-    ]
-  },
-  {
-    title: 'Votre budget par porte ?',
-    options: [
-      { label: 'Moins de 2 000 Dhs', scores: { x:3 } },
-      { label: '2 000 – 3 000 Dhs', scores: { m1:2, d:3 } },
-      { label: '3 000 – 4 000 Dhs', scores: { i:2, k:3 } },
-      { label: '4 000 Dhs ou plus', scores: { i:3 } }
-    ]
-  },
-  {
-    title: 'Accessoires souhaités ?',
-    options: [
-      { label: 'Coffre à clé sécurisé', scores: { lockbox:3 } },
-      { label: 'Tags supplémentaires', scores: { tags:3 } },
-      { label: 'Caméra / sonnette', scores: { m1:2 } },
-      { label: 'Aucun, juste la serrure', scores: {} }
-    ]
-  }
-];
-
-const quizFamilies = {
-  i: {
-    name: 'Série I',
-    title: "Reconnaissance faciale",
-    desc: "Reconnaissance faciale, empreinte, paume — pour villas et portes principales. Inclut aussi l'A30 (grand écran) et l'Urus (commande vocale). L'I50, en titane, résiste à la pluie, embarque une caméra UHD 4K et fait office d'interphone.",
-    models: [{n:'I30', p:3500},{n:'A30', p:3400},{n:'I40', p:4000},{n:'I50 — Titane', p:5000},{n:'Urus', p:3500}],
-    pickPrice: 4000
-  },
-  x: {
-    name: 'Série X',
-    title: "Empreinte digitale",
-    desc: "Cinq modèles — de la X1 à poignée à la X5 Cam avec caméra. Empreinte digitale et code sur toute la série, de 1 100 à 1 900 Dhs.",
-    models: [{n:'X1', p:1100},{n:'X5 Mini', p:1450},{n:'X5', p:1600},{n:'X5 Cam', p:1800},{n:'X5 Plus', p:1900}],
-    pickPrice: 1800
-  },
-  m1: {
-    name: 'Série M1',
-    title: 'Caméra & audio bidirectionnel',
-    desc: "La M1 Pro FC associe caméra, reconnaissance faciale et audio bidirectionnel — vous parlez à vos visiteurs depuis l'app Tuya, où que vous soyez. Pour les locations Airbnb et les villas.",
-    models: [{n:'M1 Pro', p:2400},{n:'M1 Pro FC', p:2700}],
-    pickPrice: 2700
-  },
-  k: {
-    name: 'Série K',
-    title: "L'audace, le mouvement",
-    desc: "La K10 — grand écran, reconnaissance faciale, empreinte et code, alerte quand quelqu'un reste 3 secondes devant la porte. Pour une porte qui se remarque.",
-    models: [{n:'K10', p:3400}],
-    pickPrice: 3400
-  },
-  d: {
-    name: 'Série D5',
-    title: 'Aluminium pour portes métalliques',
-    desc: "Pour les portes métalliques uniquement — coque en aluminium fine, codes temporaires, app Tuya. Une serrure discrète pour les portes en métal.",
-    models: [{n:'D5 Slim', p:2600},{n:'D5 Prime', p:2700}],
-    pickPrice: 2700
-  }
-};
-
-const quizState = { idx: 0, scores: {}, doors: 1, history: [], answers: [], property: null, top: null, total: 0 };
-
 const _q = id => document.getElementById(id);
-const introScreen = _q('quizIntroScreen');
-const qScreen = _q('quizQuestionScreen');
-const resScreen = _q('quizResultScreen');
-const contactScreen = _q('quizContactScreen');
-const successScreen = _q('quizSuccessScreen');
-
+const introScreen = _q('quizIntroScreen'), qScreen = _q('quizQuestionScreen'), resScreen = _q('quizResultScreen'), contactScreen = _q('quizContactScreen'), successScreen = _q('quizSuccessScreen');
 function showQuizScreen(name){
   [introScreen, qScreen, resScreen, contactScreen, successScreen].forEach(el => el && el.classList.remove('active'));
-  if (name === 'intro') introScreen.classList.add('active');
-  if (name === 'q') qScreen.classList.add('active');
-  if (name === 'res') resScreen.classList.add('active');
-  if (name === 'contact') contactScreen.classList.add('active');
-  if (name === 'success') successScreen.classList.add('active');
+  ({ intro: introScreen, q: qScreen, res: resScreen, contact: contactScreen, success: successScreen })[name].classList.add('active');
+  const c = document.querySelector('.quiz-sheet-card'); if (c) c.scrollTop = 0;
 }
-
-function resetQuiz(){
-  quizState.idx = 0;
-  quizState.scores = { i:0, x:0, m1:0, k:0, d:0, lockbox:0, tags:0 };
-  quizState.doors = 1;
-  quizState.history = [];
-  quizState.answers = [];
-  quizState.property = null;
-  quizState.top = null;
-  quizState.total = 0;
-}
-
-function renderQuizQuestion(){
-  const q = quizQuestions[quizState.idx];
-  const letters = ['A','B','C','D'];
-  _q('quizQuestionTitle').textContent = q.title;
-  _q('quizStepNum').textContent = `Question ${quizState.idx+1} / ${quizQuestions.length}`;
-  _q('quizBarFill').style.width = ((quizState.idx + 1) / quizQuestions.length * 100) + '%';
-  _q('quizBack').toggleAttribute('disabled', quizState.idx === 0);
-  const optsEl = _q('quizOptions');
-  optsEl.innerHTML = '';
-  q.options.forEach((opt, i) => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'quiz-option';
-    b.innerHTML = `<span class="quiz-letter">${letters[i]}</span><span class="quiz-text">${opt.label}</span>`;
-    b.addEventListener('click', () => {
-      if (quizState.idx === 0 && opt.property) quizState.property = opt.property;
-      if (quizState.idx === 1) {
-        quizState.doors = [1, 2.5, 4.5, 7][i] || 1;
-      }
-      Object.entries(opt.scores).forEach(([k,v]) => {
-        quizState.scores[k] = (quizState.scores[k] || 0) + v;
-      });
-      quizState.history[quizState.idx] = { scores: opt.scores, doors: quizState.doors, label: opt.label, property: opt.property };
-      quizState.answers[quizState.idx] = { q: q.title, a: opt.label, idx: i };
-      quizState.idx++;
-      if (quizState.idx >= quizQuestions.length) renderQuizResult();
-      else renderQuizQuestion();
-    });
-    optsEl.appendChild(b);
-  });
-}
-
-function renderQuizResult(){
+const quizState = { idx: 0, scores: {}, doors: 1, answers: [], property: null, top: null, total: 0, res: null };
+const fmtQ = ContessaQuiz.fmt;
+const quizRun = new ContessaQuiz({ title: _q('quizQuestionTitle'), sub: _q('quizSub'), step: _q('quizStepNum'), bar: _q('quizBarFill'), opts: _q('quizOptions'), back: _q('quizBack') }, r => {
   showQuizScreen('res');
-  const fams = ['i','x','m1','k','d'];
-  const ranked = fams.map(k => ({k, s: quizState.scores[k] || 0})).sort((a,b) => b.s - a.s);
-  const top = ranked[0];
-  const fam = quizFamilies[top.k];
-
-  _q('quizResultTitle').innerHTML = `${fam.name} — <em>${fam.title}</em>.`;
-  _q('quizResultDesc').textContent = fam.desc;
-
-  _q('quizPick').innerHTML = `
-    <h4>Famille recommandée</h4>
-    <span class="pick-name">${fam.name}</span>
-    <p class="pick-desc">${fam.title}</p>
-    <ul>
-      ${fam.models.map(m => `<li><span>${m.n}</span><span>${m.p.toLocaleString('fr-FR').replace(/,/g, ' ')} Dhs</span></li>`).join('')}
-    </ul>
-  `;
-
-  const doors = quizState.doors;
-  const extras = [];
-  extras.push({ label: `${fam.name} × ${Math.round(doors)} porte${doors>1?'s':''}`, value: `${(fam.pickPrice * doors).toLocaleString('fr-FR').replace(/,/g, ' ')} Dhs` });
-  extras.push({ label: 'Installation', value: 'Gratuite' });
-  extras.push({ label: 'Tags inclus', value: '4 par serrure' });
-  extras.push({ label: 'Clés non-reproductibles', value: '2 par serrure' });
-  if ((quizState.scores.lockbox||0) >= 2) extras.push({ label: 'Lockbox Pro', value: '1 500 Dhs' });
-  if ((quizState.scores.tags||0) >= 2) extras.push({ label: 'Tags supplémentaires (×4)', value: '100 Dhs' });
-  _q('quizExtras').innerHTML = extras.map(e =>
-    `<div class="quiz-extra-row"><span>${e.label}</span><span>${e.value}</span></div>`
-  ).join('');
-
-  let total = fam.pickPrice * doors;
-  if ((quizState.scores.lockbox||0) >= 2) total += 1500;
-  if ((quizState.scores.tags||0) >= 2) total += 100;
-  _q('quizEstimate').textContent = `${Math.round(total).toLocaleString('fr-FR').replace(/,/g, ' ')} Dhs`;
-
-  // store result for the contact step / submission
-  quizState.top = top.k;
-  quizState.total = Math.round(total);
-}
-
-_q('quizStart').addEventListener('click', () => {
-  resetQuiz();
-  showQuizScreen('q');
-  renderQuizQuestion();
+  const t = r.top;
+  Object.assign(quizState, { res: r, top: t.fam, total: r.total, doors: r.nb, property: r.a.bien, answers: r.answers.map((x, i) => ({ q: x.q, a: x.label, idx: i })), scores: {} });
+  _q('quizResultTitle').textContent = t.n + ' : ' + fmtQ(t.p);
+  _q('quizResultDesc').textContent = r.why(t) + '. Pose offerte, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
+  _q('quizPick').innerHTML = '<h4>Les modèles qui correspondent</h4><ul>' + r.models.map(m => `<li><a href="/serrure/${m.s}/"><b>${m.n}</b></a><span>${fmtQ(m.p)}</span></li>`).join('') + '</ul>';
+  _q('quizExtras').innerHTML = [[`${t.n} × ${r.nbLabel}`, (r.from ? 'dès ' : '') + fmtQ(t.p * r.nb)], ['Installation', 'Offerte'], ['Garantie', '2 ans']].concat(r.extras).map(e => `<div class="quiz-extra-row"><span>${e[0]}</span><span>${e[1]}</span></div>`).join('');
+  _q('quizEstimate').textContent = (r.from ? 'dès ' : '') + fmtQ(r.total);
 });
+function resetQuiz(){ quizState.res = null; }
+_q('quizStart').addEventListener('click', () => { showQuizScreen('q'); quizRun.start(); });
 
 /* result → contact step */
 _q('quizGoToContact').addEventListener('click', () => {
@@ -291,17 +110,7 @@ _q('quizGoToContact').addEventListener('click', () => {
 });
 _q('quizContactBack').addEventListener('click', () => showQuizScreen('res'));
 
-_q('quizBack').addEventListener('click', () => {
-  if (quizState.idx === 0) return;
-  quizState.idx--;
-  const last = quizState.history[quizState.idx];
-  if (last) {
-    Object.entries(last.scores).forEach(([k,v]) => {
-      quizState.scores[k] = Math.max(0, (quizState.scores[k] || 0) - v);
-    });
-  }
-  renderQuizQuestion();
-});
+_q('quizBack').addEventListener('click', () => quizRun.back());
 
 _q('quizRestart').addEventListener('click', () => {
   resetQuiz();
@@ -341,6 +150,7 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
     scores: quizState.scores,
     doors: quizState.doors,
     recommended: quizState.top,
+    recommended_models: quizState.res.models.map(m => m.n),
     estimated_total_dhs: quizState.total
   };
 
@@ -365,8 +175,8 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
       if (error) { leadError = error.message; }
       else { leadId = data?.id; }
       crmLead({ kind:'quiz', page:'accueil/quiz', name, phone, email, city,
-        note: 'Bien : ' + (quizState.property||'') + ' · Reco : ' + (quizState.top||'') + ' · Estimation : ' + (quizState.total||0) + ' Dhs',
-        quiz: { property: quizState.property, reco: quizState.top, total: quizState.total, answers: quiz_answers }, cart_total: quizState.total||0 });
+        note: 'Bien : ' + (quizState.property||'') + ' · Reco : ' + quizState.res.top.n + ' · Estimation : ' + (quizState.total||0) + ' Dhs',
+        quiz: { property: quizState.property, reco: quizState.res.top.n, total: quizState.total, answers: quiz_answers }, cart_total: quizState.total||0 });
     } catch (err) {
       leadError = err.message || 'Erreur réseau.';
     }
@@ -390,14 +200,8 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
   // try to create a draft devis with the lead's items/total too — non-blocking
   try {
     if (sb && leadId) {
-      const fam = quizFamilies[quizState.top];
-      const items = fam ? [{
-        product_slug: fam.models[0]?.n.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, ''),
-        name: `${fam.name} × ${Math.round(quizState.doors)} porte${quizState.doors > 1 ? 's' : ''}`,
-        qty: Math.round(quizState.doors),
-        unit_price_dhs: fam.pickPrice,
-        total_dhs: fam.pickPrice * Math.round(quizState.doors)
-      }] : [];
+      const t = quizState.res.top;
+      const items = [{ product_slug: t.s, name: `${t.n} × ${quizState.doors} porte${quizState.doors > 1 ? 's' : ''}`, qty: quizState.doors, unit_price_dhs: t.p, total_dhs: t.p * quizState.doors }];
       await sb.from('devis').insert({
         lead_id: leadId,
         client_name: name,
@@ -419,8 +223,7 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
   localStorage.setItem('contessa_quiz_done', '1');
   
   // build personalised WA link with rich formatting
-  const famLabel = quizFamilies[quizState.top]?.name || quizState.top;
-  const famTitle = quizFamilies[quizState.top]?.title || '';
+  const reco = quizState.res.models.map(m => m.n).join(', ');
   const propLabel = ({villa:'Villa', appartement:'Appartement', airbnb:'Airbnb', bureau:'Bureau'})[quizState.property] || quizState.property || '—';
   const refShort = leadId ? leadId.slice(0, 8).toUpperCase() : '—';
   const totalStr = quizState.total.toLocaleString('fr-FR').replace(/,/g, ' ');
@@ -439,9 +242,9 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
     email ? `• Email : ${email}` : null,
     ``,
     `*Recommandation*`,
-    `• Famille : ${famLabel}${famTitle ? ' — ' + famTitle : ''}`,
-    `• Portes : ${doorsLabel}`,
-    `• Estimation : ${totalStr} Dhs`,
+    `• Modèles : ${reco}`,
+    ...quizState.answers.slice(1).map(a => `• ${a.q.replace(' ?', '')} : ${a.a}`),
+        `• Estimation : ${totalStr} Dhs`,
     ``,
     `J'aimerais recevoir mon devis personnalisé et discuter des prochaines étapes. Merci !`
   ].filter(Boolean);
@@ -456,7 +259,7 @@ function showSuccessFallback(){
   const name = _q('quizName').value.trim();
   const phone = _q('quizPhone').value.trim();
   const city = _q('quizCity').value.trim();
-  const waMsg = encodeURIComponent(`Bonjour Contessa Management, je viens de remplir le quiz mais l'envoi a échoué. Je suis ${name} (${phone}, ${city}). Famille recommandée : ${quizFamilies[quizState.top]?.name || quizState.top}. Estimation : ${quizState.total.toLocaleString('fr-FR').replace(/,/g, ' ')} Dhs.`);
+  const waMsg = encodeURIComponent(`Bonjour Contessa Management, je viens de remplir le quiz mais l'envoi a échoué. Je suis ${name} (${phone}, ${city}). Modèle recommandé : ${quizState.res.top.n}. Estimation : ${quizState.total.toLocaleString('fr-FR').replace(/,/g, ' ')} Dhs.`);
   _q('quizSuccessWa').href = `https://wa.me/212660112915?text=${waMsg}`;
   _q('quizSuccessRefWrap').setAttribute('hidden', '');
   showQuizScreen('success');

@@ -12,7 +12,7 @@
   var MIN_MS = 3000;
   var sb = window.supabase ? window.supabase.createClient(SB_URL, SB_ANON) : null;
 
-  var NEED_LABEL = { x:"Série X", i:"Série I", m1:"Série M1", k:"Série K", d:"Série D5", lockbox:"Boîtes à clés (lockbox)", hotel:"Hôtel / projet" };
+  var NEED_LABEL = { x:"Empreinte et code", i:"Reconnaissance faciale", m1:"Avec caméra", k:"K10", d:"Portes métalliques", lockbox:"Boîtes à clés (lockbox)", hotel:"Hôtel / projet" };
   var FAMILY = { x:"x", i:"i", m1:"m1", k:"k", d:"d", lockbox:"lockbox" }; /* clés de recommended_family, comme le quiz */
 
   var form = document.getElementById("ctForm");
