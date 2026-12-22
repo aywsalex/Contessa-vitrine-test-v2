@@ -723,8 +723,9 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
 const WHATSAPP    = "212660112915";
 const SITE_URL    = "https://contessa.ma/";
 const FACEBOOK    = "https://www.facebook.com/ContessaMaroc";
-const DISCOUNT    = 0.05, DISCOUNT_4 = 0.10; /* dès 4 serrures : 10 % */
-const DISCOUNT_Q  = 2;
+const DISCOUNT    = 0.10; /* 10 % dès 4 serrures */
+const INSTALL_Q   = 2;
+const DISCOUNT_Q  = 4;
 const FREE_CITY   = /tanger|tanja|طنجة/i;
 const EXTRA_PRICE = { nfc:25, box:200, boxpro:1500 };
 const BADGES      = { i30:"best", x5cam:"airbnb" };   // i30 = le plus vendu · x5cam = l'atout Airbnb
@@ -821,7 +822,7 @@ const T = {
  fr:{
   dir:"ltr", brandsub:"Smart Solutions",
   visit:"Le site", visit_more:"Visiter le site", cart:"Panier",
-  o1:"Pose offerte à Tanger et dès 2 serrures", o2:"−5 % dès 2 serrures, −10 % dès 4", o3:"Paiement à la pose",
+  o1:"Pose offerte à Tanger et dès 2 serrures", o2:"−10 % dès 4 serrures", o3:"Paiement à la pose",
   eyebrow:"Commande directe",
   h1:"Choisissez votre serrure. <em>On s'occupe du reste.</em>",
   lede:"Ajoutez vos modèles, envoyez la commande sur WhatsApp. On confirme la disponibilité, le délai et la pose dans la foulée — et vous payez à la pose.",
@@ -842,7 +843,7 @@ const T = {
   b_best:"Le plus vendu", b_air:"L'atout Airbnb", add:"Ajouter",
   yourorder:"Votre commande", orderno:"Récapitulatif",
   total:"Total", disc:"Remise", installline:"Installation", free:"Offerte",
-  nudge_2:"Ajoutez une 2ᵉ serrure : −5 % sur le total, et la pose est offerte.",
+  nudge_2:"Encore une serrure et vous avez −10 % sur toutes.",
   ex_title:"Complétez votre commande",
   ex_nfc:"Badges NFC supplémentaires", ex_nfc_sub:"25 Dhs l'unité — pour la famille, la femme de ménage, les invités.",
   ex_box:"Boîte à clés Lockbox", ex_box_sub:"200 Dhs — pour laisser un double en sécurité.",
@@ -893,7 +894,7 @@ const T = {
  ar:{
   dir:"rtl", brandsub:"سمارت سولوشنز",
   visit:"الموقع", visit_more:"زيارة الموقع", cart:"السلة",
-  o1:"تركيب مجاني بطنجة وابتداءً من قفلين", o2:"‑5% ابتداءً من قفلين، ‑10% ابتداءً من 4", o3:"الدفع عند التركيب",
+  o1:"تركيب مجاني بطنجة وابتداءً من قفلين", o2:"‑10% ابتداءً من 4 أقفال", o3:"الدفع عند التركيب",
   eyebrow:"طلب مباشر",
   h1:"اختر قفلك. <em>ونحن نتكفل بالباقي.</em>",
   lede:"أضف الموديلات وأرسل الطلب عبر واتساب. نؤكد لك التوفر والمدة والتركيب فورًا — والدفع عند التركيب.",
@@ -914,7 +915,7 @@ const T = {
   b_best:"الأكثر مبيعًا", b_air:"خيار Airbnb", add:"أضف",
   yourorder:"طلبك", orderno:"ملخص الطلب",
   total:"المجموع", disc:"تخفيض", installline:"التركيب", free:"مجاني",
-  nudge_2:"أضف قفلًا ثانيًا: ‑5% على المجموع، والتركيب مجاني.",
+  nudge_2:"أضف قفلًا واحدًا لتحصل على تخفيض 10% على كل الأقفال.",
   ex_title:"أكمل طلبك",
   ex_nfc:"بطاقات NFC إضافية", ex_nfc_sub:"25 درهمًا للوحدة — للعائلة والضيوف.",
   ex_box:"صندوق مفاتيح Lockbox", ex_box_sub:"200 درهم — لترك نسخة من المفتاح بأمان.",
@@ -965,7 +966,7 @@ const T = {
  en:{
   dir:"ltr", brandsub:"Smart Solutions",
   visit:"Website", visit_more:"Visit the website", cart:"Cart",
-  o1:"Free fitting in Tangier and from 2 locks", o2:"−5% from 2 locks, −10% from 4", o3:"Pay at fitting",
+  o1:"Free fitting in Tangier and from 2 locks", o2:"−10% from 4 locks", o3:"Pay at fitting",
   eyebrow:"Direct order",
   h1:"Pick your lock. <em>We handle the rest.</em>",
   lede:"Add your models and send the order on WhatsApp. We confirm stock, timing and fitting right away — and you pay at fitting.",
@@ -986,7 +987,7 @@ const T = {
   b_best:"Best seller", b_air:"Your Airbnb gateway", add:"Add",
   yourorder:"Your order", orderno:"Summary",
   total:"Total", disc:"Discount", installline:"Installation", free:"Free",
-  nudge_2:"Add a 2nd lock: −5% off the total, and fitting is free.",
+  nudge_2:"One more lock and you get 10% off all of them.",
   ex_title:"Complete your order",
   ex_nfc:"Extra NFC cards", ex_nfc_sub:"25 Dhs each — for family, cleaners, guests.",
   ex_box:"Lockbox key safe", ex_box_sub:"200 Dhs — leave a spare key safely.",
@@ -1203,9 +1204,9 @@ const lockCount = () => locks().reduce((a,i)=>a+i.n,0);
 const lockSub = () => locks().reduce((a,i)=>a+i.sum,0);
 const exCount = () => Object.keys(ex).reduce((a,k)=>a+ex[k],0);
 const exSub = () => Object.keys(ex).reduce((a,k)=>a+ex[k]*EXTRA_PRICE[k],0);
-const discount = () => lockCount()>=DISCOUNT_Q ? lockSub()*(lockCount()>=4 ? DISCOUNT_4 : DISCOUNT) : 0;
+const discount = () => lockCount()>=DISCOUNT_Q ? lockSub()*DISCOUNT : 0;
 const grand = () => lockSub() - discount() + exSub();
-const installFree = () => lockCount()>=DISCOUNT_Q || FREE_CITY.test(($("#ccity")||{}).value||"");
+const installFree = () => lockCount()>=INSTALL_Q || FREE_CITY.test(($("#ccity")||{}).value||"");
 
 function renderOrder(){
   const d = t(), it = locks();
@@ -1216,12 +1217,12 @@ function renderOrder(){
     Object.keys(ex).forEach(k=>{
       if(ex[k]>0) html += '<div class="line"><b>'+d["ex_"+k]+'<em>× '+ex[k]+'</em></b><span>'+fmt(ex[k]*EXTRA_PRICE[k])+' Dhs</span></div>';
     });
-    if(discount()>0) html += '<div class="line disc"><b>'+d.disc+'<em>−'+(lockCount()>=4?10:5)+'%</em></b><span>−'+fmt(discount())+' Dhs</span></div>';
+    if(discount()>0) html += '<div class="line disc"><b>'+d.disc+'<em>−10%</em></b><span>−'+fmt(discount())+' Dhs</span></div>';
     if($("#install").checked) html += '<div class="line free"><b>'+d.installline+'</b><span>'+(installFree()? d.free : d.wa_quote)+'</span></div>';
   }
   $("#lines").innerHTML = html;
   const nudge = $("#nudge");
-  if(it.length && lockCount() < DISCOUNT_Q){ nudge.hidden = false; nudge.innerHTML = ic("tag")+"<span>"+d.nudge_2+"</span>"; }
+  if(lockCount() === DISCOUNT_Q-1){ nudge.hidden = false; nudge.innerHTML = ic("tag")+"<span>"+d.nudge_2+"</span>"; }
   else nudge.hidden = true;
   $("#extras").hidden = !it.length;
   $("#instSub").textContent = installFree() ? d.inst_free : d.inst_paid;
