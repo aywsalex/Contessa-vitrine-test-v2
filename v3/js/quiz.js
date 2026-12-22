@@ -56,6 +56,7 @@ function Quiz(u,done){
   }
   function finish(){
     var l=pick(a),t=l[0],n=a.nb,ex=[],tot=t.p*n;
+    if(n>=4){var dc=Math.round(tot*.1);ex.push(['Remise −10 % (4 serrures ou plus)','−'+fmt(dc)]);tot-=dc}
     if(a.acc.indexOf('lockbox')>-1){ex.push(['Lockbox Pro','1 500 Dhs']);tot+=1500}
     if(a.acc.indexOf('tags')>-1){ex.push(['Tags supplémentaires (×4)','100 Dhs']);tot+=100}
     if(a.acc.indexOf('sonnette')>-1)ex.push(['Caméra ou sonnette','Sur devis']);

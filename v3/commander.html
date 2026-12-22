@@ -437,7 +437,7 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
 <meta property="og:image" content="https://contessa.ma/og-cover.jpg">
 <meta property="og:locale" content="fr_MA">
 <meta name="twitter:card" content="summary_large_image">
-<style>.b-oos{background:#3D4252!important;color:#fff!important}.is-oos .thumb img{filter:grayscale(1);opacity:.55}.oosbtn{text-decoration:none;background:#fff!important;color:#0F1B33!important;border:1.5px solid #0F1B33!important}</style><style>.hero{background:#0F1B33!important}.hero h1,.hero h1 em{color:#fff!important}.hero h1 em{color:#CFC6B8!important}.hero p{color:#C7CCD8!important}.hero-art img{background:#F5F3EE!important;mix-blend-mode:normal!important;border-radius:22px!important}.item,.thumb{border-radius:10px!important}.hero .btn:not(.btn-dark){background:#fff!important;color:#0F1B33!important}</style></head>
+<style>.b-oos{background:#3D4252!important;color:#fff!important}.is-oos .thumb img{filter:grayscale(1);opacity:.55}.oosbtn{text-decoration:none;background:#fff!important;color:#0F1B33!important;border:1.5px solid #0F1B33!important}</style><style>.hero{background:#0F1B33!important}.hero h1,.hero h1 em{color:#fff!important}.hero h1 em{color:#CFC6B8!important}.hero p{color:#C7CCD8!important}.hero-art img{background:#F5F3EE!important;mix-blend-mode:normal!important;border-radius:22px!important}.item,.thumb{border-radius:10px!important}.hero .btn:not(.btn-dark){background:#fff!important;color:#0F1B33!important}@font-face{font-family:'Lora';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/lora-500.woff2) format('woff2')}html :is(.brand,.logo) b,html .ft-brand{font-family:'Lora',Georgia,serif!important;font-weight:500!important;letter-spacing:.01em!important;text-transform:none!important}</style></head>
 <body class="page-commander"><!--email_off-->
 <header>
   <div class="wrap bar">
@@ -548,7 +548,7 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
     <div class="ft-top">
       <div class="ft-brand">
         <b>Contessa</b>
-        <p>La qualité ne craint pas le temps.</p>
+        <p>Choisies, posées et suivies par notre équipe à Tanger.</p>
         <div class="ft-social">
           <a id="fbLink" href="https://www.facebook.com/ContessaMaroc" target="_blank" rel="noopener" aria-label="Facebook"><span class="ico" data-icon="facebook"></span></a>
           <a href="https://www.instagram.com/contessa_smart_solutions" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico" data-icon="instagram"></span></a>
@@ -723,7 +723,7 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
 const WHATSAPP    = "212660112915";
 const SITE_URL    = "https://contessa.ma/";
 const FACEBOOK    = "https://www.facebook.com/ContessaMaroc";
-const DISCOUNT    = 0.05;
+const DISCOUNT    = 0.05, DISCOUNT_4 = 0.10; /* dès 4 serrures : 10 % */
 const DISCOUNT_Q  = 2;
 const FREE_CITY   = /tanger|tanja|طنجة/i;
 const EXTRA_PRICE = { nfc:25, box:200, boxpro:1500 };
@@ -821,7 +821,7 @@ const T = {
  fr:{
   dir:"ltr", brandsub:"Smart Solutions",
   visit:"Le site", visit_more:"Visiter le site", cart:"Panier",
-  o1:"Pose offerte à Tanger et dès 2 serrures", o2:"−5 % dès 2 serrures", o3:"Paiement à la pose",
+  o1:"Pose offerte à Tanger et dès 2 serrures", o2:"−5 % dès 2 serrures, −10 % dès 4", o3:"Paiement à la pose",
   eyebrow:"Commande directe",
   h1:"Choisissez votre serrure. <em>On s'occupe du reste.</em>",
   lede:"Ajoutez vos modèles, envoyez la commande sur WhatsApp. On confirme la disponibilité, le délai et la pose dans la foulée — et vous payez à la pose.",
@@ -841,7 +841,7 @@ const T = {
   f_pop:"Les plus vendues", f_all:"Toutes", f_entry:"Signature", f_mid:"Prestige", f_premium:"Ultra Premium",
   b_best:"Le plus vendu", b_air:"L'atout Airbnb", add:"Ajouter",
   yourorder:"Votre commande", orderno:"Récapitulatif",
-  total:"Total", disc:"Remise 2 serrures", installline:"Installation", free:"Offerte",
+  total:"Total", disc:"Remise", installline:"Installation", free:"Offerte",
   nudge_2:"Ajoutez une 2ᵉ serrure : −5 % sur le total, et la pose est offerte.",
   ex_title:"Complétez votre commande",
   ex_nfc:"Badges NFC supplémentaires", ex_nfc_sub:"25 Dhs l'unité — pour la famille, la femme de ménage, les invités.",
@@ -885,7 +885,7 @@ const T = {
   wa_items:"Serrures", wa_extras:"Accessoires", wa_bell:"Souhaite aussi une sonnette vidéo (à conseiller)",
   wa_install:"Installation", wa_no:"Non", wa_free:"offerte", wa_quote:"à confirmer",
   wa_client:"Client", wa_phone:"Téléphone", wa_city:"Ville", wa_addr:"Adresse", wa_note:"Remarque",
-  wa_sub:"Sous-total", wa_disc:"Remise 2 serrures", wa_total:"Total",
+  wa_sub:"Sous-total", wa_disc:"Remise", wa_total:"Total",
   feats:{},
   tiers:{premium:"Ultra Premium",mid:"Prestige",entry:"Signature"},
   tags:{i50:"Le sommet de la collection — reconnaissance faciale et paume.",i40:"Face ID, empreinte et contrôle total depuis l'application.",i30:"Toutes les ouvertures sans clé, plus la clé mécanique de secours.",urus:"Ouverture au regard et appel vocal avec vos visiteurs.",a30:"Grand écran tactile, reconnaissance faciale et gestion à distance.",k10:"Design moderne, grand écran, accès instantané.",d5prime:"Fine et élégante, ouverture au simple contact du doigt.",d5slim:"L'élégance discrète, elle se fond dans la porte.",m1pro:"Accès premium avec surveillance intégrée.",x5plus:"Toutes les fonctions, avec une présence plus marquée.",x5cam:"Caméra intégrée : vos voyageurs entrent seuls, vous voyez qui arrive.",x5:"L'essentiel de la serrure connectée, au juste prix.",x5mini:"Format compact et discret pour les intérieurs modernes.",x1:"Empreinte et clé mécanique — l'entrée de gamme raffinée."}
@@ -893,7 +893,7 @@ const T = {
  ar:{
   dir:"rtl", brandsub:"سمارت سولوشنز",
   visit:"الموقع", visit_more:"زيارة الموقع", cart:"السلة",
-  o1:"تركيب مجاني بطنجة وابتداءً من قفلين", o2:"‑5% ابتداءً من قفلين", o3:"الدفع عند التركيب",
+  o1:"تركيب مجاني بطنجة وابتداءً من قفلين", o2:"‑5% ابتداءً من قفلين، ‑10% ابتداءً من 4", o3:"الدفع عند التركيب",
   eyebrow:"طلب مباشر",
   h1:"اختر قفلك. <em>ونحن نتكفل بالباقي.</em>",
   lede:"أضف الموديلات وأرسل الطلب عبر واتساب. نؤكد لك التوفر والمدة والتركيب فورًا — والدفع عند التركيب.",
@@ -913,7 +913,7 @@ const T = {
   f_pop:"الأكثر مبيعًا", f_all:"الكل", f_entry:"سيغناتور", f_mid:"بريستيج", f_premium:"ألترا بريميوم",
   b_best:"الأكثر مبيعًا", b_air:"خيار Airbnb", add:"أضف",
   yourorder:"طلبك", orderno:"ملخص الطلب",
-  total:"المجموع", disc:"تخفيض قفلين", installline:"التركيب", free:"مجاني",
+  total:"المجموع", disc:"تخفيض", installline:"التركيب", free:"مجاني",
   nudge_2:"أضف قفلًا ثانيًا: ‑5% على المجموع، والتركيب مجاني.",
   ex_title:"أكمل طلبك",
   ex_nfc:"بطاقات NFC إضافية", ex_nfc_sub:"25 درهمًا للوحدة — للعائلة والضيوف.",
@@ -957,7 +957,7 @@ const T = {
   wa_items:"الأقفال", wa_extras:"الإكسسوارات", wa_bell:"يرغب أيضًا في جرس باب بالفيديو (للاقتراح)",
   wa_install:"التركيب", wa_no:"لا", wa_free:"مجاني", wa_quote:"للتأكيد",
   wa_client:"الزبون", wa_phone:"الهاتف", wa_city:"المدينة", wa_addr:"العنوان", wa_note:"ملاحظة",
-  wa_sub:"المجموع الفرعي", wa_disc:"تخفيض قفلين", wa_total:"المجموع",
+  wa_sub:"المجموع الفرعي", wa_disc:"تخفيض", wa_total:"المجموع",
   feats:{"Reconnaissance faciale":"بصمة الوجه","Paume":"بصمة اليد","Empreinte":"بصمة الإصبع","Auto-Lock":"قفل تلقائي","App":"تطبيق","Carte":"بطاقة","Code":"رمز","Clé mécanique":"مفتاح ميكانيكي","Black / Gold / Gray":"أسود / ذهبي / رمادي"},
   tiers:{premium:"ألترا بريميوم",mid:"بريستيج",entry:"سيغناتور"},
   tags:{i50:"قمة المجموعة — التعرف على الوجه وراحة اليد.",i40:"التعرف على الوجه والبصمة وتحكم كامل من التطبيق.",i30:"كل طرق الفتح بدون مفتاح، مع مفتاح ميكانيكي احتياطي.",urus:"الفتح بالنظر ومكالمة صوتية مع زوارك.",a30:"شاشة كبيرة، تعرف على الوجه وتحكم عن بعد.",k10:"تصميم عصري وشاشة كبيرة وفتح فوري.",d5prime:"رفيع وأنيق، يفتح بلمسة إصبع.",d5slim:"أناقة هادئة تنسجم مع بابك.",m1pro:"ولوج راقٍ مع مراقبة مدمجة.",x5plus:"كل الوظائف بحضور أقوى على الباب.",x5cam:"كاميرا مدمجة: ضيوفك يدخلون وحدهم وأنت ترى من وصل.",x5:"أساسيات القفل الذكي بثمن مناسب.",x5mini:"حجم صغير وأنيق للديكورات العصرية.",x1:"بصمة ومفتاح ميكانيكي — بداية أنيقة."}
@@ -965,7 +965,7 @@ const T = {
  en:{
   dir:"ltr", brandsub:"Smart Solutions",
   visit:"Website", visit_more:"Visit the website", cart:"Cart",
-  o1:"Free fitting in Tangier and from 2 locks", o2:"−5% from 2 locks", o3:"Pay at fitting",
+  o1:"Free fitting in Tangier and from 2 locks", o2:"−5% from 2 locks, −10% from 4", o3:"Pay at fitting",
   eyebrow:"Direct order",
   h1:"Pick your lock. <em>We handle the rest.</em>",
   lede:"Add your models and send the order on WhatsApp. We confirm stock, timing and fitting right away — and you pay at fitting.",
@@ -985,7 +985,7 @@ const T = {
   f_pop:"Best sellers", f_all:"All", f_entry:"Signature", f_mid:"Prestige", f_premium:"Ultra Premium",
   b_best:"Best seller", b_air:"Your Airbnb gateway", add:"Add",
   yourorder:"Your order", orderno:"Summary",
-  total:"Total", disc:"2-lock discount", installline:"Installation", free:"Free",
+  total:"Total", disc:"Discount", installline:"Installation", free:"Free",
   nudge_2:"Add a 2nd lock: −5% off the total, and fitting is free.",
   ex_title:"Complete your order",
   ex_nfc:"Extra NFC cards", ex_nfc_sub:"25 Dhs each — for family, cleaners, guests.",
@@ -1029,7 +1029,7 @@ const T = {
   wa_items:"Locks", wa_extras:"Accessories", wa_bell:"Also wants a video doorbell (to advise)",
   wa_install:"Installation", wa_no:"No", wa_free:"free", wa_quote:"to confirm",
   wa_client:"Customer", wa_phone:"Phone", wa_city:"City", wa_addr:"Address", wa_note:"Note",
-  wa_sub:"Subtotal", wa_disc:"2-lock discount", wa_total:"Total",
+  wa_sub:"Subtotal", wa_disc:"Discount", wa_total:"Total",
   feats:{"Reconnaissance faciale":"Reconnaissance faciale","Paume":"Paume","Empreinte":"Empreinte","Auto-Lock":"Auto-Lock","App":"App","Carte":"Card","Code":"Code","Clé mécanique":"Mechanical key","Black / Gold / Gray":"Black / Gold / Gray"},
   tiers:{premium:"Ultra Premium",mid:"Prestige",entry:"Signature"},
   tags:{i50:"The top of the collection — face and palm recognition.",i40:"Face ID, fingerprint and full control from the app.",i30:"Every keyless entry method, plus a mechanical backup key.",urus:"Opens at a glance, with voice call to your visitors.",a30:"Large touch screen, face recognition and remote management.",k10:"Modern design, large screen, instant access.",d5prime:"Slim and elegant, opens at the touch of a finger.",d5slim:"Quiet elegance that blends into the door.",m1pro:"Premium access with built-in monitoring.",x5plus:"All the features, with a stronger presence on the door.",x5cam:"Built-in camera: guests let themselves in, you see who arrives.",x5:"Smart lock essentials at the right price.",x5mini:"Compact and discreet for modern interiors.",x1:"Fingerprint and mechanical key — the refined entry model."}
@@ -1203,7 +1203,7 @@ const lockCount = () => locks().reduce((a,i)=>a+i.n,0);
 const lockSub = () => locks().reduce((a,i)=>a+i.sum,0);
 const exCount = () => Object.keys(ex).reduce((a,k)=>a+ex[k],0);
 const exSub = () => Object.keys(ex).reduce((a,k)=>a+ex[k]*EXTRA_PRICE[k],0);
-const discount = () => lockCount()>=DISCOUNT_Q ? lockSub()*DISCOUNT : 0;
+const discount = () => lockCount()>=DISCOUNT_Q ? lockSub()*(lockCount()>=4 ? DISCOUNT_4 : DISCOUNT) : 0;
 const grand = () => lockSub() - discount() + exSub();
 const installFree = () => lockCount()>=DISCOUNT_Q || FREE_CITY.test(($("#ccity")||{}).value||"");
 
@@ -1216,7 +1216,7 @@ function renderOrder(){
     Object.keys(ex).forEach(k=>{
       if(ex[k]>0) html += '<div class="line"><b>'+d["ex_"+k]+'<em>× '+ex[k]+'</em></b><span>'+fmt(ex[k]*EXTRA_PRICE[k])+' Dhs</span></div>';
     });
-    if(discount()>0) html += '<div class="line disc"><b>'+d.disc+'<em>−5%</em></b><span>−'+fmt(discount())+' Dhs</span></div>';
+    if(discount()>0) html += '<div class="line disc"><b>'+d.disc+'<em>−'+(lockCount()>=4?10:5)+'%</em></b><span>−'+fmt(discount())+' Dhs</span></div>';
     if($("#install").checked) html += '<div class="line free"><b>'+d.installline+'</b><span>'+(installFree()? d.free : d.wa_quote)+'</span></div>';
   }
   $("#lines").innerHTML = html;
