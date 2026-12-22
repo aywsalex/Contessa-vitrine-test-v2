@@ -12,7 +12,7 @@ var Q=[
  {k:'nb',t:'Combien de portes à équiper ?',o:[[1,'1 porte'],[2,'2 portes'],[3,'3 à 5 portes'],[6,'6 portes ou plus']]},
  {k:'fonctions',t:'Que doit savoir faire votre serrure ?',s:'Plusieurs réponses possibles. Le budget s’adapte à vos choix.',multi:1},
  {k:'budget',t:'Votre budget par porte ?'},
- {k:'acc',t:'Des accessoires ?',s:'Plusieurs réponses possibles.',multi:1,o:[['lockbox','Boîte à clés connectée (Lockbox Pro, 1 500 Dhs)'],['tags','4 tags NFC de plus (100 Dhs)'],['sonnette','Caméra ou sonnette en plus, sur devis']]}
+ {k:'acc',t:'Des accessoires ?',s:'Plusieurs réponses possibles.',multi:1,o:[['lockbox','Boîte à clés connectée (Lockbox Pro, 1 500 Dhs)'],['tags','4 tags NFC de plus (100 Dhs)'],['sonnette','Caméra ou sonnette en plus, sur devis']]}
 ];
 function fmt(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0Dhs'}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -38,7 +38,7 @@ function Quiz(u,done){
     u.opts.classList.toggle('multi',!!q.multi);
     if(q.k==='budget'){
       var bs=budgets(a),all=match(a),min=Math.min.apply(0,all.map(function(m){return m.p})),gone=FB.length-bs.length;
-      if(u.sub){u.sub.hidden=false;u.sub.textContent=gone?'Avec vos choix, nos modèles disponibles commencent à '+fmt(min)+'.':'Prix par serrure, pose comprise.'}
+      if(u.sub){u.sub.hidden=false;u.sub.textContent=gone?'Avec vos choix, nos modèles disponibles commencent à '+fmt(min)+'.':'Prix par serrure. Pose : conditions selon votre ville et votre porte.'}
       u.opts.innerHTML=bs.map(function(x,n){return opt(L[n],x.b[2],x.l.map(function(m){return m.n}).join(', '))}).join('')+opt(L[bs.length],'Je ne sais pas encore','Voir tous les modèles qui correspondent');
       [].forEach.call(u.opts.children,function(b,n){b.onclick=function(){var x=bs[n];put('budget',x?x.b:null,x?x.b[2]:'Pas encore défini')}});return}
     if(q.multi){
@@ -56,7 +56,7 @@ function Quiz(u,done){
   }
   function finish(){
     var l=pick(a),t=l[0],n=a.nb,ex=[],tot=t.p*n;
-    if(n>=4){var dc=Math.round(tot*.1);ex.push(['Remise −10 % (4 serrures ou plus)','−'+fmt(dc)]);tot-=dc}
+    if(n>=4){var dc=Math.round(tot*0.1);ex.push(['Remise −10 % (4 serrures ou plus)','−'+fmt(dc)]);tot-=dc}
     if(a.acc.indexOf('lockbox')>-1){ex.push(['Lockbox Pro','1 500 Dhs']);tot+=1500}
     if(a.acc.indexOf('tags')>-1){ex.push(['Tags supplémentaires (×4)','100 Dhs']);tot+=100}
     if(a.acc.indexOf('sonnette')>-1)ex.push(['Caméra ou sonnette','Sur devis']);

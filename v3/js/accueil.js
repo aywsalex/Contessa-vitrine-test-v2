@@ -95,9 +95,9 @@ const quizRun = new ContessaQuiz({ title: _q('quizQuestionTitle'), sub: _q('quiz
   const t = r.top;
   Object.assign(quizState, { res: r, top: t.fam, total: r.total, doors: r.nb, property: r.a.bien, answers: r.answers.map((x, i) => ({ q: x.q, a: x.label, idx: i })), scores: {} });
   _q('quizResultTitle').textContent = t.n + ' : ' + fmtQ(t.p);
-  _q('quizResultDesc').textContent = r.why(t) + '. Pose offerte, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
+  _q('quizResultDesc').textContent = r.why(t) + '. Pose par notre équipe, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
   _q('quizPick').innerHTML = '<h4>Les modèles qui correspondent</h4><ul>' + r.models.map(m => `<li><a href="/serrure/${m.s}/"><b>${m.n}</b></a><span>${fmtQ(m.p)}</span></li>`).join('') + '</ul>';
-  _q('quizExtras').innerHTML = [[`${t.n} × ${r.nbLabel}`, (r.from ? 'dès ' : '') + fmtQ(t.p * r.nb)], ['Installation', 'Offerte'], ['Garantie', '2 ans']].concat(r.extras).map(e => `<div class="quiz-extra-row"><span>${e[0]}</span><span>${e[1]}</span></div>`).join('');
+  _q('quizExtras').innerHTML = [[`${t.n} × ${r.nbLabel}`, (r.from ? 'dès ' : '') + fmtQ(t.p * r.nb)], ['Installation', 'Selon la ville et la porte'], ['Garantie', '2 ans']].concat(r.extras).map(e => `<div class="quiz-extra-row"><span>${e[0]}</span><span>${e[1]}</span></div>`).join('');
   _q('quizEstimate').textContent = (r.from ? 'dès ' : '') + fmtQ(r.total);
 });
 function resetQuiz(){ quizState.res = null; }
