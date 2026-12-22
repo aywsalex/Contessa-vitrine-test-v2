@@ -42,7 +42,7 @@ function lines(a){return a.map(function(i){var p=by(i.slug);return'• '+(i.qty|
 var drawer=$('#drawer'),ov=$('#overlay'),body=$('#drBody'),foot=$('#drFoot');
 function render(){
   var a=get(),n=a.reduce(function(s,i){return s+(i.qty||1)},0),cc=$('#cartCount');if(cc){cc.textContent=n||'';cc.dataset.n=n}if(!body)return;
-  if(!a.length){body.innerHTML='<div class="empty"><b style="font-family:var(--head);font-size:19px">'+T.empty+'</b><p>'+T.emptyP+'</p><a class="btn btn-gold" href="'+(home?'#produits':T.shop)+'" id="emptyGo">'+T.see+'</a></div>';foot.hidden=true;on($('#emptyGo'),'click',closeCart);return}
+  if(!a.length){body.innerHTML='<div class="empty"><b style="font-family:var(--head);font-size:19px">'+T.empty+'</b><p>'+T.emptyP+'</p><a class="btn btn-gold" href="'+T.shop+'" id="emptyGo">'+T.see+'</a></div>';foot.hidden=true;on($('#emptyGo'),'click',closeCart);return}
   body.innerHTML=a.map(function(i){var p=by(i.slug),q=i.qty||1;return'<div class="dr-item"><div class="th">'+pic(p)+'</div><div><b>'+p.n+'</b><small>'+T.inc+'</small><div class="qty"><button type="button" data-q="-1" data-s="'+p.s+'" aria-label="−1 '+p.n+'">−</button><span>'+q+'</span><button type="button" data-q="1" data-s="'+p.s+'" aria-label="+1 '+p.n+'">+</button></div></div><div style="text-align:end"><b>'+fmt(p.p*q)+'</b><br><button type="button" class="rm" data-q="0" data-s="'+p.s+'">'+T.rm+'</button></div></div>'}).join('');
   var sub=a.reduce(function(s,i){return s+by(i.slug).p*(i.qty||1)},0),disc=applied?Math.round(sub*PCT/100):0,tot=sub-disc;
   $('#drTotal').textContent=fmt(tot);foot.hidden=false;$('#codeIn').placeholder=T.codeP;$('#codeBtn').textContent=T.apply;$('#codeBox').hidden=applied;

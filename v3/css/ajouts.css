@@ -65,3 +65,5 @@ footer .h4{font-family:var(--head);color:#fff;font-size:14px;letter-spacing:.08e
 [dir=rtl] .topbar .msgs{direction:rtl}[dir=rtl] .topbar .wrap{direction:ltr}[dir=rtl] .vstack{direction:ltr}[dir=rtl] .mega.sm{left:auto;right:0}[dir=rtl] .lmenu{right:auto;left:0}[dir=rtl] .drawer{right:auto;left:0;transform:translateX(-100%)}[dir=rtl] .drawer.on{transform:none}[dir=rtl] .mnav{left:auto;right:0;transform:translateX(100%)}[dir=rtl] .mnav.on{transform:none}[dir=rtl] .mega-wrap>a[aria-haspopup]:after{margin:-3px 8px 0 0}[dir=rtl] .sr{text-align:right}[dir=rtl] .fx-tx li{padding:0 28px 0 0}[dir=rtl] .addr{text-align:right}
 .topbar a.cta{margin:0}
 .anc{position:absolute}
+.cats{padding-bottom:16px!important}
+.mnav>*{flex-shrink:0}.mnav details:first-of-type{border-top:0}
