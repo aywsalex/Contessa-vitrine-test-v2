@@ -217,25 +217,25 @@ section.pg-hero,.family-hero,.faq-hero,.tracker-hero,.review-hero,.legal-hero,.a
 section.pg-hero h1,.family-hero h1,.faq-hero h1,.tracker-hero h1,.legal-hero h1,.review-hero h1{max-width:22ch;font-size:clamp(28px,4vw,46px)}
 section.pg-hero p,.faq-hero p,.tracker-hero p,.family-tagline,.review-hero p{color:var(--slate);max-width:68ch;margin-top:14px;font-size:16.5px}
 .hero-tagline{font-size:18.5px!important;color:var(--ink)!important;font-weight:500}
-.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.commission-section,.cities-section,.contact-cta,.cta-section{background:var(--ink);color:#C7CCD8}
+.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.partenariat-section,.cities-section,.contact-cta,.cta-section{background:var(--ink);color:#C7CCD8}
 .airbnb-hero .container{padding:0}
-:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.commission-section,.cities-section,.contact-cta,.cta-section) :is(h1,h2,h3,strong){color:#fff}
-:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.commission-section,.cities-section,.contact-cta,.cta-section) :is(em,.eyebrow){color:var(--gold)!important}
+:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.partenariat-section,.cities-section,.contact-cta,.cta-section) :is(h1,h2,h3,strong){color:#fff}
+:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.kpis-section,.maison-section,.roi-section,.partenariat-section,.cities-section,.contact-cta,.cta-section) :is(em,.eyebrow){color:var(--gold)!important}
 :is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero) p{color:#C7CCD8;max-width:62ch;margin-top:14px}
 :is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero) .hero-tagline{color:#fff!important}
-:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.commission-section,.cta-section,.contact-cta) a:not(.btn){text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;color:#fff}
+:is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.partenariat-section,.cta-section,.contact-cta) a:not(.btn){text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;color:#fff}
 :is(.airbnb-hero,.p-b2b section.pg-hero,.p-architectes section.pg-hero,.cta-section,.contact-cta) :is(.btn-ghost,.btn-primary){background:#fff!important;color:var(--ink)!important;border-color:#fff!important}
 :is(.airbnb-hero,.p-b2b section.pg-hero) .btn-primary{background:var(--gold)!important;border-color:var(--gold)!important}
 .airbnb-hero h1{max-width:18ch;font-size:clamp(30px,4.4vw,52px)}
 section:not(main section) p a:not(.btn){text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
-.kpis-section,.commission-section{padding-inline:max(24px,calc(50vw - 576px))}
+.kpis-section,.partenariat-section{padding-inline:max(24px,calc(50vw - 576px))}
 .cta-section,.contact-cta,.cta-block,.final-cta{text-align:center;padding-inline:24px}
 .cta-block,.final-cta{background:var(--gold-l)}
 :is(.cta-section,.contact-cta,.cta-block,.final-cta) :is(.cta-actions,.final-cta-buttons){justify-content:center}
 :is(.cta-section,.contact-cta,.cta-block,.final-cta) p{margin:12px auto 0;max-width:60ch}
 .cta-block p,.final-cta p{color:var(--slate)}
 .feat-grid,.use-grid,.kpis-grid,.values-grid,.steps-grid,.what-grid,.promises4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
-.cards3,.promo-grid,.commission-grid,.bdg-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.req-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.cards3,.promo-grid,.partenariat-grid,.bdg-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.req-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
 .benefit-grid,.benefits-grid,.maison-pledge{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
 .feat,.use-card,.value-card,.step-card,.what-card,.cards3>div,.promo-card,.picker-card,.other-fam,.tile,.benefit,.benefit-row,.bdg,.cat-card,.contact-box>div,.ranges li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative}
 .feat h3,.use-card h3,.value-card h3,.step-card h3,.what-card h4,.cards3 h3,.promo-card h3,.picker-card h3,.tile h3,.benefit h3,.benefit-row h3,.cat-card h3{font-size:18px;margin:10px 0 6px}
@@ -257,12 +257,12 @@ section:not(main section) p a:not(.btn){text-decoration:underline;text-decoratio
 .roi-grid p{color:#C7CCD8!important;margin-top:12px}
 .roi-cards,.kpis-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .kpis-grid{grid-template-columns:repeat(4,1fr)}
-.roi-stat,.kpi,.commission-card{background:var(--ink2);border-radius:var(--r);padding:22px;border:1px solid transparent}
-.roi-stat-highlight,.commission-card[style]{border-color:var(--gold)!important;background:rgba(207,198,184,.14)!important}
-.roi-num,.kpi .num,.commission-card .num{display:block;font-family:var(--head);font-weight:600;font-size:clamp(26px,3vw,38px);color:var(--gold);line-height:1.15}
-.roi-label,.kpi .label,.commission-card .label{font-size:14px;color:#fff;font-weight:600}
-.commission-card p{margin-top:8px;font-size:15px}
-.commission-section .plead{margin-top:14px;max-width:62ch}
+.roi-stat,.kpi,.partenariat-card{background:var(--ink2);border-radius:var(--r);padding:22px;border:1px solid transparent}
+.roi-stat-highlight,.partenariat-card[style]{border-color:var(--gold)!important;background:rgba(207,198,184,.14)!important}
+.roi-num,.kpi .num,.partenariat-card .num{display:block;font-family:var(--head);font-weight:600;font-size:clamp(26px,3vw,38px);color:var(--gold);line-height:1.15}
+.roi-label,.kpi .label,.partenariat-card .label{font-size:14px;color:#fff;font-weight:600}
+.partenariat-card p{margin-top:8px;font-size:15px}
+.partenariat-section .plead{margin-top:14px;max-width:62ch}
 .story-copy p{margin-top:14px;color:#36425a}
 .story-quote{background:var(--ink);color:#fff;border-radius:22px;padding:44px 36px;font-family:var(--head);font-size:clamp(22px,2.6vw,30px);line-height:1.35}
 .story-quote .a{display:block;font-family:var(--body);font-size:15px;color:var(--gold);margin-top:20px}
@@ -558,7 +558,7 @@ ul.cards{list-style:none!important;padding:0!important;grid-template-columns:rep
 @media(max-width:1180px){.fam-grid:has(>:nth-child(5):last-child),.five{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:980px){.rel,.acc-row,.fam-grid,.cards,.products-grid,#rail,.related-grid,.mgrid,.feat-grid,.use-grid,.values-grid,.steps-grid,.what-grid,.cat-grid,.cap-grid,.kpis-grid,main.wrap>.promises{grid-template-columns:repeat(2,minmax(0,1fr))}
-.cards3,.promo-grid,.commission-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.ranges,.testi-grid,ul.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards3,.promo-grid,.partenariat-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.ranges,.testi-grid,ul.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pg-hero,.product-grid,.roi-grid,.pack-grid,.story-grid,.req-grid,.hero-inner,.ct-grid,.geste-in{grid-template-columns:minmax(0,1fr);gap:28px}
 .pd-media{position:static}
 .bdg-grid,.req-list{grid-template-columns:1fr}
@@ -569,13 +569,13 @@ body:has(>.sticky){padding-bottom:76px}
 @media(max-width:640px){section,.band-dark,.geste{padding-block:44px!important}
 main.wrap>section{padding-block:34px!important}
 .wrap,.container{padding-inline:18px}
-.page-head,section.pg-hero,.family-hero,.faq-hero,.tracker-hero,.review-hero,.legal-hero,.airbnb-hero,.kpis-section,.commission-section,.band-dark,.geste{padding-inline:18px!important}
+.page-head,section.pg-hero,.family-hero,.faq-hero,.tracker-hero,.review-hero,.legal-hero,.airbnb-hero,.kpis-section,.partenariat-section,.band-dark,.geste{padding-inline:18px!important}
 .page-head,.art-head,.bh-head,section.pg-hero,.family-hero,.faq-hero,.tracker-hero,.review-hero,.legal-hero,.airbnb-hero{padding-top:78px!important;padding-bottom:32px!important}
 .art-head,.bh-head{padding-inline:18px}
 .rel,.acc-row,.fam-grid,.cards,.products-grid,#rail,.related-grid,.mgrid,.five,.fam-grid:has(>:nth-child(5):last-child){gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .fam-card .b,.card .b,.mcard>span:last-child,.prod-card-body{padding:11px 12px 13px}
 .fam-card .p,.card .p,.mcard .p,.prod-card-price{font-size:17px}
-.feat-grid,.use-grid,.values-grid,.steps-grid,.what-grid,.cards3,.promo-grid,.commission-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.ranges,.testi-grid,ul.cards,.benefit-grid,.benefits-grid,.maison-pledge,.contact-box,.field-grid,.fields,.row-2,.ct-row,.form-row-2,.quiz-options,.quiz-perks,.quiz-result-grid,.tracker-form,.info-trust{grid-template-columns:minmax(0,1fr)}
+.feat-grid,.use-grid,.values-grid,.steps-grid,.what-grid,.cards3,.promo-grid,.partenariat-grid,.family-picker-grid,.other-families-grid,.series,.tiles,.ranges,.testi-grid,ul.cards,.benefit-grid,.benefits-grid,.maison-pledge,.contact-box,.field-grid,.fields,.row-2,.ct-row,.form-row-2,.quiz-options,.quiz-perks,.quiz-result-grid,.tracker-form,.info-trust{grid-template-columns:minmax(0,1fr)}
 .cat-grid{gap:10px}
 .cat-card,.feat,.use-card,.value-card,.step-card,.what-card,.benefit,.benefit-row,.tile,.cards3>div{padding:18px}
 .pg-hero{padding:12px 0 32px}

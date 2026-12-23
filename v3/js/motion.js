@@ -13,7 +13,7 @@
   function tone() {
     var sel = '.topbar, footer, .kpis-section, .maison-section, .cities-section,' +
               ' .roi-section, .pack-section, .cta-section, .cta-block,' +
-              ' .commission-section, .contact-cta, .map-section, .showroom,' +
+              ' .partenariat-section, .contact-cta, .map-section, .showroom,' +
               ' .cart-overlay, .cat-card.feature, .band-dark, .dark-section, .promo-card.dark';
     var els = document.querySelectorAll(sel);
     for (var i = 0; i < els.length; i++) {

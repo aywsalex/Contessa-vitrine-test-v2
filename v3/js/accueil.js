@@ -1,9 +1,7 @@
-/* Accueil : code du site actuel (quiz, envoi des demandes dans Supabase et le CRM, message de bienvenue), sans modification de logique. */
+
 const SUPABASE_URL  = 'https://ziczsslkzkudxaueqizn.supabase.co';
 const SUPABASE_ANON = '__SUPABASE_ANON_KEY__';
-/* vitesse : la bibliothèque Supabase (jsDelivr) n'est plus chargée en bloquant la page.
-   Elle est demandée quand on en a besoin : après le chargement (temps libre), quand la galerie
-   des installations approche de l'écran, ou à l'envoi d'un formulaire. Même fichier, même version. */
+
 const SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js';
 let sb = null; window.sb = null;
 let sbPromise = null, sbFailed = false;
@@ -95,9 +93,9 @@ const quizRun = new ContessaQuiz({ title: _q('quizQuestionTitle'), sub: _q('quiz
   const t = r.top;
   Object.assign(quizState, { res: r, top: t.fam, total: r.total, doors: r.nb, property: r.a.bien, answers: r.answers.map((x, i) => ({ q: x.q, a: x.label, idx: i })), scores: {} });
   _q('quizResultTitle').textContent = t.n + ' : ' + fmtQ(t.p);
-  _q('quizResultDesc').textContent = r.why(t) + '. Pose par notre équipe, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
+  _q('quizResultDesc').textContent = r.why(t) + '. Pose offerte, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
   _q('quizPick').innerHTML = '<h4>Les modèles qui correspondent</h4><ul>' + r.models.map(m => `<li><a href="/serrure/${m.s}/"><b>${m.n}</b></a><span>${fmtQ(m.p)}</span></li>`).join('') + '</ul>';
-  _q('quizExtras').innerHTML = [[`${t.n} × ${r.nbLabel}`, (r.from ? 'dès ' : '') + fmtQ(t.p * r.nb)], ['Installation', 'Selon la ville et la porte'], ['Garantie', '2 ans']].concat(r.extras).map(e => `<div class="quiz-extra-row"><span>${e[0]}</span><span>${e[1]}</span></div>`).join('');
+  _q('quizExtras').innerHTML = [[`${t.n} × ${r.nbLabel}`, (r.from ? 'dès ' : '') + fmtQ(t.p * r.nb)], ['Installation', 'Offerte'], ['Garantie', '2 ans']].concat(r.extras).map(e => `<div class="quiz-extra-row"><span>${e[0]}</span><span>${e[1]}</span></div>`).join('');
   _q('quizEstimate').textContent = (r.from ? 'dès ' : '') + fmtQ(r.total);
 });
 function resetQuiz(){ quizState.res = null; }
@@ -117,7 +115,7 @@ _q('quizRestart').addEventListener('click', () => {
   showQuizScreen('intro');
 });
 
-/* contact form → Supabase lead + draft devis */
+
 _q('quizContactForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   const errEl = _q('quizContactError');

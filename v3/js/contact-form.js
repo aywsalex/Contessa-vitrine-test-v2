@@ -1,9 +1,4 @@
-/* Contessa — formulaire de rappel de /contact/.
-   Même envoi que le formulaire du quiz (quiz.html) :
-   1) table `leads` (supabase-js, même clé publique), source "contact_page" ;
-   2) table `crm_leads` (lue par le CRM), même ligne que window.crmLead du quiz :
-      source "site", kind "rappel", status "nouveau", note commençant par "[contact]".
-   Anti-robot : champ caché (honeypot) + 3 secondes minimum avant l'envoi. */
+
 (function(){
   "use strict";
   var SB_URL = "https://ziczsslkzkudxaueqizn.supabase.co";

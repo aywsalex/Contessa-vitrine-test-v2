@@ -1,8 +1,4 @@
-/* Compteur de visites contessa.ma -> CRM Contessa (table crm_visits).
-   - page "site" : une ligne par visite (session du navigateur), sans cookie ni donnée personnelle.
-   - page "clic-wa" / "clic-tel" / "clic-maps" : un clic sur un bouton WhatsApp, téléphone ou itinéraire Google Maps (path = page du clic, ref = canal).
-   - window.ctOrigine() : le canal par lequel le visiteur est arrivé la première fois (Google, Instagram, ChatGPT…),
-     gardé 90 jours dans ce navigateur et joint aux demandes envoyées au CRM (extra.canal). (17/12/2026) */
+
 (function(){
   if(/gestion-|\/admin|tracking/.test(location.pathname)) return;
   var U="https://ziczsslkzkudxaueqizn.supabase.co", K="__SUPABASE_ANON_KEY__";
