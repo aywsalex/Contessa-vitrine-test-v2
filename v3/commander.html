@@ -582,7 +582,7 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
     </div>
     <div class="ft-bot">
       <p>© 2026 Contessa · contessa.ma · <span data-t="ft_rights"></span></p>
-      <div class="pays"><span>CMI</span><span>Visa</span><span>Mastercard</span><span data-t="ft_cash"></span><p style="width:100%;margin-top:8px;font-size:11.5px;opacity:.7">Paiement à la pose : espèces, virement, carte bancaire, Apple Pay ou Google Pay via notre terminal de paiement.</p></div>
+      <div class="pays"><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span><span data-t="ft_cash"></span><p style="width:100%;margin-top:8px;font-size:11.5px;opacity:.7">Paiement à la pose : espèces, virement, carte bancaire, Apple Pay ou Google Pay via notre terminal de paiement.</p></div>
     </div>
   </div>
 <div class="legal-links" style="margin-top:14px;font-size:12.5px;opacity:.8;text-align:center"><a href="conditions-de-vente.html">CGV</a> · <a href="garantie.html">Garantie</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></div></footer>
@@ -729,7 +729,7 @@ const DISCOUNT_Q  = 4;
 const FREE_CITY   = /tanger|tangier|طنجة|tétouan|tetouan|تطوان|asilah|أصيلة|cabo\ negro|كابو\ نيغرو|al\ hoceïma|al\ hoceima|الحسيمة|rabat|الرباط|casablanca|الدار\ البيضاء|mohammédia|mohammedia|المحمدية|fès|fez|فاس|fes|meknès|meknes|مكناس|marrakech|مراكش|agadir|أكادير|kénitra|kenitra|القنيطرة|tanja|casa/i;
 const EXTRA_PRICE = { nfc:25, box:200, boxpro:1500 };
 const BADGES      = { i30:"best", x5cam:"airbnb" };   // i30 = le plus vendu · x5cam = l'atout Airbnb
-const POPULAR     = ["x5", "x5cam", "m1pro", "i30"]; // triés du moins cher au plus cher
+const POPULAR     = ["i30", "x5cam", "m1pro", "x5"]; // ordre choisi dans la configuration
 
 /* ── Suivi d'abandon : collez vos identifiants, laissez vide pour désactiver ── */
 const GA4_ID      = "G-BJQE1EVZH7";  // Google Analytics 4 — propriété 15483698288
@@ -795,19 +795,19 @@ const ic = n => ICONS[n] || "";
 
 /* ── produits ── */
 const PRODUCTS = [
-  {id:"i50",price:5000, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale","Paume","Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"i40",price:4000, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale","Paume","Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"i30",price:3500, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale","Paume","Empreinte","Auto-Lock","App","Carte"]},
-  {id:"urus",price:3500, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale","Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"a30",oos:1,price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale","Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"k10",price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale","Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"d5prime",price:2700,cat:"mid",     face:0, cam:0, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"d5slim",price:2600, cat:"mid",     face:0, cam:0, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"m1pro",price:2400, cat:"mid",     face:0, cam:1, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"x5plus",price:1900, cat:"entry",   face:0, cam:0, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"x5cam",price:1800, cat:"entry",   face:0, cam:1, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"x5",price:1600, cat:"entry",   face:0, cam:0, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
-  {id:"x5mini",oos:1,price:1450, cat:"entry",   face:0, cam:0, feats:["Empreinte","Auto-Lock","App","Carte","Code"]},
+  {id:"i50",price:5000, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale", "App", "Auto-Lock"]},
+  {id:"i40",price:4000, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
+  {id:"i30",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
+  {id:"urus",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
+  {id:"a30",oos:1,price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Carte", "App", "Auto-Lock"]},
+  {id:"k10",price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "App", "Auto-Lock"]},
+  {id:"d5prime",price:2700,cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
+  {id:"d5slim",price:2600, cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
+  {id:"m1pro",price:2400, cat:"mid",     face:0, cam:1, feats:["Empreinte", "Carte", "App", "Auto-Lock"]},
+  {id:"x5plus",price:1900, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"x5cam",price:1800, cat:"entry",   face:0, cam:1, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
+  {id:"x5",price:1600, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"x5mini",oos:1,price:1450, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
   {id:"x1",oos:1,price:1100, cat:"entry",   face:0, cam:0, feats:["Empreinte","Clé mécanique","Black / Gold / Gray"]}
 ];
 const NAMES = {i50:"I50",i40:"I40",i30:"I30",urus:"Urus",a30:"A30",k10:"K10",d5prime:"D5 Prime",d5slim:"D5 Slim",m1pro:"M1 Pro",x5plus:"X5 Plus",x5cam:"X5 Cam",x5:"X5",x5mini:"X5 Mini",x1:"X1"};
@@ -826,7 +826,7 @@ const T = {
   eyebrow:"Commande directe",
   h1:"Choisissez votre serrure. <em>On s'occupe du reste.</em>",
   lede:"Ajoutez vos modèles, envoyez la commande sur WhatsApp. On confirme la disponibilité, le délai et la pose dans la foulée — et vous payez à la pose.",
-  oos:"Rupture de stock", oos_cta:"Me prévenir", oos_msg:"Bonjour Contessa, prévenez-moi quand la {m} est de nouveau disponible.", hero_tag:"modèles en stock",
+  oos:"Rupture de stock", oos_cta:"Demander conseil", oos_msg:"Bonjour Contessa, la {m} est en rupture : que me conseillez-vous ?", hero_tag:"modèles en stock",
   g_open:"Trouver mon modèle", g_skip:"Voir le catalogue",
   q_step:"Question {n} sur 3", q_hint:"Cliquez une réponse pour continuer", q_back:"Précédent",
   q_place:"C'est pour quel lieu ?", q_open:"Comment voulez-vous ouvrir la porte ?", q_budget:"Votre budget par porte",
@@ -898,7 +898,7 @@ const T = {
   eyebrow:"طلب مباشر",
   h1:"اختر قفلك. <em>ونحن نتكفل بالباقي.</em>",
   lede:"أضف الموديلات وأرسل الطلب عبر واتساب. نؤكد لك التوفر والمدة والتركيب فورًا — والدفع عند التركيب.",
-  oos:"غير متوفر حاليًا", oos_cta:"أخبروني", oos_msg:"السلام، المرجو إخباري عند توفر {m}.", hero_tag:"موديلاً متوفرًا",
+  oos:"غير متوفر حاليًا", oos_cta:"اطلب نصيحة", oos_msg:"السلام Contessa، {m} غير متوفر: بماذا تنصحونني؟", hero_tag:"موديلاً متوفرًا",
   g_open:"اعثر على قفلي", g_skip:"تصفح الموديلات",
   q_step:"السؤال {n} من 3", q_hint:"اضغط على جواب للمتابعة", q_back:"السابق",
   q_place:"لأي مكان؟", q_open:"كيف تريد فتح الباب؟", q_budget:"ميزانيتك لكل باب",
@@ -970,7 +970,7 @@ const T = {
   eyebrow:"Direct order",
   h1:"Pick your lock. <em>We handle the rest.</em>",
   lede:"Add your models and send the order on WhatsApp. We confirm stock, timing and fitting right away — and you pay at fitting.",
-  oos:"Out of stock", oos_cta:"Tell me", oos_msg:"Hello Contessa, please tell me when the {m} is back in stock.", hero_tag:"models in stock",
+  oos:"Out of stock", oos_cta:"Ask for advice", oos_msg:"Hello Contessa, the {m} is out of stock: what do you recommend?", hero_tag:"models in stock",
   g_open:"Find my model", g_skip:"Browse the range",
   q_step:"Question {n} of 3", q_hint:"Tap an answer to continue", q_back:"Back",
   q_place:"Where is it for?", q_open:"How do you want to open the door?", q_budget:"Your budget per door",
@@ -995,7 +995,7 @@ const T = {
   ex_bell:"Add a video doorbell", ex_bell_sub:"We'll advise the model and price on WhatsApp.",
   inst:"Installation by our technicians",
   inst_free:"Free in our 13 cities, door adaptation included.",
-  inst_paid:"Fee confirmed with you before we come. Outside our cities, our team sends you a personal quote.",
+  inst_paid:"Outside our cities, our team sends you a personal quote.",
   yourinfo:"Add address and a note",
   l_first:"First name *", l_name:"Last name *", l_phone:"Phone *", l_city:"City", l_addr:"Address", l_note:"Note",
   send:"Order on WhatsApp", dockcta:"My cart", call:"Call us",
@@ -1031,7 +1031,7 @@ const T = {
   wa_install:"Installation", wa_no:"No", wa_free:"free", wa_quote:"to confirm",
   wa_client:"Customer", wa_phone:"Phone", wa_city:"City", wa_addr:"Address", wa_note:"Note",
   wa_sub:"Subtotal", wa_disc:"Discount", wa_total:"Total",
-  feats:{"Reconnaissance faciale":"Reconnaissance faciale","Paume":"Paume","Empreinte":"Empreinte","Auto-Lock":"Auto-Lock","App":"App","Carte":"Card","Code":"Code","Clé mécanique":"Mechanical key","Black / Gold / Gray":"Black / Gold / Gray"},
+  feats:{"Reconnaissance faciale":"Face recognition","Paume":"Palm","Empreinte":"Fingerprint","Auto-Lock":"Auto-Lock","App":"App","Carte":"Card","Code":"Code","Clé mécanique":"Mechanical key","Black / Gold / Gray":"Black / Gold / Gray"},
   tiers:{premium:"Ultra Premium",mid:"Prestige",entry:"Signature"},
   tags:{i50:"The top of the collection — face and palm recognition.",i40:"Face ID, fingerprint and full control from the app.",i30:"Every keyless entry method, plus a mechanical backup key.",urus:"Opens at a glance, with voice call to your visitors.",a30:"Large touch screen, face recognition and remote management.",k10:"Modern design, large screen, instant access.",d5prime:"Slim and elegant, opens at the touch of a finger.",d5slim:"Quiet elegance that blends into the door.",m1pro:"Premium access with built-in monitoring.",x5plus:"All the features, with a stronger presence on the door.",x5cam:"Built-in camera: guests let themselves in, you see who arrives.",x5:"Smart lock essentials at the right price.",x5mini:"Compact and discreet for modern interiors.",x1:"Fingerprint and mechanical key — the refined entry model."}
  }
@@ -1171,7 +1171,7 @@ function applyLang(){
 function sortedByPrice(arr){ return arr.slice().sort((a,b)=>a.price-b.price); }
 function visible(){
   if(reco) return PRODUCTS.filter(p=>reco.indexOf(p.id)>-1).sort((a,b)=>reco.indexOf(a.id)-reco.indexOf(b.id));
-  if(filter==="pop") return sortedByPrice(PRODUCTS.filter(p=>POPULAR.indexOf(p.id)>-1));
+  if(filter==="pop") return POPULAR.map(i=>PRODUCTS.find(p=>p.id===i)).filter(Boolean);
   if(filter==="all") return sortedByPrice(PRODUCTS);
   return sortedByPrice(PRODUCTS.filter(p=>p.cat===filter));
 }
@@ -1205,6 +1205,7 @@ const lockCount = () => locks().reduce((a,i)=>a+i.n,0);
 const lockSub = () => locks().reduce((a,i)=>a+i.sum,0);
 const exCount = () => Object.keys(ex).reduce((a,k)=>a+ex[k],0);
 const exSub = () => Object.keys(ex).reduce((a,k)=>a+ex[k]*EXTRA_PRICE[k],0);
+try{ const W=JSON.parse(localStorage.getItem("contessa_wishlist_v1")||"[]"); if(!Object.keys(qty).some(k=>qty[k]>0)) W.forEach(x=>{ const i=String(x.slug||"").replace(/-/g,""), n=Math.max(0,x.qty|0), p=PRODUCTS.find(p=>p.id===i&&!p.oos); if(p) qty[i]=n; else { const e={tagnfc:"nfc",lockboxmanuel:"box",lockboxpro:"boxpro"}[i]; if(e) ex[e]=n; } }); }catch(e){}
 const OF = window.ContessaOffres; let offreChoix = '', parrain = false;
 const idOf = k => ({x5mini:'x5-mini',x5cam:'x5-cam',x5plus:'x5-plus',m1pro:'m1-pro',d5slim:'d5-slim',d5prime:'d5-prime'})[k] || k;
 const offre = () => OF.calc(PRODUCTS.filter(p=>qty[p.id]>0&&!p.oos).map(p=>({s:idOf(p.id),n:NAMES[p.id],p:p.price,q:qty[p.id],g:1})), offreChoix, parrain);
@@ -1257,7 +1258,7 @@ function renderOrder(){
 /* panier vide : on montre le modèle que la page désigne comme « le plus vendu » (BADGES)
    et les autres « plus vendues » (POPULAR), avec leurs prix de PRODUCTS. Rien n'est ajouté au panier sans clic. */
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-offre]'); if(b){ offreChoix=b.dataset.offre; renderOrder(); } });
-document.addEventListener('change',e=>{ if(e.target.id==='ofP'){ parrain=e.target.checked; offreChoix=parrain?'parrainage':''; renderOrder(); } });
+document.addEventListener('change',e=>{ if(e.target.id==='ofP'){ parrain=e.target.checked; offreChoix=''; renderOrder(); } });
 function emptyPick(d){
   const topId = Object.keys(BADGES).filter(k=>BADGES[k]==="best")[0];
   const top = PRODUCTS.filter(p=>p.id===topId)[0];

@@ -134,3 +134,6 @@ footer .h4{font-family:var(--head);color:#fff;font-size:14px;letter-spacing:.08e
 .camp{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:56px;align-items:center}.camp-im{background:#F4F1EA;border-radius:22px;padding:24px}.camp-im img{width:100%;height:auto;mix-blend-mode:multiply}.camp .pprice{font-size:44px}.camp-l{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}@media(max-width:800px){.camp{grid-template-columns:1fr;gap:26px}.camp-im{max-width:300px;margin:auto}}
 .o4b{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}.o4 .o4b .btn+.btn{margin:0}
 .testi-card footer{padding-bottom:0!important;margin:0!important}
+.rel .oos,.fam-card .oos,.card .oos,.mcard .oos{width:max-content;max-width:100%;align-self:flex-start;justify-self:start}
+.dr-order[hidden]{display:none}
+section.alt.group{padding-inline:max(16px,calc(50vw - 576px))!important}

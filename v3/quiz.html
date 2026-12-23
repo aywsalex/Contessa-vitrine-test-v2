@@ -207,7 +207,7 @@ const run = new ContessaQuiz({ title: $('#qTitle'), sub: $('#qSub'), step: $('#s
   $('#resTag').textContent = 'Notre recommandation';
   $('#resTitle').textContent = t.n + ' : ' + fmt(t.p);
   $('#resDesc').textContent = r.why(t) + '. Pose offerte, garantie 2 ans, paiement à la pose.' + (r.door === 'nsp' ? ' Envoyez-nous une photo de la porte pour confirmer.' : '');
-  $('#resModels').innerHTML = r.models.map(m => `<a class="quiz-result-model" href="${contessaProductUrl(m.s)}"><strong>${m.n}</strong><span>${fmt(m.p)}</span></a>`).join('');
+  $('#resModels').innerHTML = r.models.map(m => `<a class="quiz-result-model" href="${contessaProductUrl(m.s)}"><strong>${m.n}</strong><span>${fmt(ContessaOffres.prix(m.s,m.p))}</span></a>`).join('');
   $('#resEstimate').innerHTML = 'Budget estimé pour ' + r.nbLabel + (r.extras.length ? ' avec ' + r.extras.map(e => e[0]).join(', ') : '') + ' : <strong>' + (r.from ? 'dès ' : '') + fmt(r.total) + '</strong>, pose comprise.';
   show('result');
 });
