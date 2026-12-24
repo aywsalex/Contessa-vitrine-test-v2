@@ -137,3 +137,6 @@ footer .h4{font-family:var(--head);color:#fff;font-size:14px;letter-spacing:.08e
 .rel .oos,.fam-card .oos,.card .oos,.mcard .oos{width:max-content;max-width:100%;align-self:flex-start;justify-self:start}
 .dr-order[hidden]{display:none}
 section.alt.group{padding-inline:max(16px,calc(50vw - 576px))!important}
+/* logo C + point : même sens dans les trois langues */
+.logo{direction:ltr}.burger{flex:none}@media(max-width:350px){header.site .logo{font-size:20px}header.site .wrap{gap:8px;padding:0 10px}}
+.hdr-actions :is(button,a)>svg{flex:none}@media(min-width:981px){header.site .wrap{gap:14px}@media(max-width:1320px){header.site .logo{font-size:24px}}header.site nav.main{gap:4px;margin-left:10px;margin-right:0}html:not([lang^=fr]) header.site nav.main{gap:14px}header.site .hdr-actions{gap:8px;margin-left:auto}[dir=rtl] header.site nav.main{margin:0 10px 0 0}[dir=rtl] header.site .hdr-actions{margin:0 auto 0 0}}
