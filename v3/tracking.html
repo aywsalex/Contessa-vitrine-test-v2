@@ -296,7 +296,7 @@ function versSuivi(d){
     created_at: d.date, status,
     items: (d.produits || []).map(c => ({ name: c.name || c.label || c.id, qty: c.qty || 1, price_dhs: Number(c.price || 0) })),
     total_dhs: total,
-    payment_status: d.reste != null && reste <= 0 ? 'paid' : (reste < total ? 'partial' : 'unpaid'),
+    payment_status: status === 'pending' ? 'unpaid' : reste <= 0 ? 'paid' : (reste < total ? 'partial' : 'unpaid'),
     installed_at: status === 'installed' ? d.date_pose : null
   };
 }

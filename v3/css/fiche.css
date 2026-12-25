@@ -220,3 +220,4 @@ body:has(.sbar .waI) .wa{display:none}
 .fp .ways.n8,.fp .ways.n7{grid-template-columns:repeat(4,1fr)}
 @media(max-width:900px){.fp .ways.n8,.fp .ways.n7{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.fp .choix{grid-template-columns:1fr}.fp .cmp.duo2 th,.fp .cmp.duo2 td{padding:11px 8px;font-size:13.5px;hyphens:auto}.fp .cmp.duo2 th:first-child,.fp .cmp.duo2 td:first-child{width:27%;font-size:12.5px}}
+@media(max-width:345px){.sbar .in{gap:8px!important;padding-inline:12px!important}.sbar .btn{padding-inline:10px!important;font-size:13px!important}.sbar .pp{font-size:15px}}
