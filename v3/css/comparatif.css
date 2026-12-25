@@ -102,3 +102,4 @@ main.wrap>section.cx{padding-block:22px 36px!important}
 @media(prefers-reduced-motion:reduce){.cx-need button,.cx-sw i,.cx-sw i::after{transition:none}}
 
 .cx-head h1 .eyebrow{display:block;font-family:inherit;line-height:1.4}
+.cx-fr{font-weight:400;font-size:12px;opacity:.85}

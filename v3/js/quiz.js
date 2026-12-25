@@ -30,7 +30,10 @@ function pick(a){
 /* u : éléments de la page {title,sub,step,bar,opts,back}, done(resultat) */
 function Quiz(u,done){
   var a={},i=0,log=[];
-  function put(k,v,label){a[k]=v;log[i]={q:Q[i].t,label:label};i++;if(i>=Q.length)finish();else render()}
+  function mes(t,v){if(window.ctEvt)window.ctEvt(t,v)}
+  var MQ={budget:'budget',porte:'porte',fonctions:'fonction',nb:'portes'},mis=false,fini=false;
+  addEventListener('pagehide',function(){if(mis&&!fini)mes('quiz_abandon',{etape:i+1})});
+  function put(k,v,label){if(!mis){mis=true;mes('quiz_debut',{})}if(MQ[k])mes('quiz_reponse',{q:MQ[k],a:Array.isArray(v)&&k!=="budget"?v.join('+').slice(0,80):String(label).slice(0,80)});a[k]=v;log[i]={q:Q[i].t,label:label};i++;if(i>=Q.length)finish();else render()}
   function opt(l,txt,extra,on){return'<button type="button" class="quiz-option"'+(on===undefined?'':' aria-pressed="'+on+'"')+'><span class="quiz-letter">'+l+'</span><span class="quiz-text">'+esc(txt)+(extra?'<small>'+extra+'</small>':'')+'</span></button>'}
   function render(){
     var q=Q[i],L='ABCDEFG';u.title.textContent=q.t;if(u.sub){u.sub.textContent=q.s||'';u.sub.hidden=!q.s}
@@ -60,6 +63,7 @@ function Quiz(u,done){
     if(a.acc.indexOf('lockbox')>-1){ex.push(['Lockbox Pro','1 500 Dhs']);tot+=1500}
     if(a.acc.indexOf('tags')>-1){ex.push(['Tags supplémentaires (×4)','100 Dhs']);tot+=100}
     if(a.acc.indexOf('sonnette')>-1)ex.push(['Caméra ou sonnette','Sur devis']);
+    fini=true;mes('quiz_fin',{reco:l.map(function(m){return m.s})});
     done({models:l,top:t,nb:n,nbLabel:log[2].label,from:n===3||n===6,extras:ex,total:tot,a:a,answers:log.slice(),fam:t.fam,door:a.porte,
       why:function(m){return m.f.map(function(f){return LAB[f]}).join(', ')}})}
   this.start=function(){a={};i=0;log=[];render()};
