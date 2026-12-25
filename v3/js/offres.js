@@ -2,7 +2,7 @@
    Aucune offre ne se cumule avec une autre : le client voit celles auxquelles il a droit et en garde une seule. */
 (function(){
 'use strict';
-var C={"min": 4, "pct": 10, "parr": 200, "camp": []};
+var C={"min": 4, "pct": 10, "parr": 200, "camp": [{"s": "k10", "r": 3150, "d": 1798156800000, "f": 4102444800000}]};
 var L=(document.documentElement.lang||'fr').slice(0,2);
 var T={fr:{q:'−{p} % dès {m} serrures',promo:'Prix promo {n}',parr:'Parrainage nouveau client, à valider',pack:'Pack au prix spécial, non cumulable avec une autre offre',autre:'Autre offre possible',choisir:'Choisir',aucune:'Sans offre',near:'Encore une serrure et vous avez −{p} % sur toutes.',une:'Une seule offre par commande.',par:'Je suis nouveau client et recommandé par un client Contessa',nomP:'Nom du client Contessa qui me recommande :',deja:'Parrainage déjà demandé depuis cet appareil. Notre équipe vous répond sur WhatsApp.'},
 en:{q:'{p}% off from {m} locks',promo:'{n} promo price',parr:'New customer referral, to be confirmed',pack:'Pack at a special price, not combinable with another offer',autre:'Other offer available',choisir:'Choose',aucune:'No offer',near:'One more lock and you get {p}% off all of them.',une:'One offer per order.',par:'I am a new customer, recommended by a Contessa customer',nomP:'Name of the Contessa customer who recommended me:',deja:'Referral already requested from this device. Our team will reply on WhatsApp.'},

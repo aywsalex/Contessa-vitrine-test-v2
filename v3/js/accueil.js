@@ -158,7 +158,7 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
   await loadSb(true);
   if (sb) {
     try {
-      const { data, error } = await sb.from('leads').insert({
+      const { error } = await sb.from('leads').insert({
         name,
         phone,
         email: email || null,
@@ -169,12 +169,12 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
         recommended_family: quizState.top,
         estimated_total_dhs: quizState.total,
         status: 'new'
-      }).select().single();
-      if (error) { leadError = error.message; }
-      else { leadId = data?.id; }
-      crmLead({ kind:'quiz', page:'accueil/quiz', name, phone, email, city,
+      });
+      if (error) console.warn('[leads]', error.message);
+      const okCrm = await crmLead({ kind:'quiz', page:'accueil/quiz', name, phone, email, city,
         note: 'Bien : ' + (quizState.property||'') + ' · Reco : ' + quizState.res.top.n + ' · Estimation : ' + (quizState.total||0) + ' Dhs',
         quiz: { property: quizState.property, reco: quizState.res.top.n, total: quizState.total, answers: quiz_answers }, cart_total: quizState.total||0 });
+      if (!okCrm) leadError = 'La demande n’est pas partie.';
     } catch (err) {
       leadError = err.message || 'Erreur réseau.';
     }
@@ -188,34 +188,13 @@ _q('quizContactForm').addEventListener('submit', async (e) => {
   submitBtn.textContent = 'Envoyer mon devis';
 
   if (leadError) {
-    errEl.textContent = 'Erreur d\'envoi : ' + leadError + ' Vous pouvez nous contacter sur WhatsApp.';
+    errEl.textContent = leadError + ' Écrivez-nous sur WhatsApp : nous avons votre récapitulatif prêt à envoyer.';
     errEl.removeAttribute('hidden');
     // still show success-with-WA-fallback after a short pause
     setTimeout(showSuccessFallback, 600);
     return;
   }
 
-  // try to create a draft devis with the lead's items/total too — non-blocking
-  try {
-    if (sb && leadId) {
-      const t = quizState.res.top;
-      const items = [{ product_slug: t.s, name: `${t.n} × ${quizState.doors} porte${quizState.doors > 1 ? 's' : ''}`, qty: quizState.doors, unit_price_dhs: t.p, total_dhs: t.p * quizState.doors }];
-      await sb.from('devis').insert({
-        lead_id: leadId,
-        client_name: name,
-        client_phone: phone,
-        client_email: email || null,
-        client_city: city,
-        property_type: quizState.property,
-        items,
-        subtotal_dhs: quizState.total,
-        total_dhs: quizState.total,
-        status: 'new',
-        valid_until: new Date(Date.now() + 30*24*3600*1000).toISOString().slice(0,10),
-        notes_to_client: 'Devis généré automatiquement depuis le quiz du site.'
-      });
-    }
-  } catch (e) { /* draft devis is best-effort */ }
 
   // success
   localStorage.setItem('contessa_quiz_done', '1');

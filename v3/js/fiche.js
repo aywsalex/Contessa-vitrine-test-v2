@@ -23,7 +23,7 @@ var buy=$('#buyBtn'),sbar=$('#sbar'),q=1,qv=$('#qV'),city=$('#city'),eta=$('#eta
 function adds(){return $$('#addons input').filter(function(c){return c.checked})}
 function unit(){return OF?OF.prix(slug,base):base}
 function up(){
-  if(!buy)return;var t=unit()*q+adds().reduce(function(a,c){return a+(+c.dataset.p)},0);
+  if(!buy)return;var R=OF&&OF.calc?OF.calc([{s:slug,n:slug,p:base,q:q,g:/^(lockbox|tag)/.test(slug)?0:1}]):null,t=(R?R.total:unit()*q)+adds().reduce(function(a,c){return a+(+c.dataset.p)},0);
   qv.textContent=q;buy.textContent=T.add+' · '+fmt(t);
   var w=$('#buyWa'),x=[];if(!w._b)w._b=w.getAttribute('href');
   if(q>1)x.push(T.q+' : '+q);var o=adds().map(function(c){return c.closest('.addon').querySelector('.t').firstChild.textContent.trim()});if(o.length)x.push(T.o+' : '+o.join(', '));if(city&&touched&&city.value!=='_')x.push(T.c+' : '+city.value);
