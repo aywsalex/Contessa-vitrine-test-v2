@@ -214,3 +214,9 @@ body:has(.sbar.on) .wa{bottom:92px}
 .fp .sp-g summary:after,.fp .fq summary:after{transform:none!important}
 .fp .opt-l+.addons{margin-top:0}.fp p.opt-l{margin:20px 0 8px}
 body:has(.sbar .waI) .wa{display:none}
+/* laquelle choisir : deux modèles proches */
+.fp #choisir{scroll-margin-top:90px}.fp .cmp.duo2{min-width:0;table-layout:fixed}.fp .cmp.duo2 th:first-child,.fp .cmp.duo2 td:first-child{min-width:0;width:26%}.fp .cmp.duo2 td{vertical-align:top;line-height:1.45}
+.fp .choix{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.fp .choix ul{margin:10px 0 0;padding-inline-start:18px;display:grid;gap:7px;color:var(--slate);list-style:disc}.fp .cx{background:#fff;border-radius:14px;padding:22px 24px;box-shadow:0 0 0 1px var(--line)}.fp .cx h3{margin:0;font-size:18px}
+.fp .ways.n8,.fp .ways.n7{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.fp .ways.n8,.fp .ways.n7{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.fp .choix{grid-template-columns:1fr}.fp .cmp.duo2 th,.fp .cmp.duo2 td{padding:11px 8px;font-size:13.5px;hyphens:auto}.fp .cmp.duo2 th:first-child,.fp .cmp.duo2 td:first-child{width:27%;font-size:12.5px}}

@@ -53,12 +53,13 @@ function render(){
     else if(R.presque)h+='<p class="of-n">'+OF.tx('near',{p:OF.cfg.pct})+'</p>';
     R.offres.filter(function(o){return o!==R.choisie}).forEach(function(o){h+='<div class="of"><span>'+OF.nom(o)+' : −'+fmt(o.eco)+'</span><button type="button" data-of="'+o.id+'">'+OF.tx('choisir')+'</button></div>'});
     if(R.offres.length>1)h+='<p class="of-n">'+OF.tx('une')+'</p>';
-    if(OF.cfg.parr&&R.serrures)h+='<label class="of-p"><input type="checkbox" id="ofP"'+(ch.p?' checked':'')+'> '+OF.tx('par')+' (−'+fmt(OF.cfg.parr)+')</label>';
+    if(OF.cfg.parr&&R.serrures)h+=OF.deja()&&!ch.p?'<p class="of-n">'+OF.tx('deja')+'</p>':'<label class="of-p"><input type="checkbox" id="ofP"'+(ch.p?' checked':'')+'> '+OF.tx('par')+' (−'+fmt(OF.cfg.parr)+')</label>';
   }
   ok.hidden=!h;ok.innerHTML=h;
-  $('#drCheckout').href=wa(T.msg+'\n'+lines(a)+(R.choisie?'\n'+OF.nom(R.choisie)+' : −'+fmt(R.eco):'')+'\n'+T.tot+': '+fmt(R.total)+'\n'+T.city+' '+ville())}
+  $('#drCheckout').href=wa(T.msg+'\n'+lines(a)+(R.choisie?'\n'+OF.nom(R.choisie)+' : −'+fmt(R.eco)+(R.choisie.id==='parrainage'?'\n'+OF.tx('nomP')+' ':''):'')+'\n'+T.tot+': '+fmt(R.total)+'\n'+T.city+' '+ville())}
 function ville(){try{var v=localStorage.getItem('contessa-city')||'';return v==='_'?'':v}catch(e){return''}}
 on($('#codeOk'),'click',function(e){var b=e.target.closest('[data-of]');if(!b)return;var c=choix();c.o=b.dataset.of;choix(c);render()});
+on($('#drCheckout'),'click',function(){var c=choix(),r=OF.calc(li(get()),c.o,c.p);if(r.choisie&&r.choisie.id==='parrainage'){OF.deja(1);c.p=false;c.o='';choix(c);setTimeout(render,400)}});
 on($('#codeOk'),'change',function(e){if(e.target.id!=='ofP')return;var c=choix();c.p=e.target.checked;c.o='';choix(c);render();var n=$('#ofP');n&&n.focus()});
 on(body,'click',function(e){var b=e.target.closest('[data-q]');if(!b)return;var a=get(),i=a.findIndex(function(x){return x.slug===b.dataset.s}),q=+b.dataset.q;if(i<0)return;if(!q)a.splice(i,1);else{a[i].qty=(a[i].qty||1)+q;if(a[i].qty<1)a.splice(i,1)}set(a)});
 function openCart(){if(drawer.classList.contains('on'))return;drawer.classList.add('on');ov.classList.add('on');drawer.setAttribute('aria-hidden','false');trap(drawer,closeCart)}

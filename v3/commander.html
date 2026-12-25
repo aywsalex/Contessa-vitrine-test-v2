@@ -582,7 +582,7 @@ input,select,textarea{font-size:16px!important;border-color:#8A94A6!important;mi
     </div>
     <div class="ft-bot">
       <p>© 2026 Contessa · contessa.ma · <span data-t="ft_rights"></span></p>
-      <div class="pays"><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span><span data-t="ft_cash"></span><p style="width:100%;margin-top:8px;font-size:11.5px;opacity:.7">Paiement à la pose : espèces, virement, carte bancaire, Apple Pay ou Google Pay via notre terminal de paiement.</p></div>
+      <div class="pays"><span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span><span data-t="ft_cash"></span><p style="width:100%;margin-top:8px;font-size:11.5px;opacity:.7">Paiement à la pose : espèces, virement, carte Visa ou Mastercard, Apple Pay ou Google Pay via notre terminal de paiement.</p></div>
     </div>
   </div>
 <div class="legal-links" style="margin-top:14px;font-size:12.5px;opacity:.8;text-align:center"><a href="conditions-de-vente.html">CGV</a> · <a href="garantie.html">Garantie</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a></div></footer>
@@ -729,7 +729,7 @@ const DISCOUNT_Q  = 4;
 const FREE_CITY   = /tanger|tangier|طنجة|tétouan|tetouan|تطوان|asilah|أصيلة|cabo\ negro|كابو\ نيغرو|al\ hoceïma|al\ hoceima|الحسيمة|rabat|الرباط|casablanca|الدار\ البيضاء|mohammédia|mohammedia|المحمدية|fès|fez|فاس|fes|meknès|meknes|مكناس|marrakech|مراكش|agadir|أكادير|kénitra|kenitra|القنيطرة|tanja|casa/i;
 const EXTRA_PRICE = { nfc:25, box:200, boxpro:1500 };
 const BADGES      = { i30:"best", x5cam:"airbnb" };   // i30 = le plus vendu · x5cam = l'atout Airbnb
-const POPULAR     = ["i30", "x5cam", "m1pro", "x5"]; // ordre choisi dans la configuration
+const POPULAR     = ["i30", "m1pro", "x5cam", "x5"]; // ordre choisi dans la configuration
 
 /* ── Suivi d'abandon : collez vos identifiants, laissez vide pour désactiver ── */
 const GA4_ID      = "G-BJQE1EVZH7";  // Google Analytics 4 — propriété 15483698288
@@ -795,17 +795,17 @@ const ic = n => ICONS[n] || "";
 
 /* ── produits ── */
 const PRODUCTS = [
-  {id:"i50",price:5000, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale", "App", "Auto-Lock"]},
-  {id:"i40",price:4000, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
-  {id:"i30",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
-  {id:"urus",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "App", "Auto-Lock"]},
-  {id:"a30",oos:1,price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Carte", "App", "Auto-Lock"]},
-  {id:"k10",price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "App", "Auto-Lock"]},
-  {id:"d5prime",price:2700,cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
-  {id:"d5slim",price:2600, cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
-  {id:"m1pro",price:2400, cat:"mid",     face:0, cam:1, feats:["Empreinte", "Carte", "App", "Auto-Lock"]},
+  {id:"i50",price:5000, cat:"premium", face:1, cam:1, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"i40",price:4000, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"i30",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"urus",price:3500, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"a30",oos:1,price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"k10",price:3400, cat:"premium", face:1, cam:0, feats:["Reconnaissance faciale", "Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"d5prime",price:2700,cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"d5slim",price:2600, cat:"mid",     face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
+  {id:"m1pro",price:2400, cat:"mid",     face:0, cam:1, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
   {id:"x5plus",price:1900, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
-  {id:"x5cam",price:1800, cat:"entry",   face:0, cam:1, feats:["Empreinte", "Code", "App", "Auto-Lock"]},
+  {id:"x5cam",price:1800, cat:"entry",   face:0, cam:1, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
   {id:"x5",price:1600, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
   {id:"x5mini",oos:1,price:1450, cat:"entry",   face:0, cam:0, feats:["Empreinte", "Code", "Carte", "App", "Auto-Lock"]},
   {id:"x1",oos:1,price:1100, cat:"entry",   face:0, cam:0, feats:["Empreinte","Clé mécanique","Black / Gold / Gray"]}
@@ -1223,7 +1223,7 @@ function renderOrder(){
     Object.keys(ex).forEach(k=>{
       if(ex[k]>0) html += '<div class="line"><b>'+d["ex_"+k]+'<em>× '+ex[k]+'</em></b><span>'+fmt(ex[k]*EXTRA_PRICE[k])+' Dhs</span></div>';
     });
-    { const R = offre(); if(R.choisie) html += '<div class="line disc"><b>'+OF.nom(R.choisie,lang)+'</b><span>−'+fmt(R.eco)+' Dhs</span></div>'; R.offres.filter(o=>o!==R.choisie).forEach(o=>{ html += '<div class="line"><b style="font-weight:500">'+OF.nom(o,lang)+' : −'+fmt(o.eco)+'</b><button type="button" data-offre="'+o.id+'" style="text-decoration:underline;font-weight:600;min-height:32px">'+OF.tx('choisir',null,lang)+'</button></div>'; }); if(OF.cfg.parr) html += '<label style="display:flex;gap:8px;align-items:center;font-size:.8rem;padding:8px 0;cursor:pointer"><input type="checkbox" id="ofP"'+(parrain?' checked':'')+'> '+OF.tx('par',null,lang)+' (−'+fmt(OF.cfg.parr)+' Dhs)</label>'; if(R.offres.length>1) html += '<p style="font-size:.76rem;opacity:.75">'+OF.tx('une',null,lang)+'</p>'; }
+    { const R = offre(); if(R.choisie) html += '<div class="line disc"><b>'+OF.nom(R.choisie,lang)+'</b><span>−'+fmt(R.eco)+' Dhs</span></div>'; R.offres.filter(o=>o!==R.choisie).forEach(o=>{ html += '<div class="line"><b style="font-weight:500">'+OF.nom(o,lang)+' : −'+fmt(o.eco)+'</b><button type="button" data-offre="'+o.id+'" style="text-decoration:underline;font-weight:600;min-height:32px">'+OF.tx('choisir',null,lang)+'</button></div>'; }); if(OF.cfg.parr && lockCount()>0) html += OF.deja() && !parrain ? '<p style="font-size:.8rem;padding:8px 0">'+OF.tx('deja',null,lang)+'</p>' : '<label style="display:flex;gap:8px;align-items:center;font-size:.8rem;padding:8px 0;cursor:pointer"><input type="checkbox" id="ofP"'+(parrain?' checked':'')+'> '+OF.tx('par',null,lang)+' (−'+fmt(OF.cfg.parr)+' Dhs)</label>'; if(R.offres.length>1) html += '<p style="font-size:.76rem;opacity:.75">'+OF.tx('une',null,lang)+'</p>'; }
     if($("#install").checked) html += '<div class="line free"><b>'+d.installline+'</b><span>'+(installFree()? d.free : d.wa_quote)+'</span></div>';
   }
   $("#lines").innerHTML = html;
@@ -1287,7 +1287,7 @@ function waLink(){
   L.push("");
   if(discount()>0){
     L.push(d.wa_sub+": "+fmt(lockSub()+exSub())+" Dhs");
-    L.push(OF.nom(offre().choisie,lang)+": −"+fmt(discount())+" Dhs");
+    L.push(OF.nom(offre().choisie,lang)+": −"+fmt(discount())+" Dhs"); if(offre().choisie.id==='parrainage') L.push(OF.tx('nomP',null,lang)+" ");
   }
   L.push("*"+d.wa_total+": "+fmt(grand())+" Dhs*");
   L.push(d.wa_install+": "+($("#install").checked ? (installFree()? d.wa_free : d.wa_quote) : d.wa_no));
@@ -1511,6 +1511,7 @@ $("#moreBox").addEventListener("toggle", ()=>{ if($("#moreBox").open) track("det
 $("#callForm").addEventListener("submit", submitCallback);
 $("#send").addEventListener("click", e=>{
   if($("#send").getAttribute("aria-disabled")==="true"){ e.preventDefault(); return; }
+  if(offre().choisie && offre().choisie.id==='parrainage') OF.deja(1);
   track("whatsapp_click", {value:grand()});
   sendToCrm("commande");
 });
