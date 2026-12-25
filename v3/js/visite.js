@@ -17,6 +17,9 @@
     if(!r||/contessa\.ma/i.test(r)) return "direct";
     return "autre-site";
   }
+  var campagne=((utm.match(/[?&]utm_campaign=([^&]*)/)||[])[1]||""); try{ campagne=decodeURIComponent(campagne.replace(/\+/g," ")).slice(0,80); }catch(e){}
+  try{ if(campagne) sessionStorage.setItem("ct_camp",campagne); else campagne=sessionStorage.getItem("ct_camp")||""; }catch(e){}
+  try{ if(/[?&]ct_test=1/.test(location.search)) localStorage.setItem("ct_test","1"); if(/[?&]ct_test=0/.test(location.search)) localStorage.removeItem("ct_test"); }catch(e){}
   var ici=canalDe(ref,utm), interne=/contessa\.ma/i.test(ref);
   var store; try{ store=window.localStorage; }catch(e){ store=null; }
   var orig=null;
@@ -24,14 +27,14 @@
   if(orig && (Date.now()-(+orig.t||0))>90*864e5) orig=null;
   if(!orig && !interne){
     var host=(ref.match(/^https?:\/\/([^\/]+)/)||[])[1]||"";
-    orig={canal:ici, ref:host, landing:location.pathname.slice(0,120), t:Date.now()};
+    orig={canal:ici, ref:host, landing:location.pathname.slice(0,120), t:Date.now(), camp:campagne};
     try{ store&&store.setItem("ct_origine",JSON.stringify(orig)); }catch(e){}
   }
   var session=ici;
   try{ if(interne) session=sessionStorage.getItem("ct_canal")||ici; else sessionStorage.setItem("ct_canal",ici); }catch(e){}
   window.ctOrigine=function(){
     if(!orig) return null;
-    return { canal: orig.canal, origine: { canal: orig.canal, ref: orig.ref, landing: orig.landing, date: new Date(+orig.t).toISOString().slice(0,10), session: session } };
+    return { canal: orig.canal, campagne: campagne || orig.camp || null, origine: { canal: orig.canal, ref: orig.ref, landing: orig.landing, date: new Date(+orig.t).toISOString().slice(0,10), session: session } };
   };
   function post(body){ try{ fetch(U+"/rest/v1/crm_visits",{method:"POST",headers:{"Content-Type":"application/json","apikey":K,"Authorization":"Bearer "+K,"Prefer":"return=minimal"},body:JSON.stringify(body),keepalive:true}).catch(function(){}); }catch(e){} }
   /* une visite par session, comme avant */
