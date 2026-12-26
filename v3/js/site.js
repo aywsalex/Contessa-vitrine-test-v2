@@ -14,7 +14,7 @@ function fmt(n){var s=String(n).replace(/\B(?=(\d{3})+$)/g,L==='en'?',':L==='ar'
 function wa(t){return'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
 function by(s){return P.filter(function(p){return p.s===s})[0]}
 function url(p){if(p.u)return p.u;return((L!=='fr'&&p.i)?L+'-smart-lock-':'serrure-')+p.s+'.html'}
-function pic(p){return p.im||p.g?'<img src="img/produits/'+(p.im||p.s)+'-w.webp" alt="" width="54" height="72" loading="lazy">':'<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#'+(p.s==='tag-nfc'?'lock-tag':'lock-box')+'"/></svg>'}
+function pic(p){return p.im||p.g?'<img src="img/produits/'+(p.im||p.s)+'-240.webp" alt="" width="54" height="72" loading="lazy">':'<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#'+(p.s==='tag-nfc'?'lock-tag':'lock-box')+'"/></svg>'}
 function on(e,k,f){if(e)e.addEventListener(k,f)}
 
 /* fenêtres : focus gardé à l'intérieur, rendu à la fermeture */
@@ -86,6 +86,8 @@ function sOpen(o){sw.hidden=!o;sb.setAttribute('aria-expanded',String(o));if(o){
 if(sb){on(sb,'click',function(){sOpen(sw.hidden)});on($('#srchX'),'click',function(){sOpen(false);sb.focus()});on(si,'input',function(){find(si.value);clearTimeout(si._t);si._t=setTimeout(function(){var q=si.value.trim();if(q.length>1&&window.ctEvt)window.ctEvt('recherche',{q:q.slice(0,80),n:sr.querySelectorAll('.sr').length})},1200)});on(si,'keydown',function(e){if(e.key==='Enter'){var a=$('.sr',sr);if(a)a.click()}});on(D,'keydown',function(e){if(e.key==='Escape'&&!sw.hidden){sOpen(false);sb.focus()}});on(D,'click',function(e){if(!sw.hidden&&!e.target.closest('#srch')&&!e.target.closest('#srchBtn'))sOpen(false)})}
 
 /* nombre de modèles par catégorie */
+/* photos du menu Boutique : au premier passage sur le menu */
+$$('.mega-wrap').forEach(function(w){function ph(){$$('.mi',w).forEach(function(i){if(i.dataset.i){i.style.backgroundImage='url('+i.dataset.i+')';i.removeAttribute('data-i')}})}['pointerenter','focusin','touchstart'].forEach(function(e){w.addEventListener(e,ph,{once:true,passive:true})})});
 $$('.cat .cnt,.mcat .cnt').forEach(function(sm){var k=sm.closest('[data-go]').dataset.go,n=(CM[k]||[]).length;sm.textContent=n+' '+(n===1?T.one:T.many)});
 /* boutique de l'accueil : filtres */
 var grid=$('#grid'),more=$('#moreWrap');

@@ -44,7 +44,7 @@ W.contessaZoom=function(s,a){voir([{s:s,a:a}],0,'page')};
   var b=el('div','pc-b',{role:'group','aria-label':p.getAttribute('aria-label')||''});
   b.innerHTML='<button type="button" class="pc-f" data-d="-1" aria-label="'+T.prev+'">'+IG+'</button><span class="pc-d">'+S.map(function(_,i){return'<button type="button" data-i="'+i+'" aria-label="'+T.go+' '+(i+1)+' '+T.sur+' '+n+'"><i></i></button>'}).join('')+'</span><button type="button" class="pc-f" data-d="1" aria-label="'+T.next+'">'+ID+'</button><button type="button" class="pc-f pc-a"></button>';
   p.appendChild(b);var pa=b.querySelector('.pc-a'),pts=b.querySelectorAll('.pc-d button');
-  function charge(i){var m=z[i];if(m&&!m.getAttribute('src')&&m.dataset.src){m.src=m.dataset.src;m.removeAttribute('data-src')}}
+  function charge(i){var m=z[i];if(m&&!m.getAttribute('src')&&m.dataset.src){if(m.dataset.srcset){m.srcset=m.dataset.srcset;m.removeAttribute('data-srcset')}m.src=m.dataset.src;m.removeAttribute('data-src')}}
   function pose(){c.forEach(function(x,i){var q=(i-f+n)%n,d=q<3?q:q===n-1?'s':'c';x.dataset.pos=d;var k=x.querySelector('button');k.tabIndex=q===0?0:-1;k.setAttribute('aria-hidden',q>2?'true':'false');k.setAttribute('aria-label',(q===0?T.zoom:T.front)+' ('+(i+1)+' '+T.sur+' '+n+')'+(q===0&&S[i].a?' : '+S[i].a:''))});
     [].forEach.call(pts,function(x,i){if(i===f)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current')});charge(f);charge((f+1)%n);charge((f+2)%n)}
   function va(i,par){f=(i+n)%n;pose();if(par)ev('photo_nav',{id:id,par:par});tour()}

@@ -23,10 +23,11 @@ main.wrap>section.cx{padding-block:40px 56px!important}
 .cx-ch select{width:100%;height:44px;opacity:0;cursor:pointer;font-size:16px;z-index:1}
 .cx-ch:hover span{box-shadow:0 0 0 1.5px var(--ink)}
 .cx-ch:has(select:focus-visible) span{outline:3px solid #B89B6A;outline-offset:2px}
-.cx-add .cx-im{background:none;border:1.5px dashed #B9BFCC}.cx-add .cx-ch{inset-block:0;height:auto;align-items:center}.cx-add .cx-ch select{height:100%}.cx-add .cx-ch span{padding-inline:18px;box-shadow:none;text-align:center;line-height:1.2}.cx-add .cx-ch b{font-size:20px;font-weight:500;margin-inline-end:4px}
+.cx-add .cx-im{background:none;border:1.5px dashed #B9BFCC}.cx-add .cx-ch{inset-block:0;height:auto;align-items:center}.cx-add .cx-ch select{height:100%}.cx-add .cx-ch span{padding-inline:18px;box-shadow:none;text-align:center;line-height:1.2}.cx-add .cx-ch b,.cx-add .cx-ch .gb{font-size:20px;font-weight:500;margin-inline-end:4px}
 /* noms et prix : restent visibles */
 .cx-h2{position:sticky;top:64px;z-index:20;background:#fff;padding-block:28px 12px;border-bottom:1px solid var(--line)}
-.cx-h2 th b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.cx-h2 th b,
+.cx-h2 th .gb{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
 .cx-p{display:block;font-size:17px;font-weight:600;margin-top:3px}.cx-p .pro s{font-size:.84em}
 .cx-h3{padding-block:14px 26px;align-items:start}
 .cx-d{display:flex!important;flex-direction:column;height:100%}
@@ -67,10 +68,10 @@ main.wrap>section.cx{padding-block:40px 56px!important}
 .cx-lead{color:var(--slate)}.cx-fams{columns:2;column-gap:clamp(32px,6vw,88px);margin-top:26px}.cx-fam{break-inside:avoid;margin-bottom:32px}.cx-fam h3{font-size:18px;margin:0 0 6px}.cx-fam h3 a{text-decoration:underline;text-decoration-color:var(--gold-d);text-underline-offset:4px}
 .cx-fam ul{list-style:none}.cx-fam li{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
 .cx-th{width:52px;height:60px;border-radius:8px;overflow:hidden;background:#fff;display:grid;place-items:center}.cx-th img{width:100%;height:100%;object-fit:cover}.cx-th svg{width:42px;height:42px}
-.cx-li{display:grid;grid-template-columns:1fr auto;column-gap:12px;line-height:1.4}.cx-li>a{padding-block:3px}.cx-li b{font-weight:600;font-size:16.5px}.cx-li>a:hover{text-decoration:underline}.cx-lp{font-weight:600;font-size:15.5px;padding-block:3px}.cx-lt{grid-column:1/-1;color:var(--slate);font-size:14.5px}.cx-lt a{text-decoration:underline;color:var(--ink)}
+.cx-li{display:grid;grid-template-columns:1fr auto;column-gap:12px;line-height:1.4}.cx-li>a{padding-block:3px}.cx-li b,.cx-li .gb{font-weight:600;font-size:16.5px}.cx-li>a:hover{text-decoration:underline}.cx-lp{font-weight:600;font-size:15.5px;padding-block:3px}.cx-lt{grid-column:1/-1;color:var(--slate);font-size:14.5px}.cx-lt a{text-decoration:underline;color:var(--ink)}
 .cx-out .cx-th img{filter:grayscale(1);opacity:.6}
 /* fin */
-.cx-lk{display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(32px,6vw,88px);margin:14px 0 44px}.cx-lk p{color:var(--slate)}.cx-lk b{color:var(--ink)}.cx-lk a,.cx-faq .ans a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+.cx-lk{display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(32px,6vw,88px);margin:14px 0 44px}.cx-lk p{color:var(--slate)}.cx-lk b,.cx-lk .gb{color:var(--ink)}.cx-lk a,.cx-faq .ans a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
 .cx-faq{border-top:1px solid var(--line);margin-top:14px}
 /* bouton WhatsApp flottant : jamais sur une commande */
 @media(min-width:981px){.p-comparatif .wa{width:54px;padding:0;justify-content:center}.p-comparatif .wa .wa-l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
@@ -90,13 +91,14 @@ main.wrap>section.cx{padding-block:22px 36px!important}
 .cx-head{padding-top:64px!important;padding-bottom:22px!important}.cx-head h1{font-size:clamp(25px,7.4vw,34px)}.cx-head .eyebrow{margin:12px 0 8px;letter-spacing:.1em;font-size:12px}
 .cx-need{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.cx-need button{padding:8px 6px;font-size:clamp(13px,3.7vw,15px);min-height:46px}
 .cx-fs select{padding-inline:11px 27px;background-position:right 6px center;letter-spacing:-.02em}[dir=rtl] .cx-fs select{background-position:left 6px center}
-.cx-h2{margin-inline:-18px;padding-inline:18px;padding-block:26px 10px}.cx-h2 th b{font-size:17px}.cx-p{font-size:15px}
+.cx-h2{margin-inline:-18px;padding-inline:18px;padding-block:26px 10px}.cx-h2 th b,.cx-h2 th .gb{font-size:17px}.cx-p{font-size:15px}
 .cx-h3{padding-bottom:6px}.cx-tag{font-size:15px}.cx-d .btn{padding-inline:10px;font-size:15px}
 .cx-g{padding-top:32px}.cx-mb .btn{width:100%}
 .cx-a2{grid-template-columns:1fr;gap:36px}.cx-a2 .btn{width:100%}
 .cx-du{grid-template-columns:1fr;gap:28px}.cx-di{max-height:none}.cx-di img{aspect-ratio:1}
 .cx-fams{columns:1}.cx-lk{grid-template-columns:1fr}
-.cx-bar b{font-size:14.5px!important;line-height:1.25}.cx-bar .btn{min-height:46px;flex:none}
+.cx-bar b,
+.cx-bar .gb{font-size:14.5px!important;line-height:1.25}.cx-bar .btn{min-height:46px;flex:none}
 }
 @media(max-width:380px){.cx-p .pro s{display:block;margin:0}.cx-ch span{padding-inline:14px 8px}}
 @media(prefers-reduced-motion:reduce){.cx-need button,.cx-sw i,.cx-sw i::after{transition:none}}
